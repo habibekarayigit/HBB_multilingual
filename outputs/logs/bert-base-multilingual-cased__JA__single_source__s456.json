@@ -1,0 +1,88 @@
+{
+  "run_id": "bert-base-multilingual-cased__JA__single_source__s456",
+  "args": {
+    "model": "google-bert/bert-base-multilingual-cased",
+    "train": [
+      "JA"
+    ],
+    "train_split": "train",
+    "dev_split": "dev",
+    "init": null,
+    "fewshot": null,
+    "n_shot": 0,
+    "draw": 0,
+    "size_match": 0,
+    "eval": [
+      "TR",
+      "KO",
+      "JA",
+      "FI",
+      "HU",
+      "EN"
+    ],
+    "seed": 456,
+    "epochs": 10,
+    "lr": 2e-05,
+    "bs": 16,
+    "grad_accum": 1,
+    "max_len": 128,
+    "save_model": false,
+    "eval_only": false,
+    "run_id": "bert-base-multilingual-cased__JA__single_source__s456",
+    "dev_preds": false,
+    "skip_test_write": false,
+    "small_rule": 2000
+  },
+  "n_train": 1242,
+  "n_train_per_source": {
+    "JA": 1242
+  },
+  "class_weights": [
+    0.8697,
+    1.1761
+  ],
+  "dev_history": [
+    {
+      "epoch": 1,
+      "dev_macro_f1": 0.6692
+    },
+    {
+      "epoch": 2,
+      "dev_macro_f1": 0.8026
+    },
+    {
+      "epoch": 3,
+      "dev_macro_f1": 0.8355
+    },
+    {
+      "epoch": 4,
+      "dev_macro_f1": 0.8505
+    },
+    {
+      "epoch": 5,
+      "dev_macro_f1": 0.819
+    },
+    {
+      "epoch": 6,
+      "dev_macro_f1": 0.8468
+    },
+    {
+      "epoch": 7,
+      "dev_macro_f1": 0.8227
+    },
+    {
+      "epoch": 8,
+      "dev_macro_f1": 0.8465
+    },
+    {
+      "epoch": 9,
+      "dev_macro_f1": 0.834
+    },
+    {
+      "epoch": 10,
+      "dev_macro_f1": 0.8344
+    }
+  ],
+  "best_dev_macro_f1": 0.8504907259284881,
+  "minutes": 0.71
+}
