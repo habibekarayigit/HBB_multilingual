@@ -1,0 +1,88 @@
+{
+  "run_id": "glot500-base__JA__single_source__s456",
+  "args": {
+    "model": "cis-lmu/glot500-base",
+    "train": [
+      "JA"
+    ],
+    "train_split": "train",
+    "dev_split": "dev",
+    "init": null,
+    "fewshot": null,
+    "n_shot": 0,
+    "draw": 0,
+    "size_match": 0,
+    "eval": [
+      "TR",
+      "KO",
+      "JA",
+      "FI",
+      "HU",
+      "EN"
+    ],
+    "seed": 456,
+    "epochs": 10,
+    "lr": 2e-05,
+    "bs": 16,
+    "grad_accum": 1,
+    "max_len": 128,
+    "save_model": false,
+    "eval_only": false,
+    "run_id": "glot500-base__JA__single_source__s456",
+    "dev_preds": false,
+    "skip_test_write": false,
+    "small_rule": 2000
+  },
+  "n_train": 1242,
+  "n_train_per_source": {
+    "JA": 1242
+  },
+  "class_weights": [
+    0.8697,
+    1.1761
+  ],
+  "dev_history": [
+    {
+      "epoch": 1,
+      "dev_macro_f1": 0.3499
+    },
+    {
+      "epoch": 2,
+      "dev_macro_f1": 0.8468
+    },
+    {
+      "epoch": 3,
+      "dev_macro_f1": 0.8572
+    },
+    {
+      "epoch": 4,
+      "dev_macro_f1": 0.8526
+    },
+    {
+      "epoch": 5,
+      "dev_macro_f1": 0.8142
+    },
+    {
+      "epoch": 6,
+      "dev_macro_f1": 0.8564
+    },
+    {
+      "epoch": 7,
+      "dev_macro_f1": 0.8634
+    },
+    {
+      "epoch": 8,
+      "dev_macro_f1": 0.8638
+    },
+    {
+      "epoch": 9,
+      "dev_macro_f1": 0.8575
+    },
+    {
+      "epoch": 10,
+      "dev_macro_f1": 0.8575
+    }
+  ],
+  "best_dev_macro_f1": 0.8637992831541219,
+  "minutes": 1.09
+}

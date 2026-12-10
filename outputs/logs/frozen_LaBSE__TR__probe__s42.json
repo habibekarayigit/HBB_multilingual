@@ -1,0 +1,20 @@
+{
+  "run_id": "frozen_LaBSE__TR__probe__s42",
+  "args": {
+    "encoder": "sentence-transformers/LaBSE",
+    "kind": "st",
+    "source": "TR",
+    "eval": [
+      "TR",
+      "KO",
+      "JA",
+      "FI",
+      "HU",
+      "EN"
+    ],
+    "max_len": 256,
+    "C": 1.0,
+    "seed": 42
+  },
+  "n_train": 23580
+}
