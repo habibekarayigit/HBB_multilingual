@@ -1,0 +1,19 @@
+lang,seed,test_predictions,dev_predictions,test_model
+TR,42,yes,paired,run_all.py model (saved; dev via --eval_only)
+TR,123,yes,paired,run_all.py model (saved; dev via --eval_only)
+TR,456,yes,paired,run_all.py model (saved; dev via --eval_only)
+KO,42,yes,paired,retrained by run_extra.py
+KO,123,yes,paired,retrained by run_extra.py
+KO,456,yes,paired,retrained by run_extra.py
+JA,42,yes,paired,retrained by run_extra.py
+JA,123,yes,paired,retrained by run_extra.py
+JA,456,yes,paired,retrained by run_extra.py
+FI,42,yes,paired,retrained by run_extra.py
+FI,123,yes,paired,retrained by run_extra.py
+FI,456,yes,paired,retrained by run_extra.py
+HU,42,yes,paired,retrained by run_extra.py
+HU,123,yes,paired,retrained by run_extra.py
+HU,456,yes,paired,retrained by run_extra.py
+EN,42,yes,paired,retrained by run_extra.py
+EN,123,yes,paired,retrained by run_extra.py
+EN,456,yes,paired,retrained by run_extra.py

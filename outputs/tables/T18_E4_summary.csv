@@ -1,0 +1,13 @@
+source,pairs,n_pairs,em_mae,em_bound_hits,bbse_mae,bbse_outside_01,ks_mean,ks_n_p_lt_05,n_tests
+TR,cross-lingual (t != s),5,0.340332,0,0.272601,0,0.43909,15,15
+TR,own test set (control),1,0.001508,0,0.001626,0,0.019341,0,3
+KO,cross-lingual (t != s),5,0.401988,5,0.484063,6,0.335948,15,15
+KO,own test set (control),1,0.014976,0,0.03839,0,0.057892,0,3
+JA,cross-lingual (t != s),5,0.22797,3,0.189056,1,0.322486,15,15
+JA,own test set (control),1,0.017875,0,0.022342,0,0.05556,0,3
+FI,cross-lingual (t != s),5,0.439139,13,0.71898,11,0.41929,15,15
+FI,own test set (control),1,0.029053,0,0.048431,0,0.068499,0,3
+HU,cross-lingual (t != s),5,0.36812,10,0.538026,7,0.334341,11,15
+HU,own test set (control),1,0.123001,0,0.109148,0,0.099226,0,3
+EN,cross-lingual (t != s),5,0.48502,11,0.511856,6,0.287525,15,15
+EN,own test set (control),1,0.035021,0,0.052662,0,0.050671,1,3

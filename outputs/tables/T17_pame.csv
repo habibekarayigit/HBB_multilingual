@@ -1,0 +1,85 @@
+target,row,method,kind,note,macro_f1_mean,macro_f1_sd,ci_low,ci_high,auroc,ap,fpr,fnr,pred_pos_rate,true_rate,pi_bar,em_prior,em_bound_hits,n_runs,n_items,per_seed_mf1
+KO,main,PAME v2 (main),pame,,0.6155,0.0107,0.5587,0.6714,0.7499,0.8648,0.1292,0.515,0.3644,0.661,0.4011,,,3.0,236.0,42:0.6138;123:0.6058;456:0.6270
+KO,TR-ZS,TR zero-shot XLM-R-base (tau = 0.5),comparator,,0.4409,0.0522,0.3845,0.4931,0.7152,0.8147,0.0708,0.7821,0.1681,0.661,,,,3.0,236.0,42:0.4843;123:0.3829;456:0.4555
+KO,best-LF-single,"best single source, selected on dev without target labels (EN)",comparator,"{""TR"": 0.5584, ""JA"": 0.6088, ""FI"": 0.4712, ""HU"": 0.5255, ""EN"": 0.6288}",0.4942,0.0205,0.4357,0.5521,0.7632,0.8491,0.05,0.7244,0.1992,0.661,,,,3.0,236.0,42:0.5176;123:0.4794;456:0.4857
+KO,LOTO-joint,leave-target-out joint training (TR+JA+FI+HU+EN),comparator,,0.4636,0.0192,0.4062,0.5201,0.7601,0.8518,0.0333,0.7692,0.1638,0.661,,,,3.0,236.0,42:0.4765;123:0.4416;456:0.4729
+KO,Gemma-ZS,Gemma 3 12B zero-shot prompt,comparator,,0.5811,0.0,0.5166,0.642,0.9069,0.9534,0.0,0.6282,0.2458,0.661,,,,1.0,236.0,0:0.5811
+KO,translate-test,"translate-test (NLLB-600M -> TR, XLM-R-base TR model)",comparator,,0.314,0.0294,0.2664,0.3579,0.5955,0.7287,0.0417,0.9338,0.0579,0.661,,,,3.0,236.0,42:0.2805;123:0.3260;456:0.3355
+KO,probe:frozen_xlm-roberta-base,frozen probe xlm-roberta-base (TR),comparator,,0.4293,0.0,0.3647,0.4888,0.6583,0.7867,0.0625,0.8013,0.1525,0.661,,,,1.0,236.0,42:0.4293
+KO,probe:frozen_LaBSE,frozen probe LaBSE (TR),comparator,,0.6452,0.0,0.5828,0.7057,0.761,0.8591,0.25,0.3974,0.4831,0.661,,,,1.0,236.0,42:0.6452
+KO,probe:frozen_paraphrase-multilingual-mpnet-base-v2,frozen probe paraphrase-multilingual-mpnet-base-v2 (TR),comparator,,0.5973,0.0,0.5297,0.658,0.7353,0.855,0.15,0.5321,0.3602,0.661,,,,1.0,236.0,42:0.5973
+KO,xlm-roberta-large:TR,XLM-R-large TR zero-shot,comparator,,0.4952,0.0327,0.435,0.5488,0.7773,0.8649,0.0458,0.7244,0.1977,0.661,,,,3.0,236.0,42:0.4844;123:0.4693;456:0.5320
+KO,bert-base-multilingual-cased:TR,mBERT TR zero-shot,comparator,,0.4306,0.0253,0.3722,0.4859,0.601,0.7423,0.1625,0.7628,0.2119,0.661,,,,3.0,236.0,42:0.4461;123:0.4443;456:0.4014
+KO,glot500-base:TR,Glot500-base TR zero-shot,comparator,,0.282,0.0035,0.2411,0.3214,0.7094,0.7984,0.0083,0.9722,0.0212,0.661,,,,3.0,236.0,42:0.2857;123:0.2789;456:0.2814
+KO,ORACLE-best-single,ORACLE best single source on target test labels (JA),oracle,,0.5665,0.0476,0.507,0.6213,0.6302,0.7846,0.1917,0.5534,0.3602,0.661,,,,3.0,236.0,42:0.6201;123:0.5500;456:0.5292
+KO,ORACLE-threshold,ORACLE best threshold on target test labels applied to U,oracle,,0.6787,0.0061,0.6241,0.7299,0.7499,0.8648,0.3292,0.2842,0.5847,0.661,,,,3.0,236.0,42:0.6781;123:0.6729;456:0.6850
+JA,main,PAME v2 (main),pame,,0.811,0.0165,0.7677,0.8523,0.8726,0.8267,0.132,0.2515,0.3943,0.4254,0.4277,,,3.0,268.0,42:0.8037;123:0.8299;456:0.7995
+JA,TR-ZS,TR zero-shot XLM-R-base (tau = 0.5),comparator,,0.5511,0.0316,0.4977,0.6027,0.6772,0.573,0.0952,0.7456,0.1629,0.4254,,,,3.0,268.0,42:0.5692;123:0.5146;456:0.5694
+JA,best-LF-single,"best single source, selected on dev without target labels (EN)",comparator,"{""TR"": 0.5365, ""KO"": 0.445, ""FI"": 0.4566, ""HU"": 0.4794, ""EN"": 0.5759}",0.7017,0.03,0.6498,0.7531,0.9164,0.8942,0.0152,0.576,0.1891,0.4254,,,,3.0,268.0,42:0.6946;123:0.7347;456:0.6760
+JA,LOTO-joint,leave-target-out joint training (TR+KO+FI+HU+EN),comparator,,0.8438,0.0179,0.8019,0.883,0.9105,0.8795,0.0801,0.2427,0.3682,0.4254,,,,3.0,268.0,42:0.8259;123:0.8616;456:0.8439
+JA,Gemma-ZS,Gemma 3 12B zero-shot prompt,comparator,,0.3938,0.0,0.3405,0.4479,0.4833,0.4581,0.8442,0.193,0.8284,0.4254,,,,1.0,268.0,0:0.3938
+JA,translate-test,"translate-test (NLLB-600M -> TR, XLM-R-base TR model)",comparator,,0.4505,0.0086,0.4038,0.4991,0.5859,0.513,0.0584,0.8947,0.0784,0.4254,,,,3.0,268.0,42:0.4450;123:0.4460;456:0.4604
+JA,probe:frozen_xlm-roberta-base,frozen probe xlm-roberta-base (TR),comparator,,0.3839,0.0,0.3511,0.4206,0.5311,0.4723,0.0,0.9825,0.0075,0.4254,,,,1.0,268.0,42:0.3839
+JA,probe:frozen_LaBSE,frozen probe LaBSE (TR),comparator,,0.6871,0.0,0.6294,0.7414,0.764,0.7092,0.2662,0.3596,0.4254,0.4254,,,,1.0,268.0,42:0.6871
+JA,probe:frozen_paraphrase-multilingual-mpnet-base-v2,frozen probe paraphrase-multilingual-mpnet-base-v2 (TR),comparator,,0.5146,0.0,0.4533,0.575,0.6486,0.5937,0.0779,0.807,0.1269,0.4254,,,,1.0,268.0,42:0.5146
+JA,xlm-roberta-large:TR,XLM-R-large TR zero-shot,comparator,,0.7495,0.076,0.7038,0.7939,0.8704,0.8365,0.0584,0.4474,0.2687,0.4254,,,,3.0,268.0,42:0.7358;123:0.6813;456:0.8314
+JA,bert-base-multilingual-cased:TR,mBERT TR zero-shot,comparator,,0.5769,0.0307,0.5245,0.6318,0.6234,0.549,0.1623,0.6608,0.2376,0.4254,,,,3.0,268.0,42:0.5491;123:0.6099;456:0.5715
+JA,glot500-base:TR,Glot500-base TR zero-shot,comparator,,0.4004,0.0157,0.3665,0.4396,0.5464,0.5008,0.0065,0.9649,0.0187,0.4254,,,,3.0,268.0,42:0.4095;123:0.4095;456:0.3822
+JA,ORACLE-best-single,ORACLE best single source on target test labels (EN),oracle,,0.7017,0.03,0.6498,0.7531,0.9164,0.8942,0.0152,0.576,0.1891,0.4254,,,,3.0,268.0,42:0.6946;123:0.7347;456:0.6760
+JA,ORACLE-threshold,ORACLE best threshold on target test labels applied to U,oracle,,0.8338,0.0269,0.7924,0.8717,0.8726,0.8267,0.1537,0.1754,0.4391,0.4254,,,,3.0,268.0,42:0.8123;123:0.8640;456:0.8252
+FI,main,PAME v2 (main),pame,,0.6117,0.0166,0.57,0.6529,0.6642,0.4902,0.4405,0.2824,0.5394,0.3568,0.4413,,,3.0,440.0,42:0.6308;123:0.6016;456:0.6027
+FI,TR-ZS,TR zero-shot XLM-R-base (tau = 0.5),comparator,,0.5573,0.0207,0.5125,0.597,0.5913,0.4357,0.4617,0.3843,0.5167,0.3568,,,,3.0,440.0,42:0.5600;123:0.5766;456:0.5354
+FI,best-LF-single,"best single source, selected on dev without target labels (EN)",comparator,"{""TR"": 0.5086, ""KO"": 0.5237, ""JA"": 0.5867, ""HU"": 0.5272, ""EN"": 0.6271}",0.483,0.0217,0.4386,0.5265,0.6497,0.4699,0.7314,0.0977,0.7924,0.3568,,,,3.0,440.0,42:0.4582;123:0.4984;456:0.4924
+FI,LOTO-joint,leave-target-out joint training (TR+KO+JA+HU+EN),comparator,,0.5013,0.002,0.4569,0.5437,0.663,0.4915,0.6973,0.121,0.7621,0.3568,,,,3.0,440.0,42:0.4990;123:0.5027;456:0.5021
+FI,Gemma-ZS,Gemma 3 12B zero-shot prompt,comparator,,0.401,0.0,0.3519,0.4472,0.469,0.3677,0.7456,0.3248,0.7205,0.3568,,,,1.0,440.0,0:0.4010
+FI,translate-test,"translate-test (NLLB-600M -> TR, XLM-R-base TR model)",comparator,,0.541,0.0094,0.4986,0.5823,0.5688,0.412,0.3392,0.5775,0.3689,0.3568,,,,3.0,440.0,42:0.5373;123:0.5341;456:0.5517
+FI,probe:frozen_xlm-roberta-base,frozen probe xlm-roberta-base (TR),comparator,,0.4784,0.0,0.4346,0.5233,0.6301,0.502,0.0071,0.9108,0.0364,0.3568,,,,1.0,440.0,42:0.4784
+FI,probe:frozen_LaBSE,frozen probe LaBSE (TR),comparator,,0.5408,0.0,0.4931,0.5875,0.6245,0.484,0.5936,0.2166,0.6614,0.3568,,,,1.0,440.0,42:0.5408
+FI,probe:frozen_paraphrase-multilingual-mpnet-base-v2,frozen probe paraphrase-multilingual-mpnet-base-v2 (TR),comparator,,0.4394,0.0,0.3925,0.4837,0.6711,0.5315,0.7951,0.0764,0.8409,0.3568,,,,1.0,440.0,42:0.4394
+FI,xlm-roberta-large:TR,XLM-R-large TR zero-shot,comparator,,0.5589,0.0096,0.5149,0.6016,0.6296,0.4589,0.5006,0.3248,0.5629,0.3568,,,,3.0,440.0,42:0.5669;123:0.5616;456:0.5482
+FI,bert-base-multilingual-cased:TR,mBERT TR zero-shot,comparator,,0.488,0.0261,0.4455,0.5297,0.512,0.3861,0.5465,0.4374,0.5523,0.3568,,,,3.0,440.0,42:0.4903;123:0.4608;456:0.5128
+FI,glot500-base:TR,Glot500-base TR zero-shot,comparator,,0.5385,0.0321,0.4949,0.5775,0.6143,0.4742,0.5265,0.3291,0.578,0.3568,,,,3.0,440.0,42:0.5500;123:0.5022;456:0.5632
+FI,ORACLE-best-single,ORACLE best single source on target test labels (JA),oracle,,0.5575,0.0226,0.5149,0.5983,0.5836,0.4448,0.2756,0.6072,0.3174,0.3568,,,,3.0,440.0,42:0.5728;123:0.5315;456:0.5683
+FI,ORACLE-threshold,ORACLE best threshold on target test labels applied to U,oracle,,0.6349,0.0157,0.5934,0.6756,0.6642,0.4902,0.3369,0.3737,0.4402,0.3568,,,,3.0,440.0,42:0.6530;123:0.6250;456:0.6266
+HU,main,PAME v2 (main),pame,,0.6267,0.0034,0.5865,0.6674,0.6698,0.7201,0.3744,0.3692,0.5162,0.5529,0.4028,,,3.0,454.0,42:0.6237;123:0.6260;456:0.6304
+HU,TR-ZS,TR zero-shot XLM-R-base (tau = 0.5),comparator,,0.5687,0.0175,0.5278,0.6082,0.6267,0.672,0.6207,0.2244,0.7063,0.5529,,,,3.0,454.0,42:0.5769;123:0.5807;456:0.5486
+HU,best-LF-single,"best single source, selected on dev without target labels (EN)",comparator,"{""TR"": 0.5335, ""KO"": 0.4893, ""JA"": 0.5606, ""FI"": 0.4283, ""EN"": 0.5645}",0.5569,0.01,0.5138,0.5987,0.6089,0.6543,0.5993,0.2776,0.6674,0.5529,,,,3.0,454.0,42:0.5536;123:0.5490;456:0.5682
+HU,LOTO-joint,leave-target-out joint training (TR+KO+JA+FI+EN),comparator,,0.5338,0.005,0.4899,0.5753,0.6388,0.691,0.7143,0.174,0.7761,0.5529,,,,3.0,454.0,42:0.5361;123:0.5281;456:0.5373
+HU,Gemma-ZS,Gemma 3 12B zero-shot prompt,comparator,,0.6168,0.0,0.568,0.6625,0.7443,0.7838,0.6256,0.1155,0.7687,0.5529,,,,1.0,454.0,0:0.6168
+HU,translate-test,"translate-test (NLLB-600M -> TR, XLM-R-base TR model)",comparator,,0.564,0.0166,0.5213,0.607,0.6094,0.6883,0.2972,0.5445,0.3847,0.5529,,,,3.0,454.0,42:0.5529;123:0.5561;456:0.5831
+HU,probe:frozen_xlm-roberta-base,frozen probe xlm-roberta-base (TR),comparator,,0.5533,0.0,0.5066,0.5991,0.5855,0.6337,0.6305,0.247,0.6982,0.5529,,,,1.0,454.0,42:0.5533
+HU,probe:frozen_LaBSE,frozen probe LaBSE (TR),comparator,,0.4802,0.0,0.4339,0.5235,0.6031,0.6559,0.8374,0.0876,0.8789,0.5529,,,,1.0,454.0,42:0.4802
+HU,probe:frozen_paraphrase-multilingual-mpnet-base-v2,frozen probe paraphrase-multilingual-mpnet-base-v2 (TR),comparator,,0.5372,0.0,0.4921,0.584,0.6348,0.6685,0.7291,0.1434,0.7996,0.5529,,,,1.0,454.0,42:0.5372
+HU,xlm-roberta-large:TR,XLM-R-large TR zero-shot,comparator,,0.5677,0.0155,0.5217,0.6087,0.6594,0.6936,0.6979,0.1208,0.7981,0.5529,,,,3.0,454.0,42:0.5540;123:0.5846;456:0.5644
+HU,bert-base-multilingual-cased:TR,mBERT TR zero-shot,comparator,,0.5844,0.0064,0.5451,0.6247,0.6085,0.6379,0.4335,0.3958,0.5279,0.5529,,,,3.0,454.0,42:0.5778;123:0.5906;456:0.5849
+HU,glot500-base:TR,Glot500-base TR zero-shot,comparator,,0.5426,0.0257,0.5028,0.583,0.6269,0.6659,0.6979,0.1753,0.768,0.5529,,,,3.0,454.0,42:0.5322;123:0.5238;456:0.5719
+HU,ORACLE-best-single,ORACLE best single source on target test labels (JA),oracle,,0.5879,0.0276,0.5446,0.6294,0.6104,0.6624,0.3186,0.4834,0.428,0.5529,,,,3.0,454.0,42:0.6185;123:0.5803;456:0.5649
+HU,ORACLE-threshold,ORACLE best threshold on target test labels applied to U,oracle,,0.6353,0.0034,0.5946,0.6759,0.6698,0.7201,0.422,0.3081,0.5712,0.5529,,,,3.0,454.0,42:0.6391;123:0.6339;456:0.6328
+EN,main,PAME v2 (main),pame,,0.662,0.0084,0.6332,0.6899,0.7503,0.5338,0.2719,0.363,0.374,0.2796,0.4466,,,3.0,844.0,42:0.6685;123:0.6651;456:0.6526
+EN,TR-ZS,TR zero-shot XLM-R-base (tau = 0.5),comparator,,0.5493,0.0124,0.5176,0.5824,0.6991,0.4556,0.0641,0.8192,0.0968,0.2796,,,,3.0,844.0,42:0.5590;123:0.5536;456:0.5353
+EN,best-LF-single,"best single source, selected on dev without target labels (JA)",comparator,"{""TR"": 0.547, ""KO"": 0.4652, ""JA"": 0.5909, ""FI"": 0.4416, ""HU"": 0.5116}",0.6147,0.0427,0.5825,0.6458,0.6894,0.4788,0.085,0.6963,0.1461,0.2796,,,,3.0,844.0,42:0.6584;123:0.5731;456:0.6127
+EN,LOTO-joint,leave-target-out joint training (TR+KO+JA+FI+HU),comparator,,0.6134,0.0081,0.5806,0.6463,0.7572,0.5158,0.0696,0.7189,0.1288,0.2796,,,,3.0,844.0,42:0.6061;123:0.6221;456:0.6120
+EN,Gemma-ZS,Gemma 3 12B zero-shot prompt,comparator,,0.7225,0.0,0.6876,0.7568,0.8686,0.7258,0.0822,0.5085,0.1967,0.2796,,,,1.0,844.0,0:0.7225
+EN,translate-test,"translate-test (NLLB-600M -> TR, XLM-R-base TR model)",comparator,,0.5787,0.0121,0.543,0.6127,0.658,0.4858,0.0587,0.7811,0.1035,0.2796,,,,3.0,844.0,42:0.5649;123:0.5875;456:0.5838
+EN,probe:frozen_xlm-roberta-base,frozen probe xlm-roberta-base (TR),comparator,,0.4375,0.0,0.4181,0.4595,0.6372,0.3957,0.0115,0.9788,0.0142,0.2796,,,,1.0,844.0,42:0.4375
+EN,probe:frozen_LaBSE,frozen probe LaBSE (TR),comparator,,0.6046,0.0,0.5694,0.6403,0.677,0.4245,0.1875,0.6102,0.2441,0.2796,,,,1.0,844.0,42:0.6046
+EN,probe:frozen_paraphrase-multilingual-mpnet-base-v2,frozen probe paraphrase-multilingual-mpnet-base-v2 (TR),comparator,,0.6905,0.0,0.6545,0.7277,0.7846,0.5867,0.1168,0.5254,0.2168,0.2796,,,,1.0,844.0,42:0.6905
+EN,xlm-roberta-large:TR,XLM-R-large TR zero-shot,comparator,,0.701,0.0083,0.6668,0.7333,0.8221,0.6599,0.0548,0.5862,0.1552,0.2796,,,,3.0,844.0,42:0.7046;123:0.6916;456:0.7069
+EN,bert-base-multilingual-cased:TR,mBERT TR zero-shot,comparator,,0.5297,0.0247,0.4997,0.5616,0.5936,0.3774,0.1091,0.8136,0.1307,0.2796,,,,3.0,844.0,42:0.5033;123:0.5333;456:0.5523
+EN,glot500-base:TR,Glot500-base TR zero-shot,comparator,,0.5059,0.0412,0.4785,0.5339,0.6486,0.4008,0.0362,0.8912,0.0565,0.2796,,,,3.0,844.0,42:0.5289;123:0.5305;456:0.4584
+EN,ORACLE-best-single,ORACLE best single source on target test labels (JA),oracle,,0.6147,0.0427,0.5825,0.6458,0.6894,0.4788,0.085,0.6963,0.1461,0.2796,,,,3.0,844.0,42:0.6584;123:0.5731;456:0.6127
+EN,ORACLE-threshold,ORACLE best threshold on target test labels applied to U,oracle,,0.6745,0.0164,0.6451,0.7013,0.7503,0.5338,0.2012,0.4364,0.3025,0.2796,,,,3.0,844.0,42:0.6915;123:0.6735;456:0.6586
+TR,main,PAME v2 (main),pame,,0.6877,0.0164,0.6727,0.702,0.7759,0.6613,0.28,0.32,0.4157,0.3394,0.4444,,,3.0,2876.0,42:0.6694;123:0.6924;456:0.7012
+TR,TR-ZS,"TR in-language XLM-R-base (supervised reference, not zero-shot)",comparator,,0.9562,0.0015,0.9489,0.9632,0.9875,0.9834,0.0198,0.0762,0.3266,0.3394,,,,3.0,2876.0,42:0.9566;123:0.9573;456:0.9545
+TR,best-LF-single,"best single source, selected on dev without target labels (JA)",comparator,"{""KO"": 0.4669, ""JA"": 0.586, ""FI"": 0.4116, ""HU"": 0.4802, ""EN"": 0.5847}",0.6144,0.0233,0.5993,0.6301,0.662,0.5277,0.2425,0.5236,0.3219,0.3394,,,,3.0,2876.0,42:0.6370;123:0.6158;456:0.5905
+TR,LOTO-joint,leave-target-out joint training (KO+JA+FI+HU+EN),comparator,,,,,,,,,,,,,,,,,
+TR,Gemma-ZS,Gemma 3 12B zero-shot prompt,comparator,,0.8746,0.0,0.8613,0.8872,0.9366,0.9029,0.0874,0.1619,0.3421,0.3394,,,,1.0,2876.0,0:0.8746
+TR,translate-test,"translate-test (NLLB-600M -> TR, XLM-R-base TR model)",comparator,,,,,,,,,,,,,,,,,
+TR,probe:frozen_xlm-roberta-base,frozen probe xlm-roberta-base (TR),comparator,,0.7328,0.0,0.7171,0.7501,0.8375,0.7633,0.2763,0.2141,0.4492,0.3394,,,,1.0,2876.0,42:0.7328
+TR,probe:frozen_LaBSE,frozen probe LaBSE (TR),comparator,,0.8321,0.0,0.8181,0.8466,0.9149,0.8712,0.1421,0.1773,0.3731,0.3394,,,,1.0,2876.0,42:0.8321
+TR,probe:frozen_paraphrase-multilingual-mpnet-base-v2,frozen probe paraphrase-multilingual-mpnet-base-v2 (TR),comparator,,0.8184,0.0,0.8042,0.8324,0.9035,0.8573,0.16,0.1824,0.3832,0.3394,,,,1.0,2876.0,42:0.8184
+TR,xlm-roberta-large:TR,XLM-R-large TR zero-shot,comparator,,0.9575,0.003,0.9501,0.9647,0.9894,0.9853,0.0189,0.0745,0.3266,0.3394,,,,3.0,2876.0,42:0.9595;123:0.9540;456:0.9590
+TR,bert-base-multilingual-cased:TR,mBERT TR zero-shot,comparator,,0.9548,0.0019,0.9472,0.9622,0.9783,0.9753,0.016,0.0867,0.3205,0.3394,,,,3.0,2876.0,42:0.9529;123:0.9567;456:0.9548
+TR,glot500-base:TR,Glot500-base TR zero-shot,comparator,,0.9547,0.001,0.9472,0.9614,0.9875,0.9836,0.0265,0.0676,0.3339,0.3394,,,,3.0,2876.0,42:0.9556;123:0.9550;456:0.9536
+TR,ORACLE-best-single,ORACLE best single source on target test labels (EN),oracle,,0.6464,0.0266,0.6292,0.6633,0.7793,0.6663,0.0589,0.6585,0.1548,0.3394,,,,3.0,2876.0,42:0.6696;123:0.6173;456:0.6522
+TR,ORACLE-threshold,ORACLE best threshold on target test labels applied to U,oracle,,0.7065,0.0105,0.6907,0.7221,0.7759,0.6613,0.1842,0.4074,0.3228,0.3394,,,,3.0,2876.0,42:0.6948;123:0.7095;456:0.7152

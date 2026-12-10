@@ -1,0 +1,165 @@
+mixture,strategy,target,target_in_mixture,comparison,joint,reference,diff [95% CI],p,p_2lvl,p_seed_t
+TR+EN,full concatenation,TR,True,vs in-language TR,0.950 ± 0.004,0.956 ± 0.001,"-0.006 [-0.010, -0.002]",0.004,0.031,0.039
+TR+EN,full concatenation,KO,False,vs TR-only,0.531 ± 0.028,0.441 ± 0.052,"+0.090 [+0.059, +0.123]",<0.001,0.007,0.085
+TR+EN,full concatenation,JA,False,vs TR-only,0.704 ± 0.024,0.551 ± 0.032,"+0.153 [+0.105, +0.202]",<0.001,<0.001,0.021
+TR+EN,full concatenation,FI,False,vs TR-only,0.455 ± 0.049,0.557 ± 0.021,"-0.102 [-0.146, -0.058]",<0.001,<0.001,0.029
+TR+EN,full concatenation,HU,False,vs TR-only,0.538 ± 0.039,0.569 ± 0.018,"-0.030 [-0.062, +0.001]",0.058,0.148,0.135
+TR+EN,full concatenation,EN,True,vs in-language EN,0.789 ± 0.008,0.791 ± 0.010,"-0.002 [-0.016, +0.011]",0.809,0.855,0.876
+TR+EN,full concatenation,EN,True,vs TR-only,0.789 ± 0.008,0.549 ± 0.012,"+0.240 [+0.203, +0.275]",<0.001,<0.001,0.001
+TR+EN,quota 8000 (floor(total/K) per language),TR,True,vs in-language TR,0.907 ± 0.002,0.956 ± 0.001,"-0.049 [-0.057, -0.041]",<0.001,<0.001,<0.001
+TR+EN,quota 8000 (floor(total/K) per language),TR,True,vs full concatenation,0.907 ± 0.002,0.950 ± 0.004,"-0.043 [-0.051, -0.035]",<0.001,<0.001,<0.001
+TR+EN,quota 8000 (floor(total/K) per language),KO,False,vs TR-only,0.555 ± 0.061,0.441 ± 0.052,"+0.114 [+0.074, +0.159]",<0.001,0.026,0.221
+TR+EN,quota 8000 (floor(total/K) per language),KO,False,vs full concatenation,0.555 ± 0.061,0.531 ± 0.028,"+0.024 [-0.013, +0.059]",0.181,0.562,0.628
+TR+EN,quota 8000 (floor(total/K) per language),JA,False,vs TR-only,0.784 ± 0.049,0.551 ± 0.032,"+0.233 [+0.173, +0.295]",<0.001,<0.001,0.038
+TR+EN,quota 8000 (floor(total/K) per language),JA,False,vs full concatenation,0.784 ± 0.049,0.704 ± 0.024,"+0.080 [+0.038, +0.122]",<0.001,0.029,0.140
+TR+EN,quota 8000 (floor(total/K) per language),FI,False,vs TR-only,0.394 ± 0.026,0.557 ± 0.021,"-0.164 [-0.211, -0.117]",<0.001,<0.001,0.003
+TR+EN,quota 8000 (floor(total/K) per language),FI,False,vs full concatenation,0.394 ± 0.026,0.455 ± 0.049,"-0.062 [-0.083, -0.041]",<0.001,<0.001,0.056
+TR+EN,quota 8000 (floor(total/K) per language),HU,False,vs TR-only,0.545 ± 0.016,0.569 ± 0.018,"-0.024 [-0.062, +0.017]",0.247,0.369,0.269
+TR+EN,quota 8000 (floor(total/K) per language),HU,False,vs full concatenation,0.545 ± 0.016,0.538 ± 0.039,"+0.007 [-0.022, +0.035]",0.628,0.805,0.817
+TR+EN,quota 8000 (floor(total/K) per language),EN,True,vs in-language EN,0.769 ± 0.008,0.791 ± 0.010,"-0.021 [-0.039, -0.005]",0.013,0.104,0.162
+TR+EN,quota 8000 (floor(total/K) per language),EN,True,vs TR-only,0.769 ± 0.008,0.549 ± 0.012,"+0.220 [+0.184, +0.256]",<0.001,<0.001,<0.001
+TR+EN,quota 8000 (floor(total/K) per language),EN,True,vs full concatenation,0.769 ± 0.008,0.789 ± 0.008,"-0.019 [-0.037, -0.001]",0.041,0.094,0.055
+TR+JA,full concatenation,TR,True,vs in-language TR,0.954 ± 0.001,0.956 ± 0.001,"-0.002 [-0.006, +0.002]",0.314,0.468,0.321
+TR+JA,full concatenation,KO,False,vs TR-only,0.469 ± 0.046,0.441 ± 0.052,"+0.028 [-0.008, +0.067]",0.136,0.592,0.668
+TR+JA,full concatenation,JA,True,vs in-language JA,0.913 ± 0.006,0.926 ± 0.002,"-0.013 [-0.030, +0.001]",0.077,0.163,0.054
+TR+JA,full concatenation,JA,True,vs TR-only,0.913 ± 0.006,0.551 ± 0.032,"+0.362 [+0.299, +0.423]",<0.001,<0.001,0.002
+TR+JA,full concatenation,FI,False,vs TR-only,0.545 ± 0.059,0.557 ± 0.021,"-0.012 [-0.044, +0.017]",0.423,0.708,0.745
+TR+JA,full concatenation,HU,False,vs TR-only,0.564 ± 0.017,0.569 ± 0.018,"-0.005 [-0.030, +0.021]",0.684,0.752,0.710
+TR+JA,full concatenation,EN,False,vs TR-only,0.643 ± 0.007,0.549 ± 0.012,"+0.094 [+0.066, +0.123]",<0.001,<0.001,0.009
+TR+JA,quota 8000 (floor(total/K) per language),TR,True,vs in-language TR,0.915 ± 0.001,0.956 ± 0.001,"-0.041 [-0.049, -0.033]",<0.001,<0.001,0.001
+TR+JA,quota 8000 (floor(total/K) per language),TR,True,vs full concatenation,0.915 ± 0.001,0.954 ± 0.001,"-0.039 [-0.047, -0.032]",<0.001,<0.001,<0.001
+TR+JA,quota 8000 (floor(total/K) per language),KO,False,vs TR-only,0.572 ± 0.031,0.441 ± 0.052,"+0.131 [+0.089, +0.180]",<0.001,0.002,0.093
+TR+JA,quota 8000 (floor(total/K) per language),KO,False,vs full concatenation,0.572 ± 0.031,0.469 ± 0.046,"+0.103 [+0.068, +0.141]",<0.001,0.003,0.059
+TR+JA,quota 8000 (floor(total/K) per language),JA,True,vs in-language JA,0.922 ± 0.006,0.926 ± 0.002,"-0.004 [-0.021, +0.010]",0.544,0.646,0.366
+TR+JA,quota 8000 (floor(total/K) per language),JA,True,vs TR-only,0.922 ± 0.006,0.551 ± 0.032,"+0.371 [+0.310, +0.433]",<0.001,<0.001,0.002
+TR+JA,quota 8000 (floor(total/K) per language),JA,True,vs full concatenation,0.922 ± 0.006,0.913 ± 0.006,"+0.009 [-0.003, +0.021]",0.143,0.266,0.030
+TR+JA,quota 8000 (floor(total/K) per language),FI,False,vs TR-only,0.543 ± 0.027,0.557 ± 0.021,"-0.015 [-0.057, +0.028]",0.467,0.609,0.590
+TR+JA,quota 8000 (floor(total/K) per language),FI,False,vs full concatenation,0.543 ± 0.027,0.545 ± 0.059,"-0.003 [-0.031, +0.027]",0.871,0.945,0.963
+TR+JA,quota 8000 (floor(total/K) per language),HU,False,vs TR-only,0.556 ± 0.027,0.569 ± 0.018,"-0.013 [-0.049, +0.023]",0.501,0.668,0.632
+TR+JA,quota 8000 (floor(total/K) per language),HU,False,vs full concatenation,0.556 ± 0.027,0.564 ± 0.017,"-0.008 [-0.039, +0.024]",0.612,0.782,0.783
+TR+JA,quota 8000 (floor(total/K) per language),EN,False,vs TR-only,0.642 ± 0.006,0.549 ± 0.012,"+0.093 [+0.060, +0.126]",<0.001,<0.001,0.012
+TR+JA,quota 8000 (floor(total/K) per language),EN,False,vs full concatenation,0.642 ± 0.006,0.643 ± 0.007,"-0.001 [-0.025, +0.022]",0.913,0.936,0.927
+TR+KO,full concatenation,TR,True,vs in-language TR,0.956 ± 0.001,0.956 ± 0.001,"+0.000 [-0.003, +0.004]",0.892,0.922,0.797
+TR+KO,full concatenation,KO,True,vs in-language KO,0.754 ± 0.001,0.769 ± 0.017,"-0.015 [-0.056, +0.026]",0.487,0.517,0.281
+TR+KO,full concatenation,KO,True,vs TR-only,0.754 ± 0.001,0.441 ± 0.052,"+0.313 [+0.251, +0.370]",<0.001,<0.001,0.009
+TR+KO,full concatenation,JA,False,vs TR-only,0.736 ± 0.071,0.551 ± 0.032,"+0.185 [+0.138, +0.232]",<0.001,<0.001,0.021
+TR+KO,full concatenation,FI,False,vs TR-only,0.508 ± 0.044,0.557 ± 0.021,"-0.049 [-0.082, -0.017]",0.003,0.027,0.070
+TR+KO,full concatenation,HU,False,vs TR-only,0.535 ± 0.020,0.569 ± 0.018,"-0.034 [-0.062, -0.005]",0.019,0.060,0.017
+TR+KO,full concatenation,EN,False,vs TR-only,0.631 ± 0.028,0.549 ± 0.012,"+0.082 [+0.056, +0.108]",<0.001,<0.001,0.064
+TR+KO,quota 8000 (floor(total/K) per language),TR,True,vs in-language TR,0.904 ± 0.009,0.956 ± 0.001,"-0.052 [-0.060, -0.044]",<0.001,<0.001,0.006
+TR+KO,quota 8000 (floor(total/K) per language),TR,True,vs full concatenation,0.904 ± 0.009,0.956 ± 0.001,"-0.052 [-0.060, -0.044]",<0.001,<0.001,0.009
+TR+KO,quota 8000 (floor(total/K) per language),KO,True,vs in-language KO,0.773 ± 0.010,0.769 ± 0.017,"+0.004 [-0.033, +0.041]",0.800,0.853,0.725
+TR+KO,quota 8000 (floor(total/K) per language),KO,True,vs TR-only,0.773 ± 0.010,0.441 ± 0.052,"+0.332 [+0.277, +0.388]",<0.001,<0.001,0.010
+TR+KO,quota 8000 (floor(total/K) per language),KO,True,vs full concatenation,0.773 ± 0.010,0.754 ± 0.001,"+0.019 [-0.007, +0.046]",0.152,0.254,0.068
+TR+KO,quota 8000 (floor(total/K) per language),JA,False,vs TR-only,0.773 ± 0.004,0.551 ± 0.032,"+0.222 [+0.171, +0.278]",<0.001,<0.001,0.008
+TR+KO,quota 8000 (floor(total/K) per language),JA,False,vs full concatenation,0.773 ± 0.004,0.736 ± 0.071,"+0.038 [+0.007, +0.070]",0.016,0.336,0.476
+TR+KO,quota 8000 (floor(total/K) per language),FI,False,vs TR-only,0.505 ± 0.081,0.557 ± 0.021,"-0.053 [-0.089, -0.018]",0.002,0.340,0.451
+TR+KO,quota 8000 (floor(total/K) per language),FI,False,vs full concatenation,0.505 ± 0.081,0.508 ± 0.044,"-0.004 [-0.025, +0.018]",0.773,0.994,0.962
+TR+KO,quota 8000 (floor(total/K) per language),HU,False,vs TR-only,0.513 ± 0.007,0.569 ± 0.018,"-0.055 [-0.092, -0.019]",0.001,0.022,0.054
+TR+KO,quota 8000 (floor(total/K) per language),HU,False,vs full concatenation,0.513 ± 0.007,0.535 ± 0.020,"-0.022 [-0.048, +0.006]",0.104,0.305,0.299
+TR+KO,quota 8000 (floor(total/K) per language),EN,False,vs TR-only,0.619 ± 0.024,0.549 ± 0.012,"+0.070 [+0.039, +0.099]",<0.001,0.003,0.068
+TR+KO,quota 8000 (floor(total/K) per language),EN,False,vs full concatenation,0.619 ± 0.024,0.631 ± 0.028,"-0.012 [-0.036, +0.010]",0.295,0.557,0.645
+KO+EN,full concatenation,KO,True,vs in-language KO,0.761 ± 0.025,0.769 ± 0.017,"-0.008 [-0.048, +0.031]",0.679,0.764,0.750
+KO+EN,full concatenation,EN,True,vs in-language EN,0.784 ± 0.010,0.791 ± 0.010,"-0.007 [-0.019, +0.005]",0.273,0.398,0.160
+KO+EN,quota 8000 (floor(total/K) per language),TR,False,vs full concatenation,0.717 ± 0.002,0.725 ± 0.012,"-0.007 [-0.017, +0.001]",0.113,0.327,0.367
+KO+EN,quota 8000 (floor(total/K) per language),KO,True,vs in-language KO,0.771 ± 0.008,0.769 ± 0.017,"+0.002 [-0.034, +0.042]",0.901,0.915,0.900
+KO+EN,quota 8000 (floor(total/K) per language),KO,True,vs full concatenation,0.771 ± 0.008,0.761 ± 0.025,"+0.010 [-0.016, +0.038]",0.477,0.597,0.442
+KO+EN,quota 8000 (floor(total/K) per language),JA,False,vs full concatenation,0.863 ± 0.020,0.872 ± 0.010,"-0.009 [-0.027, +0.008]",0.302,0.573,0.613
+KO+EN,quota 8000 (floor(total/K) per language),FI,False,vs full concatenation,0.386 ± 0.011,0.425 ± 0.045,"-0.039 [-0.058, -0.021]",<0.001,0.133,0.293
+KO+EN,quota 8000 (floor(total/K) per language),HU,False,vs full concatenation,0.543 ± 0.021,0.521 ± 0.005,"+0.022 [-0.002, +0.044]",0.064,0.215,0.243
+KO+EN,quota 8000 (floor(total/K) per language),EN,True,vs in-language EN,0.781 ± 0.004,0.791 ± 0.010,"-0.010 [-0.026, +0.006]",0.212,0.354,0.298
+KO+EN,quota 8000 (floor(total/K) per language),EN,True,vs full concatenation,0.781 ± 0.004,0.784 ± 0.010,"-0.003 [-0.020, +0.013]",0.695,0.785,0.700
+TR+KO+EN,full concatenation,TR,True,vs in-language TR,0.950 ± 0.001,0.956 ± 0.001,"-0.006 [-0.010, -0.002]",0.005,0.026,<0.001
+TR+KO+EN,full concatenation,KO,True,vs in-language KO,0.776 ± 0.015,0.769 ± 0.017,"+0.007 [-0.033, +0.046]",0.708,0.769,0.367
+TR+KO+EN,full concatenation,KO,True,vs TR-only,0.776 ± 0.015,0.441 ± 0.052,"+0.335 [+0.276, +0.391]",<0.001,<0.001,0.013
+TR+KO+EN,full concatenation,JA,False,vs TR-only,0.847 ± 0.025,0.551 ± 0.032,"+0.296 [+0.241, +0.354]",<0.001,<0.001,0.011
+TR+KO+EN,full concatenation,FI,False,vs TR-only,0.454 ± 0.005,0.557 ± 0.021,"-0.104 [-0.149, -0.059]",<0.001,0.001,0.008
+TR+KO+EN,full concatenation,HU,False,vs TR-only,0.516 ± 0.030,0.569 ± 0.018,"-0.052 [-0.088, -0.019]",<0.001,0.084,0.197
+TR+KO+EN,full concatenation,EN,True,vs in-language EN,0.790 ± 0.003,0.791 ± 0.010,"-0.001 [-0.017, +0.015]",0.932,0.941,0.929
+TR+KO+EN,full concatenation,EN,True,vs TR-only,0.790 ± 0.003,0.549 ± 0.012,"+0.241 [+0.203, +0.275]",<0.001,<0.001,0.001
+TR+KO+EN,quota 8000 (floor(total/K) per language),TR,True,vs in-language TR,0.894 ± 0.006,0.956 ± 0.001,"-0.062 [-0.072, -0.052]",<0.001,<0.001,0.004
+TR+KO+EN,quota 8000 (floor(total/K) per language),TR,True,vs full concatenation,0.894 ± 0.006,0.950 ± 0.001,"-0.056 [-0.065, -0.047]",<0.001,<0.001,0.005
+TR+KO+EN,quota 8000 (floor(total/K) per language),KO,True,vs in-language KO,0.752 ± 0.012,0.769 ± 0.017,"-0.016 [-0.057, +0.021]",0.416,0.530,0.425
+TR+KO+EN,quota 8000 (floor(total/K) per language),KO,True,vs TR-only,0.752 ± 0.012,0.441 ± 0.052,"+0.311 [+0.254, +0.367]",<0.001,<0.001,0.007
+TR+KO+EN,quota 8000 (floor(total/K) per language),KO,True,vs full concatenation,0.752 ± 0.012,0.776 ± 0.015,"-0.023 [-0.050, +0.004]",0.097,0.256,0.229
+TR+KO+EN,quota 8000 (floor(total/K) per language),JA,False,vs TR-only,0.785 ± 0.077,0.551 ± 0.032,"+0.234 [+0.182, +0.288]",<0.001,<0.001,0.013
+TR+KO+EN,quota 8000 (floor(total/K) per language),JA,False,vs full concatenation,0.785 ± 0.077,0.847 ± 0.025,"-0.062 [-0.087, -0.039]",<0.001,0.193,0.382
+TR+KO+EN,quota 8000 (floor(total/K) per language),FI,False,vs TR-only,0.399 ± 0.011,0.557 ± 0.021,"-0.158 [-0.206, -0.113]",<0.001,<0.001,0.010
+TR+KO+EN,quota 8000 (floor(total/K) per language),FI,False,vs full concatenation,0.399 ± 0.011,0.454 ± 0.005,"-0.055 [-0.079, -0.032]",<0.001,0.002,0.020
+TR+KO+EN,quota 8000 (floor(total/K) per language),HU,False,vs TR-only,0.515 ± 0.024,0.569 ± 0.018,"-0.054 [-0.094, -0.013]",0.011,0.083,0.151
+TR+KO+EN,quota 8000 (floor(total/K) per language),HU,False,vs full concatenation,0.515 ± 0.024,0.516 ± 0.030,"-0.001 [-0.027, +0.026]",0.949,0.972,0.825
+TR+KO+EN,quota 8000 (floor(total/K) per language),EN,True,vs in-language EN,0.760 ± 0.011,0.791 ± 0.010,"-0.031 [-0.049, -0.013]",0.001,0.049,0.124
+TR+KO+EN,quota 8000 (floor(total/K) per language),EN,True,vs TR-only,0.760 ± 0.011,0.549 ± 0.012,"+0.210 [+0.175, +0.245]",<0.001,<0.001,0.002
+TR+KO+EN,quota 8000 (floor(total/K) per language),EN,True,vs full concatenation,0.760 ± 0.011,0.790 ± 0.003,"-0.030 [-0.048, -0.012]",0.003,0.021,0.046
+TR+KO+JA,full concatenation,TR,True,vs in-language TR,0.951 ± 0.004,0.956 ± 0.001,"-0.006 [-0.010, -0.002]",0.008,0.057,0.074
+TR+KO+JA,full concatenation,KO,True,vs in-language KO,0.764 ± 0.019,0.769 ± 0.017,"-0.005 [-0.044, +0.032]",0.809,0.830,0.735
+TR+KO+JA,full concatenation,KO,True,vs TR-only,0.764 ± 0.019,0.441 ± 0.052,"+0.323 [+0.265, +0.381]",<0.001,<0.001,0.008
+TR+KO+JA,full concatenation,JA,True,vs in-language JA,0.907 ± 0.009,0.926 ± 0.002,"-0.020 [-0.039, -0.001]",0.035,0.068,0.082
+TR+KO+JA,full concatenation,JA,True,vs TR-only,0.907 ± 0.009,0.551 ± 0.032,"+0.356 [+0.292, +0.418]",<0.001,<0.001,0.004
+TR+KO+JA,full concatenation,FI,False,vs TR-only,0.492 ± 0.077,0.557 ± 0.021,"-0.065 [-0.099, -0.029]",<0.001,0.067,0.222
+TR+KO+JA,full concatenation,HU,False,vs TR-only,0.525 ± 0.022,0.569 ± 0.018,"-0.044 [-0.077, -0.011]",0.005,0.022,0.008
+TR+KO+JA,full concatenation,EN,False,vs TR-only,0.664 ± 0.028,0.549 ± 0.012,"+0.115 [+0.085, +0.144]",<0.001,<0.001,0.033
+TR+KO+JA,quota 8000 (floor(total/K) per language),TR,True,vs in-language TR,0.898 ± 0.009,0.956 ± 0.001,"-0.058 [-0.066, -0.048]",<0.001,<0.001,0.006
+TR+KO+JA,quota 8000 (floor(total/K) per language),TR,True,vs full concatenation,0.898 ± 0.009,0.951 ± 0.004,"-0.052 [-0.061, -0.043]",<0.001,<0.001,0.003
+TR+KO+JA,quota 8000 (floor(total/K) per language),KO,True,vs in-language KO,0.772 ± 0.011,0.769 ± 0.017,"+0.003 [-0.040, +0.046]",0.846,0.907,0.807
+TR+KO+JA,quota 8000 (floor(total/K) per language),KO,True,vs TR-only,0.772 ± 0.011,0.441 ± 0.052,"+0.331 [+0.277, +0.383]",<0.001,<0.001,0.010
+TR+KO+JA,quota 8000 (floor(total/K) per language),KO,True,vs full concatenation,0.772 ± 0.011,0.764 ± 0.019,"+0.009 [-0.021, +0.038]",0.591,0.712,0.665
+TR+KO+JA,quota 8000 (floor(total/K) per language),JA,True,vs in-language JA,0.920 ± 0.004,0.926 ± 0.002,"-0.007 [-0.022, +0.007]",0.357,0.459,0.032
+TR+KO+JA,quota 8000 (floor(total/K) per language),JA,True,vs TR-only,0.920 ± 0.004,0.551 ± 0.032,"+0.369 [+0.307, +0.428]",<0.001,<0.001,0.002
+TR+KO+JA,quota 8000 (floor(total/K) per language),JA,True,vs full concatenation,0.920 ± 0.004,0.907 ± 0.009,"+0.013 [-0.001, +0.028]",0.068,0.180,0.211
+TR+KO+JA,quota 8000 (floor(total/K) per language),FI,False,vs TR-only,0.510 ± 0.021,0.557 ± 0.021,"-0.047 [-0.092, -0.003]",0.035,0.068,0.050
+TR+KO+JA,quota 8000 (floor(total/K) per language),FI,False,vs full concatenation,0.510 ± 0.021,0.492 ± 0.077,"+0.018 [-0.011, +0.043]",0.208,0.596,0.638
+TR+KO+JA,quota 8000 (floor(total/K) per language),HU,False,vs TR-only,0.539 ± 0.022,0.569 ± 0.018,"-0.030 [-0.069, +0.008]",0.136,0.273,0.286
+TR+KO+JA,quota 8000 (floor(total/K) per language),HU,False,vs full concatenation,0.539 ± 0.022,0.525 ± 0.022,"+0.014 [-0.013, +0.040]",0.309,0.564,0.581
+TR+KO+JA,quota 8000 (floor(total/K) per language),EN,False,vs TR-only,0.651 ± 0.018,0.549 ± 0.012,"+0.102 [+0.069, +0.136]",<0.001,<0.001,0.028
+TR+KO+JA,quota 8000 (floor(total/K) per language),EN,False,vs full concatenation,0.651 ± 0.018,0.664 ± 0.028,"-0.013 [-0.036, +0.009]",0.275,0.395,0.365
+TR+JA+FI+HU+EN,full concatenation,TR,True,vs in-language TR,0.951 ± 0.004,0.956 ± 0.001,"-0.005 [-0.009, -0.001]",0.006,0.101,0.201
+TR+JA+FI+HU+EN,full concatenation,KO,False,vs TR-only,0.464 ± 0.019,0.441 ± 0.052,"+0.023 [-0.022, +0.071]",0.293,0.408,0.361
+TR+JA+FI+HU+EN,full concatenation,JA,True,vs in-language JA,0.920 ± 0.007,0.926 ± 0.002,"-0.007 [-0.027, +0.011]",0.465,0.542,0.278
+TR+JA+FI+HU+EN,full concatenation,JA,True,vs TR-only,0.920 ± 0.007,0.551 ± 0.032,"+0.369 [+0.306, +0.429]",<0.001,<0.001,0.002
+TR+JA+FI+HU+EN,full concatenation,FI,True,vs in-language FI,0.649 ± 0.023,0.671 ± 0.033,"-0.022 [-0.057, +0.016]",0.226,0.325,0.181
+TR+JA+FI+HU+EN,full concatenation,FI,True,vs TR-only,0.649 ± 0.023,0.557 ± 0.021,"+0.092 [+0.043, +0.140]",0.001,0.008,0.064
+TR+JA+FI+HU+EN,full concatenation,HU,True,vs in-language HU,0.606 ± 0.016,0.647 ± 0.011,"-0.041 [-0.085, +0.004]",0.074,0.107,0.020
+TR+JA+FI+HU+EN,full concatenation,HU,True,vs TR-only,0.606 ± 0.016,0.569 ± 0.018,"+0.037 [-0.003, +0.078]",0.077,0.109,<0.001
+TR+JA+FI+HU+EN,full concatenation,EN,True,vs in-language EN,0.793 ± 0.017,0.791 ± 0.010,"+0.002 [-0.012, +0.016]",0.763,0.817,0.659
+TR+JA+FI+HU+EN,full concatenation,EN,True,vs TR-only,0.793 ± 0.017,0.549 ± 0.012,"+0.244 [+0.207, +0.278]",<0.001,<0.001,0.003
+TR+KO+FI+HU+EN,full concatenation,TR,True,vs in-language TR,0.951 ± 0.002,0.956 ± 0.001,"-0.005 [-0.010, -0.001]",0.014,0.054,0.008
+TR+KO+FI+HU+EN,full concatenation,KO,True,vs in-language KO,0.770 ± 0.017,0.769 ± 0.017,"+0.001 [-0.038, +0.041]",0.941,0.954,0.241
+TR+KO+FI+HU+EN,full concatenation,KO,True,vs TR-only,0.770 ± 0.017,0.441 ± 0.052,"+0.329 [+0.268, +0.386]",<0.001,<0.001,0.014
+TR+KO+FI+HU+EN,full concatenation,JA,False,vs TR-only,0.844 ± 0.018,0.551 ± 0.032,"+0.293 [+0.236, +0.354]",<0.001,<0.001,0.009
+TR+KO+FI+HU+EN,full concatenation,FI,True,vs in-language FI,0.669 ± 0.015,0.671 ± 0.033,"-0.002 [-0.042, +0.039]",0.902,0.923,0.935
+TR+KO+FI+HU+EN,full concatenation,FI,True,vs TR-only,0.669 ± 0.015,0.557 ± 0.021,"+0.111 [+0.064, +0.158]",<0.001,<0.001,<0.001
+TR+KO+FI+HU+EN,full concatenation,HU,True,vs in-language HU,0.588 ± 0.020,0.647 ± 0.011,"-0.059 [-0.103, -0.013]",0.015,0.034,0.021
+TR+KO+FI+HU+EN,full concatenation,HU,True,vs TR-only,0.588 ± 0.020,0.569 ± 0.018,"+0.019 [-0.019, +0.057]",0.304,0.333,0.020
+TR+KO+FI+HU+EN,full concatenation,EN,True,vs in-language EN,0.792 ± 0.011,0.791 ± 0.010,"+0.002 [-0.012, +0.015]",0.789,0.823,0.785
+TR+KO+FI+HU+EN,full concatenation,EN,True,vs TR-only,0.792 ± 0.011,0.549 ± 0.012,"+0.243 [+0.206, +0.278]",<0.001,<0.001,<0.001
+TR+KO+JA+HU+EN,full concatenation,TR,True,vs in-language TR,0.953 ± 0.004,0.956 ± 0.001,"-0.003 [-0.007, +0.001]",0.178,0.394,0.378
+TR+KO+JA+HU+EN,full concatenation,KO,True,vs in-language KO,0.753 ± 0.007,0.769 ± 0.017,"-0.016 [-0.059, +0.029]",0.475,0.520,0.368
+TR+KO+JA+HU+EN,full concatenation,KO,True,vs TR-only,0.753 ± 0.007,0.441 ± 0.052,"+0.312 [+0.254, +0.369]",<0.001,<0.001,0.007
+TR+KO+JA+HU+EN,full concatenation,JA,True,vs in-language JA,0.915 ± 0.002,0.926 ± 0.002,"-0.012 [-0.028, +0.002]",0.097,0.181,<0.001
+TR+KO+JA+HU+EN,full concatenation,JA,True,vs TR-only,0.915 ± 0.002,0.551 ± 0.032,"+0.364 [+0.299, +0.427]",<0.001,<0.001,0.003
+TR+KO+JA+HU+EN,full concatenation,FI,False,vs TR-only,0.501 ± 0.002,0.557 ± 0.021,"-0.056 [-0.100, -0.009]",0.017,0.038,0.043
+TR+KO+JA+HU+EN,full concatenation,HU,True,vs in-language HU,0.580 ± 0.017,0.647 ± 0.011,"-0.067 [-0.113, -0.020]",0.002,0.019,0.039
+TR+KO+JA+HU+EN,full concatenation,HU,True,vs TR-only,0.580 ± 0.017,0.569 ± 0.018,"+0.011 [-0.027, +0.048]",0.546,0.643,0.616
+TR+KO+JA+HU+EN,full concatenation,EN,True,vs in-language EN,0.798 ± 0.003,0.791 ± 0.010,"+0.008 [-0.007, +0.023]",0.334,0.480,0.297
+TR+KO+JA+HU+EN,full concatenation,EN,True,vs TR-only,0.798 ± 0.003,0.549 ± 0.012,"+0.249 [+0.213, +0.284]",<0.001,<0.001,<0.001
+TR+KO+JA+FI+EN,full concatenation,TR,True,vs in-language TR,0.949 ± 0.004,0.956 ± 0.001,"-0.007 [-0.012, -0.003]",<0.001,0.018,0.053
+TR+KO+JA+FI+EN,full concatenation,KO,True,vs in-language KO,0.753 ± 0.002,0.769 ± 0.017,"-0.016 [-0.053, +0.022]",0.390,0.476,0.197
+TR+KO+JA+FI+EN,full concatenation,KO,True,vs TR-only,0.753 ± 0.002,0.441 ± 0.052,"+0.312 [+0.252, +0.372]",<0.001,<0.001,0.010
+TR+KO+JA+FI+EN,full concatenation,JA,True,vs in-language JA,0.921 ± 0.004,0.926 ± 0.002,"-0.005 [-0.023, +0.010]",0.465,0.514,0.055
+TR+KO+JA+FI+EN,full concatenation,JA,True,vs TR-only,0.921 ± 0.004,0.551 ± 0.032,"+0.370 [+0.308, +0.430]",<0.001,<0.001,0.003
+TR+KO+JA+FI+EN,full concatenation,FI,True,vs in-language FI,0.669 ± 0.024,0.671 ± 0.033,"-0.002 [-0.037, +0.033]",0.867,0.901,0.946
+TR+KO+JA+FI+EN,full concatenation,FI,True,vs TR-only,0.669 ± 0.024,0.557 ± 0.021,"+0.111 [+0.064, +0.158]",<0.001,<0.001,0.001
+TR+KO+JA+FI+EN,full concatenation,HU,False,vs TR-only,0.534 ± 0.005,0.569 ± 0.018,"-0.035 [-0.072, -0.000]",0.049,0.125,0.105
+TR+KO+JA+FI+EN,full concatenation,EN,True,vs in-language EN,0.800 ± 0.007,0.791 ± 0.010,"+0.009 [-0.005, +0.025]",0.204,0.407,0.431
+TR+KO+JA+FI+EN,full concatenation,EN,True,vs TR-only,0.800 ± 0.007,0.549 ± 0.012,"+0.251 [+0.214, +0.286]",<0.001,<0.001,0.002
+TR+KO+JA+FI+HU,full concatenation,TR,True,vs in-language TR,0.953 ± 0.004,0.956 ± 0.001,"-0.003 [-0.007, +0.001]",0.166,0.277,0.176
+TR+KO+JA+FI+HU,full concatenation,KO,True,vs in-language KO,0.769 ± 0.015,0.769 ± 0.017,"+0.000 [-0.044, +0.044]",0.983,0.995,0.992
+TR+KO+JA+FI+HU,full concatenation,KO,True,vs TR-only,0.769 ± 0.015,0.441 ± 0.052,"+0.328 [+0.271, +0.382]",<0.001,<0.001,0.005
+TR+KO+JA+FI+HU,full concatenation,JA,True,vs in-language JA,0.924 ± 0.000,0.926 ± 0.002,"-0.003 [-0.016, +0.010]",0.682,0.708,0.184
+TR+KO+JA+FI+HU,full concatenation,JA,True,vs TR-only,0.924 ± 0.000,0.551 ± 0.032,"+0.373 [+0.311, +0.434]",<0.001,<0.001,0.002
+TR+KO+JA+FI+HU,full concatenation,FI,True,vs in-language FI,0.655 ± 0.014,0.671 ± 0.033,"-0.017 [-0.053, +0.020]",0.368,0.519,0.458
+TR+KO+JA+FI+HU,full concatenation,FI,True,vs TR-only,0.655 ± 0.014,0.557 ± 0.021,"+0.097 [+0.051, +0.142]",<0.001,0.001,0.040
+TR+KO+JA+FI+HU,full concatenation,HU,True,vs in-language HU,0.606 ± 0.029,0.647 ± 0.011,"-0.041 [-0.087, +0.006]",0.089,0.148,0.057
+TR+KO+JA+FI+HU,full concatenation,HU,True,vs TR-only,0.606 ± 0.029,0.569 ± 0.018,"+0.038 [+0.003, +0.072]",0.023,0.092,0.065
+TR+KO+JA+FI+HU,full concatenation,EN,False,vs TR-only,0.613 ± 0.008,0.549 ± 0.012,"+0.064 [+0.037, +0.092]",<0.001,0.001,0.018

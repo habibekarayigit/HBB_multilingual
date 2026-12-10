@@ -1,0 +1,7 @@
+source,mean_auroc,n_under,n_over,n_within,mean_abs_displacement,under_langs,over_langs
+TR,0.680461,3,2,0,0.258318,"KO,JA,EN","FI,HU"
+KO,0.729184,0,5,0,0.405596,,"TR,JA,FI,HU,EN"
+JA,0.648603,3,0,2,0.136144,"KO,HU,EN",
+FI,0.542427,5,0,0,0.342276,"TR,KO,JA,HU,EN",
+HU,0.603949,2,2,1,0.241148,"KO,EN","JA,FI"
+EN,0.776856,3,2,0,0.309268,"TR,KO,JA","FI,HU"

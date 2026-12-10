@@ -1,0 +1,13 @@
+targets,method,spearman_rho,mean_abs_rate_error
+"agg4 (KO, JA, FI, HU)",TR zero-shot,0.0,0.267169
+"agg4 (KO, JA, FI, HU)",PAME,-0.8,0.136748
+"agg4 (KO, JA, FI, HU)",A6 quota,-1.0,0.124019
+"agg4 (KO, JA, FI, HU)",ORACLE threshold,0.8,0.04791
+"five (KO, JA, FI, HU, EN)",TR zero-shot,0.5,0.250307
+"five (KO, JA, FI, HU, EN)",PAME,-0.3,0.128277
+"five (KO, JA, FI, HU, EN)",A6 quota,-1.0,0.132628
+"five (KO, JA, FI, HU, EN)",ORACLE threshold,0.9,0.04291
+six (+TR),TR zero-shot,0.371429,0.210714
+six (+TR),PAME,-0.142857,0.119627
+six (+TR),A6 quota,-1.0,0.128024
+six (+TR),ORACLE threshold,0.942857,0.03852

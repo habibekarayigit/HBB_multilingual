@@ -1,0 +1,8 @@
+target,selected,selected_label,dev_score,test_mf1_selected,test_mf1_main,diff_selected_minus_main,main_rank_dev,ranking_dev
+KO,main,PAME (main),0.680551,0.615537,0.615537,0.0,1.0,main > A4 > A6 > A3 > A2 > A1 > NAIVE_S3 > A9 > A5 > A7b > A7
+JA,A6,"A6 quantile decision, top round(pi_bar n)",0.651698,0.823374,0.811034,0.01234,3.0,A6 > A4 > main > A3 > A2 > A1 > NAIVE_S3 > A9 > A5 > A7b > A7
+FI,A4,A4 linear pool U = logit(mean_s sigma(u_s)),0.686355,0.613147,0.61168,0.001467,2.0,A4 > main > A3 > A6 > A2 > A9 > A1 > NAIVE_S3 > A5 > A7b > A7
+HU,A6,"A6 quantile decision, top round(pi_bar n)",0.674959,0.602753,0.626709,-0.023956,3.0,A6 > A4 > main > A3 > A2 > A1 > NAIVE_S3 > A9 > A5 > A7b > A7
+EN,A6,"A6 quantile decision, top round(pi_bar n)",0.653222,0.647786,0.662033,-0.014247,3.0,A6 > A4 > main > A3 > A2 > A1 > NAIVE_S3 > A9 > A5 > A7b > A7
+TR,A3,"A3 weighted pool, w_s ~ exp(10 * mean dev AUROC on C_{s,t})",0.657942,0.701586,0.687708,0.013878,2.0,A3 > main > A6 > A2 > A4 > A1 > NAIVE_S3 > A9 > A5 > A7b > A7
+agg4,,,,0.663703,0.66624,-0.002537,,

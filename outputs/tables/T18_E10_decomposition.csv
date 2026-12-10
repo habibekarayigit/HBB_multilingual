@@ -1,0 +1,37 @@
+target,step,from_row,to_row,mf1_from,mf1_to,diff,d_lo,d_hi,p
+KO,"1 TR zero-shot (0.5) -> TR + Steps 1+3, own anchor pi_train(TR)",TR-ZS,SS:TR@own,0.440894,0.532904,0.09201,0.060644,0.127476,0.0002
+KO,2 own anchor -> matched anchor pibar_t,SS:TR@own,SS:TR@pibar_t,0.532904,0.557533,0.024629,0.007725,0.042992,0.008799
+KO,3 TR + Steps 1+3 (matched anchor) -> PAME (adding the other four sources),SS:TR@pibar_t,PAME,0.557533,0.615537,0.058005,0.008742,0.103284,0.020198
+KO,total TR zero-shot -> PAME (= 1 + 2 + 3),TR-ZS,PAME,0.440894,0.615537,0.174643,0.126387,0.224484,0.0002
+KO,alt. TR seed-ensemble + Steps 1+3 (matched anchor) -> PAME,TRENS@pibar_t,PAME,0.571842,0.615537,0.043696,-0.010044,0.092606,0.116788
+KO,alt. dev-selected single source + Steps 1+3 (matched anchor) -> PAME,DEVSEL@pibar_t,PAME,0.569735,0.615537,0.045802,0.009292,0.075764,0.014799
+JA,"1 TR zero-shot (0.5) -> TR + Steps 1+3, own anchor pi_train(TR)",TR-ZS,SS:TR@own,0.551098,0.599919,0.048821,0.018767,0.083501,0.0012
+JA,2 own anchor -> matched anchor pibar_t,SS:TR@own,SS:TR@pibar_t,0.599919,0.617102,0.017183,-0.004853,0.038912,0.127987
+JA,3 TR + Steps 1+3 (matched anchor) -> PAME (adding the other four sources),SS:TR@pibar_t,PAME,0.617102,0.811034,0.193932,0.146819,0.244445,0.0002
+JA,total TR zero-shot -> PAME (= 1 + 2 + 3),TR-ZS,PAME,0.551098,0.811034,0.259937,0.209746,0.314632,0.0002
+JA,alt. TR seed-ensemble + Steps 1+3 (matched anchor) -> PAME,TRENS@pibar_t,PAME,0.642497,0.811034,0.168537,0.121926,0.23173,0.0002
+JA,alt. dev-selected single source + Steps 1+3 (matched anchor) -> PAME,DEVSEL@pibar_t,PAME,0.825899,0.811034,-0.014865,-0.042342,0.019984,0.509149
+FI,"1 TR zero-shot (0.5) -> TR + Steps 1+3, own anchor pi_train(TR)",TR-ZS,SS:TR@own,0.557344,0.566273,0.008929,-0.009363,0.030891,0.291771
+FI,2 own anchor -> matched anchor pibar_t,SS:TR@own,SS:TR@pibar_t,0.566273,0.567039,0.000766,-0.019386,0.019813,0.978702
+FI,3 TR + Steps 1+3 (matched anchor) -> PAME (adding the other four sources),SS:TR@pibar_t,PAME,0.567039,0.61168,0.044641,0.00199,0.08735,0.040596
+FI,total TR zero-shot -> PAME (= 1 + 2 + 3),TR-ZS,PAME,0.557344,0.61168,0.054335,0.014953,0.097921,0.009199
+FI,alt. TR seed-ensemble + Steps 1+3 (matched anchor) -> PAME,TRENS@pibar_t,PAME,0.581493,0.61168,0.030187,-0.010164,0.082361,0.120188
+FI,alt. dev-selected single source + Steps 1+3 (matched anchor) -> PAME,DEVSEL@pibar_t,PAME,0.53847,0.61168,0.07321,0.047102,0.105999,0.0002
+HU,"1 TR zero-shot (0.5) -> TR + Steps 1+3, own anchor pi_train(TR)",TR-ZS,SS:TR@own,0.568726,0.585288,0.016561,-0.002213,0.039979,0.084192
+HU,2 own anchor -> matched anchor pibar_t,SS:TR@own,SS:TR@pibar_t,0.585288,0.586224,0.000936,-0.010269,0.01158,0.865513
+HU,3 TR + Steps 1+3 (matched anchor) -> PAME (adding the other four sources),SS:TR@pibar_t,PAME,0.586224,0.626709,0.040485,0.000283,0.075429,0.048395
+HU,total TR zero-shot -> PAME (= 1 + 2 + 3),TR-ZS,PAME,0.568726,0.626709,0.057982,0.017662,0.096241,0.0042
+HU,alt. TR seed-ensemble + Steps 1+3 (matched anchor) -> PAME,TRENS@pibar_t,PAME,0.595365,0.626709,0.031343,-0.011684,0.07309,0.153985
+HU,alt. dev-selected single source + Steps 1+3 (matched anchor) -> PAME,DEVSEL@pibar_t,PAME,0.580096,0.626709,0.046613,0.015775,0.079162,0.0034
+EN,"1 TR zero-shot (0.5) -> TR + Steps 1+3, own anchor pi_train(TR)",TR-ZS,SS:TR@own,0.549304,0.621151,0.071847,0.042296,0.096173,0.0002
+EN,2 own anchor -> matched anchor pibar_t,SS:TR@own,SS:TR@pibar_t,0.621151,0.628077,0.006926,-0.008229,0.027082,0.311769
+EN,3 TR + Steps 1+3 (matched anchor) -> PAME (adding the other four sources),SS:TR@pibar_t,PAME,0.628077,0.662033,0.033956,0.002316,0.066829,0.035796
+EN,total TR zero-shot -> PAME (= 1 + 2 + 3),TR-ZS,PAME,0.549304,0.662033,0.112729,0.074976,0.151068,0.0002
+EN,alt. TR seed-ensemble + Steps 1+3 (matched anchor) -> PAME,TRENS@pibar_t,PAME,0.631271,0.662033,0.030762,-0.002818,0.066948,0.071593
+EN,alt. dev-selected single source + Steps 1+3 (matched anchor) -> PAME,DEVSEL@pibar_t,PAME,0.640979,0.662033,0.021054,-0.006195,0.048539,0.131187
+agg4,"1 TR zero-shot (0.5) -> TR + Steps 1+3, own anchor pi_train(TR)",TR-ZS,SS:TR@own,0.529516,0.571096,0.04158,0.029573,0.056782,0.0002
+agg4,2 own anchor -> matched anchor pibar_t,SS:TR@own,SS:TR@pibar_t,0.571096,0.581974,0.010878,0.002207,0.02034,0.018198
+agg4,3 TR + Steps 1+3 (matched anchor) -> PAME (adding the other four sources),SS:TR@pibar_t,PAME,0.581974,0.66624,0.084266,0.061126,0.105942,0.0002
+agg4,total TR zero-shot -> PAME (= 1 + 2 + 3),TR-ZS,PAME,0.529516,0.66624,0.136724,0.114633,0.160993,0.0002
+agg4,alt. TR seed-ensemble + Steps 1+3 (matched anchor) -> PAME,TRENS@pibar_t,PAME,0.597799,0.66624,0.068441,0.045822,0.095723,0.0002
+agg4,alt. dev-selected single source + Steps 1+3 (matched anchor) -> PAME,DEVSEL@pibar_t,PAME,0.62855,0.66624,0.03769,0.02322,0.054873,0.0002

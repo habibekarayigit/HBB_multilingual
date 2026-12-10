@@ -1,0 +1,67 @@
+target,config,label,dev_score,n_pseudo_targets,test_mf1,rank_dev,rank_test
+KO,main,PAME (main),0.680551,5,0.615537,1,3
+KO,A1,A1 no calibration: u_s = z_s - logit(pi_eff_s),0.62246,5,0.537909,6,7
+KO,A2,A2 in-language BCTS (C = {s}),0.645077,5,0.561646,5,6
+KO,A3,"A3 weighted pool, w_s ~ exp(10 * mean dev AUROC on C_{s,t})",0.67014,5,0.610137,4,4
+KO,A4,A4 linear pool U = logit(mean_s sigma(u_s)),0.676953,5,0.618363,2,2
+KO,A5,A5 argmax decision (q >= 0.5),0.528976,5,0.316815,9,10
+KO,A6,"A6 quantile decision, top round(pi_bar n)",0.675979,5,0.627024,3,1
+KO,A7,"A7 ML-EM prior on q, then argmax",0.355651,5,0.253165,11,11
+KO,A7b,"A7b ML-EM prior on q, then plug-in",0.458891,5,0.343051,10,9
+KO,A9,A9 ensemble without step 3 (argmax of sigma(U)),0.580705,5,0.57301,8,5
+KO,NAIVE_S3,naive ensemble + Step 3 (U = mean raw logit),0.62174,5,0.518388,7,8
+JA,main,PAME (main),0.645382,5,0.811034,3,3
+JA,A1,A1 no calibration: u_s = z_s - logit(pi_eff_s),0.601374,5,0.662389,6,7
+JA,A2,A2 in-language BCTS (C = {s}),0.619366,5,0.721843,5,6
+JA,A3,"A3 weighted pool, w_s ~ exp(10 * mean dev AUROC on C_{s,t})",0.630813,5,0.832145,4,1
+JA,A4,A4 linear pool U = logit(mean_s sigma(u_s)),0.645471,5,0.811034,2,3
+JA,A5,A5 argmax decision (q >= 0.5),0.490924,5,0.488763,9,10
+JA,A6,"A6 quantile decision, top round(pi_bar n)",0.651698,5,0.823374,1,2
+JA,A7,"A7 ML-EM prior on q, then argmax",0.333413,5,0.364929,11,11
+JA,A7b,"A7b ML-EM prior on q, then plug-in",0.416147,5,0.48957,10,9
+JA,A9,A9 ensemble without step 3 (argmax of sigma(U)),0.499889,5,0.756445,8,5
+JA,NAIVE_S3,naive ensemble + Step 3 (U = mean raw logit),0.594083,5,0.651615,7,8
+FI,main,PAME (main),0.684338,5,0.61168,2,3
+FI,A1,A1 no calibration: u_s = z_s - logit(pi_eff_s),0.615721,5,0.59463,7,5
+FI,A2,A2 in-language BCTS (C = {s}),0.653895,5,0.592475,5,6
+FI,A3,"A3 weighted pool, w_s ~ exp(10 * mean dev AUROC on C_{s,t})",0.681891,5,0.590408,3,7
+FI,A4,A4 linear pool U = logit(mean_s sigma(u_s)),0.686355,5,0.613147,1,2
+FI,A5,A5 argmax decision (q >= 0.5),0.594793,5,0.560432,9,8
+FI,A6,"A6 quantile decision, top round(pi_bar n)",0.670461,5,0.62638,4,1
+FI,A7,"A7 ML-EM prior on q, then argmax",0.373152,5,0.262982,11,11
+FI,A7b,"A7b ML-EM prior on q, then plug-in",0.496636,5,0.327748,10,10
+FI,A9,A9 ensemble without step 3 (argmax of sigma(U)),0.63235,5,0.403377,6,9
+FI,NAIVE_S3,naive ensemble + Step 3 (U = mean raw logit),0.603574,5,0.596213,8,4
+HU,main,PAME (main),0.653145,5,0.626709,3,3
+HU,A1,A1 no calibration: u_s = z_s - logit(pi_eff_s),0.592676,5,0.620408,6,6
+HU,A2,A2 in-language BCTS (C = {s}),0.623622,5,0.627493,5,2
+HU,A3,"A3 weighted pool, w_s ~ exp(10 * mean dev AUROC on C_{s,t})",0.639025,5,0.601767,4,8
+HU,A4,A4 linear pool U = logit(mean_s sigma(u_s)),0.65998,5,0.624957,2,4
+HU,A5,A5 argmax decision (q >= 0.5),0.45904,5,0.62925,9,1
+HU,A6,"A6 quantile decision, top round(pi_bar n)",0.674959,5,0.602753,1,7
+HU,A7,"A7 ML-EM prior on q, then argmax",0.33651,5,0.356028,11,11
+HU,A7b,"A7b ML-EM prior on q, then plug-in",0.44469,5,0.424629,10,10
+HU,A9,A9 ensemble without step 3 (argmax of sigma(U)),0.585007,5,0.53077,8,9
+HU,NAIVE_S3,naive ensemble + Step 3 (U = mean raw logit),0.587515,5,0.624324,7,5
+EN,main,PAME (main),0.646044,5,0.662033,3,2
+EN,A1,A1 no calibration: u_s = z_s - logit(pi_eff_s),0.614664,5,0.646105,6,7
+EN,A2,A2 in-language BCTS (C = {s}),0.634819,5,0.667619,5,1
+EN,A3,"A3 weighted pool, w_s ~ exp(10 * mean dev AUROC on C_{s,t})",0.643325,5,0.651011,4,4
+EN,A4,A4 linear pool U = logit(mean_s sigma(u_s)),0.647021,5,0.660784,2,3
+EN,A5,A5 argmax decision (q >= 0.5),0.559059,5,0.490993,9,10
+EN,A6,"A6 quantile decision, top round(pi_bar n)",0.653222,5,0.647786,1,6
+EN,A7,"A7 ML-EM prior on q, then argmax",0.335449,5,0.418733,11,11
+EN,A7b,"A7b ML-EM prior on q, then plug-in",0.438847,5,0.523032,10,9
+EN,A9,A9 ensemble without step 3 (argmax of sigma(U)),0.598507,5,0.60219,8,8
+EN,NAIVE_S3,naive ensemble + Step 3 (U = mean raw logit),0.603523,5,0.648361,7,5
+TR,main,PAME (main),0.656601,5,0.687708,2,4
+TR,A1,A1 no calibration: u_s = z_s - logit(pi_eff_s),0.64084,5,0.656138,6,8
+TR,A2,A2 in-language BCTS (C = {s}),0.652957,5,0.687415,4,5
+TR,A3,"A3 weighted pool, w_s ~ exp(10 * mean dev AUROC on C_{s,t})",0.657942,5,0.701586,1,1
+TR,A4,A4 linear pool U = logit(mean_s sigma(u_s)),0.652258,5,0.688135,5,3
+TR,A5,A5 argmax decision (q >= 0.5),0.529155,5,0.657271,9,7
+TR,A6,"A6 quantile decision, top round(pi_bar n)",0.65305,5,0.682167,3,6
+TR,A7,"A7 ML-EM prior on q, then argmax",0.327232,5,0.397822,11,11
+TR,A7b,"A7b ML-EM prior on q, then plug-in",0.422207,5,0.574363,10,10
+TR,A9,A9 ensemble without step 3 (argmax of sigma(U)),0.579465,5,0.695807,8,2
+TR,NAIVE_S3,naive ensemble + Step 3 (U = mean raw logit),0.63602,5,0.655898,7,9
