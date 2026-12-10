@@ -1,0 +1,2581 @@
+{
+  "dry_run": false,
+  "partial": false,
+  "sources": {
+    "EN:s42": {
+      "test_run_id": "xlm-roberta-base__EN__single_source__s42",
+      "dev_run_id": "xlm-roberta-base__EN__single_source__s42",
+      "eff_prior": 0.3309944803068575,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__EN__single_source__s42.csv",
+        "dev_file": "xlm-roberta-base__EN__single_source__s42.csv",
+        "dev_minus_test_mtime_s": 4.6,
+        "kind": "retrained (test and dev written by one process)",
+        "log_best_dev_macro_f1": 0.762436224489796,
+        "own_dev_macro_f1": 0.762436224489796,
+        "identical_to_v1_test_file": false,
+        "verified": true
+      }
+    },
+    "EN:s123": {
+      "test_run_id": "xlm-roberta-base__EN__single_source__s123",
+      "dev_run_id": "xlm-roberta-base__EN__single_source__s123",
+      "eff_prior": 0.3309944803068575,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__EN__single_source__s123.csv",
+        "dev_file": "xlm-roberta-base__EN__single_source__s123.csv",
+        "dev_minus_test_mtime_s": 4.5,
+        "kind": "retrained (test and dev written by one process)",
+        "log_best_dev_macro_f1": 0.760610458616386,
+        "own_dev_macro_f1": 0.760610458616386,
+        "identical_to_v1_test_file": false,
+        "verified": true
+      }
+    },
+    "EN:s456": {
+      "test_run_id": "xlm-roberta-base__EN__single_source__s456",
+      "dev_run_id": "xlm-roberta-base__EN__single_source__s456",
+      "eff_prior": 0.3309944803068575,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__EN__single_source__s456.csv",
+        "dev_file": "xlm-roberta-base__EN__single_source__s456.csv",
+        "dev_minus_test_mtime_s": 4.6,
+        "kind": "retrained (test and dev written by one process)",
+        "log_best_dev_macro_f1": 0.7643505315011667,
+        "own_dev_macro_f1": 0.7643505315011667,
+        "identical_to_v1_test_file": false,
+        "verified": true
+      }
+    },
+    "FI:s42": {
+      "test_run_id": "xlm-roberta-base__FI__single_source__s42",
+      "dev_run_id": "xlm-roberta-base__FI__single_source__s42",
+      "eff_prior": 0.5,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__FI__single_source__s42.csv",
+        "dev_file": "xlm-roberta-base__FI__single_source__s42.csv",
+        "dev_minus_test_mtime_s": 5.0,
+        "kind": "retrained (test and dev written by one process)",
+        "log_best_dev_macro_f1": 0.6735453675140943,
+        "own_dev_macro_f1": 0.6735453675140943,
+        "identical_to_v1_test_file": false,
+        "verified": true
+      }
+    },
+    "FI:s123": {
+      "test_run_id": "xlm-roberta-base__FI__single_source__s123",
+      "dev_run_id": "xlm-roberta-base__FI__single_source__s123",
+      "eff_prior": 0.5,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__FI__single_source__s123.csv",
+        "dev_file": "xlm-roberta-base__FI__single_source__s123.csv",
+        "dev_minus_test_mtime_s": 5.1,
+        "kind": "retrained (test and dev written by one process)",
+        "log_best_dev_macro_f1": 0.6830049261083744,
+        "own_dev_macro_f1": 0.6830049261083744,
+        "identical_to_v1_test_file": false,
+        "verified": true
+      }
+    },
+    "FI:s456": {
+      "test_run_id": "xlm-roberta-base__FI__single_source__s456",
+      "dev_run_id": "xlm-roberta-base__FI__single_source__s456",
+      "eff_prior": 0.5,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__FI__single_source__s456.csv",
+        "dev_file": "xlm-roberta-base__FI__single_source__s456.csv",
+        "dev_minus_test_mtime_s": 4.8,
+        "kind": "retrained (test and dev written by one process)",
+        "log_best_dev_macro_f1": 0.6853698630136986,
+        "own_dev_macro_f1": 0.6853698630136986,
+        "identical_to_v1_test_file": false,
+        "verified": true
+      }
+    },
+    "HU:s42": {
+      "test_run_id": "xlm-roberta-base__HU__single_source__s42",
+      "dev_run_id": "xlm-roberta-base__HU__single_source__s42",
+      "eff_prior": 0.5,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__HU__single_source__s42.csv",
+        "dev_file": "xlm-roberta-base__HU__single_source__s42.csv",
+        "dev_minus_test_mtime_s": 6.4,
+        "kind": "retrained (test and dev written by one process)",
+        "log_best_dev_macro_f1": 0.7474747474747474,
+        "own_dev_macro_f1": 0.7474747474747474,
+        "identical_to_v1_test_file": false,
+        "verified": true
+      }
+    },
+    "HU:s123": {
+      "test_run_id": "xlm-roberta-base__HU__single_source__s123",
+      "dev_run_id": "xlm-roberta-base__HU__single_source__s123",
+      "eff_prior": 0.5,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__HU__single_source__s123.csv",
+        "dev_file": "xlm-roberta-base__HU__single_source__s123.csv",
+        "dev_minus_test_mtime_s": 5.4,
+        "kind": "retrained (test and dev written by one process)",
+        "log_best_dev_macro_f1": 0.6992481203007519,
+        "own_dev_macro_f1": 0.6992481203007519,
+        "identical_to_v1_test_file": false,
+        "verified": true
+      }
+    },
+    "HU:s456": {
+      "test_run_id": "xlm-roberta-base__HU__single_source__s456",
+      "dev_run_id": "xlm-roberta-base__HU__single_source__s456",
+      "eff_prior": 0.5,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__HU__single_source__s456.csv",
+        "dev_file": "xlm-roberta-base__HU__single_source__s456.csv",
+        "dev_minus_test_mtime_s": 4.9,
+        "kind": "retrained (test and dev written by one process)",
+        "log_best_dev_macro_f1": 0.7,
+        "own_dev_macro_f1": 0.7,
+        "identical_to_v1_test_file": false,
+        "verified": true
+      }
+    },
+    "JA:s42": {
+      "test_run_id": "xlm-roberta-base__JA__single_source__s42",
+      "dev_run_id": "xlm-roberta-base__JA__single_source__s42",
+      "eff_prior": 0.5,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__JA__single_source__s42.csv",
+        "dev_file": "xlm-roberta-base__JA__single_source__s42.csv",
+        "dev_minus_test_mtime_s": 3.8,
+        "kind": "retrained (test and dev written by one process)",
+        "log_best_dev_macro_f1": 0.882420042491908,
+        "own_dev_macro_f1": 0.882420042491908,
+        "identical_to_v1_test_file": false,
+        "verified": true
+      }
+    },
+    "JA:s123": {
+      "test_run_id": "xlm-roberta-base__JA__single_source__s123",
+      "dev_run_id": "xlm-roberta-base__JA__single_source__s123",
+      "eff_prior": 0.5,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__JA__single_source__s123.csv",
+        "dev_file": "xlm-roberta-base__JA__single_source__s123.csv",
+        "dev_minus_test_mtime_s": 3.9,
+        "kind": "retrained (test and dev written by one process)",
+        "log_best_dev_macro_f1": 0.896707943219571,
+        "own_dev_macro_f1": 0.896707943219571,
+        "identical_to_v1_test_file": false,
+        "verified": true
+      }
+    },
+    "JA:s456": {
+      "test_run_id": "xlm-roberta-base__JA__single_source__s456",
+      "dev_run_id": "xlm-roberta-base__JA__single_source__s456",
+      "eff_prior": 0.5,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__JA__single_source__s456.csv",
+        "dev_file": "xlm-roberta-base__JA__single_source__s456.csv",
+        "dev_minus_test_mtime_s": 3.4,
+        "kind": "retrained (test and dev written by one process)",
+        "log_best_dev_macro_f1": 0.9004319032536712,
+        "own_dev_macro_f1": 0.9004319032536712,
+        "identical_to_v1_test_file": false,
+        "verified": true
+      }
+    },
+    "KO:s42": {
+      "test_run_id": "xlm-roberta-base__KO__single_source__s42",
+      "dev_run_id": "xlm-roberta-base__KO__single_source__s42",
+      "eff_prior": 0.5585106382978723,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__KO__single_source__s42.csv",
+        "dev_file": "xlm-roberta-base__KO__single_source__s42.csv",
+        "dev_minus_test_mtime_s": 4.1,
+        "kind": "retrained (test and dev written by one process)",
+        "log_best_dev_macro_f1": 0.7578965827141009,
+        "own_dev_macro_f1": 0.7578965827141009,
+        "identical_to_v1_test_file": true,
+        "v1_log_best_dev_macro_f1": 0.7578965827141009,
+        "retrain_reproduced_v1": true,
+        "verified": true
+      }
+    },
+    "KO:s123": {
+      "test_run_id": "xlm-roberta-base__KO__single_source__s123",
+      "dev_run_id": "xlm-roberta-base__KO__single_source__s123",
+      "eff_prior": 0.5585106382978723,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__KO__single_source__s123.csv",
+        "dev_file": "xlm-roberta-base__KO__single_source__s123.csv",
+        "dev_minus_test_mtime_s": 4.9,
+        "kind": "retrained (test and dev written by one process)",
+        "log_best_dev_macro_f1": 0.7931702165111776,
+        "own_dev_macro_f1": 0.7931702165111776,
+        "identical_to_v1_test_file": false,
+        "verified": true
+      }
+    },
+    "KO:s456": {
+      "test_run_id": "xlm-roberta-base__KO__single_source__s456",
+      "dev_run_id": "xlm-roberta-base__KO__single_source__s456",
+      "eff_prior": 0.5585106382978723,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__KO__single_source__s456.csv",
+        "dev_file": "xlm-roberta-base__KO__single_source__s456.csv",
+        "dev_minus_test_mtime_s": 4.9,
+        "kind": "retrained (test and dev written by one process)",
+        "log_best_dev_macro_f1": 0.7666335650446872,
+        "own_dev_macro_f1": 0.7666335650446872,
+        "identical_to_v1_test_file": true,
+        "v1_log_best_dev_macro_f1": 0.7666335650446872,
+        "retrain_reproduced_v1": true,
+        "verified": true
+      }
+    },
+    "TR:s42": {
+      "test_run_id": "xlm-roberta-base__TR__single_source__s42",
+      "dev_run_id": "xlm-roberta-base__TR__single_source__s42__devpred",
+      "eff_prior": 0.342069550466497,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__TR__single_source__s42.csv",
+        "dev_file": "xlm-roberta-base__TR__single_source__s42__devpred.csv",
+        "dev_minus_test_mtime_s": 157285.6,
+        "kind": "TR saved model evaluated on dev",
+        "log_best_dev_macro_f1": 0.9525210123463741,
+        "own_dev_macro_f1": 0.9525210123463741,
+        "verified": true
+      }
+    },
+    "TR:s123": {
+      "test_run_id": "xlm-roberta-base__TR__single_source__s123",
+      "dev_run_id": "xlm-roberta-base__TR__single_source__s123__devpred",
+      "eff_prior": 0.342069550466497,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__TR__single_source__s123.csv",
+        "dev_file": "xlm-roberta-base__TR__single_source__s123__devpred.csv",
+        "dev_minus_test_mtime_s": 156919.6,
+        "kind": "TR saved model evaluated on dev",
+        "log_best_dev_macro_f1": 0.9557217035567831,
+        "own_dev_macro_f1": 0.9557217035567831,
+        "verified": true
+      }
+    },
+    "TR:s456": {
+      "test_run_id": "xlm-roberta-base__TR__single_source__s456",
+      "dev_run_id": "xlm-roberta-base__TR__single_source__s456__devpred",
+      "eff_prior": 0.342069550466497,
+      "complete": true,
+      "pairing": {
+        "test_file": "xlm-roberta-base__TR__single_source__s456.csv",
+        "dev_file": "xlm-roberta-base__TR__single_source__s456__devpred.csv",
+        "dev_minus_test_mtime_s": 156549.5,
+        "kind": "TR saved model evaluated on dev",
+        "log_best_dev_macro_f1": 0.9549557487359481,
+        "own_dev_macro_f1": 0.9549557487359481,
+        "verified": true
+      }
+    }
+  },
+  "train_prior": {
+    "TR": 0.342069550466497,
+    "KO": 0.5585106382978723,
+    "JA": 0.4251207729468599,
+    "FI": 0.35714285714285715,
+    "HU": 0.55,
+    "EN": 0.3309944803068575
+  },
+  "notes": [],
+  "skipped": [],
+  "targets": {
+    "KO": {
+      "best_label_free_single": "EN",
+      "seeds": {
+        "42": {
+          "main": {
+            "TR": {
+              "a": 0.08984649873084376,
+              "b": 0.11350031953363737,
+              "C": [
+                "JA",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "JA": {
+              "a": 0.15674217153661765,
+              "b": 0.24262767043409525,
+              "C": [
+                "TR",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "FI": {
+              "a": 0.34004680078821037,
+              "b": 0.16319719111407135,
+              "C": [
+                "TR",
+                "JA",
+                "HU",
+                "EN"
+              ]
+            },
+            "HU": {
+              "a": 1.0420625346494217,
+              "b": 0.07691624188254557,
+              "C": [
+                "TR",
+                "JA",
+                "FI",
+                "EN"
+              ]
+            },
+            "EN": {
+              "a": 0.33575640297052733,
+              "b": 0.10734373792188662,
+              "C": [
+                "TR",
+                "JA",
+                "FI",
+                "HU"
+              ]
+            }
+          }
+        },
+        "123": {
+          "main": {
+            "TR": {
+              "a": 0.088965135979338,
+              "b": 0.14970560826127596,
+              "C": [
+                "JA",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "JA": {
+              "a": 0.1252314980393318,
+              "b": 0.33805887693364595,
+              "C": [
+                "TR",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "FI": {
+              "a": 0.25463773616279234,
+              "b": 0.08097148902937913,
+              "C": [
+                "TR",
+                "JA",
+                "HU",
+                "EN"
+              ]
+            },
+            "HU": {
+              "a": 0.41286660423902666,
+              "b": 0.14155499227671667,
+              "C": [
+                "TR",
+                "JA",
+                "FI",
+                "EN"
+              ]
+            },
+            "EN": {
+              "a": 0.4262761341473133,
+              "b": 0.1877697932748035,
+              "C": [
+                "TR",
+                "JA",
+                "FI",
+                "HU"
+              ]
+            }
+          }
+        },
+        "456": {
+          "main": {
+            "TR": {
+              "a": 0.07938369986750636,
+              "b": 0.05197605357866921,
+              "C": [
+                "JA",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "JA": {
+              "a": 0.1308888744511146,
+              "b": 0.31269514402839516,
+              "C": [
+                "TR",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "FI": {
+              "a": 0.09982692163456665,
+              "b": 0.10498884796977133,
+              "C": [
+                "TR",
+                "JA",
+                "HU",
+                "EN"
+              ]
+            },
+            "HU": {
+              "a": 0.29158043274511863,
+              "b": 0.029796104872706657,
+              "C": [
+                "TR",
+                "JA",
+                "FI",
+                "EN"
+              ]
+            },
+            "EN": {
+              "a": 0.3592320131633235,
+              "b": 0.09722906458779507,
+              "C": [
+                "TR",
+                "JA",
+                "FI",
+                "HU"
+              ]
+            }
+          }
+        }
+      },
+      "pi_bar": 0.4010655321726143,
+      "true_rate": 0.6610169491525424,
+      "k_star": {
+        "42": 89,
+        "123": 85,
+        "456": 84
+      },
+      "A3_weights": {
+        "42": {
+          "TR": 0.15864583689458261,
+          "JA": 0.17667358722326681,
+          "FI": 0.049642901987539616,
+          "HU": 0.156991523264146,
+          "EN": 0.458046150630465
+        },
+        "123": {
+          "TR": 0.15750119642619528,
+          "JA": 0.16033360694293702,
+          "FI": 0.05446532470845857,
+          "HU": 0.10489041948330637,
+          "EN": 0.5228094524391027
+        },
+        "456": {
+          "TR": 0.18892176256477033,
+          "JA": 0.17568383811374816,
+          "FI": 0.044896489041377774,
+          "HU": 0.08430003046994443,
+          "EN": 0.5061978798101593
+        }
+      },
+      "A3_dev_auroc": {
+        "42": {
+          "TR": 0.6644392958476744,
+          "JA": 0.6752022571680282,
+          "FI": 0.5482574100902824,
+          "HU": 0.6633910493550152,
+          "EN": 0.7704688626213954
+        },
+        "123": {
+          "TR": 0.6634631371188213,
+          "JA": 0.6652455004535582,
+          "FI": 0.5572762571893255,
+          "HU": 0.6228114497828916,
+          "EN": 0.7834415378592644
+        },
+        "456": {
+          "TR": 0.6609836122104336,
+          "JA": 0.6537189152700495,
+          "FI": 0.5172862744052618,
+          "HU": 0.5802885373885638,
+          "EN": 0.7595430807090604
+        }
+      },
+      "A2_calib": {
+        "42": {
+          "TR": {
+            "a": 0.5796755639233957,
+            "b": 0.5146589478145619,
+            "C": [
+              "TR"
+            ]
+          },
+          "JA": {
+            "a": 0.4739409755492094,
+            "b": -0.014599479832267179,
+            "C": [
+              "JA"
+            ]
+          },
+          "FI": {
+            "a": 0.581006324656248,
+            "b": -0.31812602963842534,
+            "C": [
+              "FI"
+            ]
+          },
+          "HU": {
+            "a": 1.2790369023358414,
+            "b": -0.30280354700106354,
+            "C": [
+              "HU"
+            ]
+          },
+          "EN": {
+            "a": 0.5722846260745398,
+            "b": 0.49583349866767357,
+            "C": [
+              "EN"
+            ]
+          }
+        },
+        "123": {
+          "TR": {
+            "a": 0.5718133253488472,
+            "b": 0.5748578776551126,
+            "C": [
+              "TR"
+            ]
+          },
+          "JA": {
+            "a": 0.3956030983260073,
+            "b": 0.026826959629684646,
+            "C": [
+              "JA"
+            ]
+          },
+          "FI": {
+            "a": 2.408253533662025,
+            "b": 0.334190359925992,
+            "C": [
+              "FI"
+            ]
+          },
+          "HU": {
+            "a": 0.5934186854012982,
+            "b": -0.0970671069793071,
+            "C": [
+              "HU"
+            ]
+          },
+          "EN": {
+            "a": 0.6779329327892656,
+            "b": 0.5522942109128618,
+            "C": [
+              "EN"
+            ]
+          }
+        },
+        "456": {
+          "TR": {
+            "a": 0.586766979530777,
+            "b": 0.421402472553776,
+            "C": [
+              "TR"
+            ]
+          },
+          "JA": {
+            "a": 0.3860942463097467,
+            "b": -0.013773807572730529,
+            "C": [
+              "JA"
+            ]
+          },
+          "FI": {
+            "a": 0.474243794994577,
+            "b": 0.10644459841502701,
+            "C": [
+              "FI"
+            ]
+          },
+          "HU": {
+            "a": 1.4324053646240813,
+            "b": 0.4955625603885113,
+            "C": [
+              "HU"
+            ]
+          },
+          "EN": {
+            "a": 0.6175088201328564,
+            "b": 0.5182034984848222,
+            "C": [
+              "EN"
+            ]
+          }
+        }
+      },
+      "A7_em": {
+        "42": [
+          0.05,
+          true
+        ],
+        "123": [
+          0.05,
+          true
+        ],
+        "456": [
+          0.05,
+          true
+        ]
+      },
+      "A8_calib": {
+        "42": {
+          "TR": {
+            "a": 0.08984649873084376,
+            "b": 0.11350031953363737,
+            "C": [
+              "JA",
+              "FI",
+              "HU",
+              "EN"
+            ]
+          }
+        },
+        "123": {
+          "TR": {
+            "a": 0.088965135979338,
+            "b": 0.14970560826127596,
+            "C": [
+              "JA",
+              "FI",
+              "HU",
+              "EN"
+            ]
+          }
+        },
+        "456": {
+          "TR": {
+            "a": 0.07938369986750636,
+            "b": 0.05197605357866921,
+            "C": [
+              "JA",
+              "FI",
+              "HU",
+              "EN"
+            ]
+          }
+        }
+      }
+    },
+    "JA": {
+      "best_label_free_single": "EN",
+      "seeds": {
+        "42": {
+          "main": {
+            "TR": {
+              "a": 0.10255186674783025,
+              "b": 0.13327685693107405,
+              "C": [
+                "KO",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "KO": {
+              "a": 0.8085190613955743,
+              "b": -0.36234410281953594,
+              "C": [
+                "TR",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "FI": {
+              "a": 0.4298551403760084,
+              "b": 0.15464439432253066,
+              "C": [
+                "TR",
+                "KO",
+                "HU",
+                "EN"
+              ]
+            },
+            "HU": {
+              "a": 0.8047893168809834,
+              "b": 0.10747018700304334,
+              "C": [
+                "TR",
+                "KO",
+                "FI",
+                "EN"
+              ]
+            },
+            "EN": {
+              "a": 0.2804195654087726,
+              "b": 0.12050272609811724,
+              "C": [
+                "TR",
+                "KO",
+                "FI",
+                "HU"
+              ]
+            }
+          }
+        },
+        "123": {
+          "main": {
+            "TR": {
+              "a": 0.09468932166312519,
+              "b": 0.17588374129374,
+              "C": [
+                "KO",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "KO": {
+              "a": 0.594637990729001,
+              "b": -0.7749619231451872,
+              "C": [
+                "TR",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "FI": {
+              "a": 0.3084426612825356,
+              "b": 0.06454624363222983,
+              "C": [
+                "TR",
+                "KO",
+                "HU",
+                "EN"
+              ]
+            },
+            "HU": {
+              "a": 0.26896806421790537,
+              "b": 0.14852724036562343,
+              "C": [
+                "TR",
+                "KO",
+                "FI",
+                "EN"
+              ]
+            },
+            "EN": {
+              "a": 0.3277153007094791,
+              "b": 0.19241897327828034,
+              "C": [
+                "TR",
+                "KO",
+                "FI",
+                "HU"
+              ]
+            }
+          }
+        },
+        "456": {
+          "main": {
+            "TR": {
+              "a": 0.08316436164430528,
+              "b": 0.069558568998575,
+              "C": [
+                "KO",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "KO": {
+              "a": 0.6173557585393675,
+              "b": -0.5482833825516777,
+              "C": [
+                "TR",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "FI": {
+              "a": 0.22520871389767488,
+              "b": 0.19698049803682238,
+              "C": [
+                "TR",
+                "KO",
+                "HU",
+                "EN"
+              ]
+            },
+            "HU": {
+              "a": 0.27264643272145805,
+              "b": 0.05831427045884272,
+              "C": [
+                "TR",
+                "KO",
+                "FI",
+                "EN"
+              ]
+            },
+            "EN": {
+              "a": 0.2879414228321144,
+              "b": 0.12857820805230868,
+              "C": [
+                "TR",
+                "KO",
+                "FI",
+                "HU"
+              ]
+            }
+          }
+        }
+      },
+      "pi_bar": 0.4277435052428168,
+      "true_rate": 0.4253731343283582,
+      "k_star": {
+        "42": 107,
+        "123": 104,
+        "456": 106
+      },
+      "A3_weights": {
+        "42": {
+          "TR": 0.21463531158822405,
+          "KO": 0.23262084825204196,
+          "FI": 0.0589862914524699,
+          "HU": 0.10194942873974318,
+          "EN": 0.39180811996752096
+        },
+        "123": {
+          "TR": 0.2090030321377684,
+          "KO": 0.2837335559262466,
+          "FI": 0.052841001262069344,
+          "HU": 0.0656512644451344,
+          "EN": 0.38877114622878123
+        },
+        "456": {
+          "TR": 0.20582955210307707,
+          "KO": 0.2702094540122485,
+          "FI": 0.06813772012822597,
+          "HU": 0.08220092878386244,
+          "EN": 0.37362234497258606
+        }
+      },
+      "A3_dev_auroc": {
+        "42": {
+          "TR": 0.6875607758722657,
+          "KO": 0.6956077263402867,
+          "FI": 0.5583972464630272,
+          "HU": 0.6131144289652093,
+          "EN": 0.7477439626057225
+        },
+        "123": {
+          "TR": 0.6896325817498472,
+          "KO": 0.7202012672236145,
+          "FI": 0.5521264486218791,
+          "HU": 0.5738333918764099,
+          "EN": 0.7516967915260562
+        },
+        "456": {
+          "TR": 0.680912316528301,
+          "KO": 0.7081272169823591,
+          "FI": 0.5703605708999563,
+          "HU": 0.58912413570392,
+          "EN": 0.7405320270417091
+        }
+      },
+      "A2_calib": {
+        "42": {
+          "TR": {
+            "a": 0.5796755639233957,
+            "b": 0.5146589478145619,
+            "C": [
+              "TR"
+            ]
+          },
+          "KO": {
+            "a": 1.2867548289457096,
+            "b": -0.5832750859920725,
+            "C": [
+              "KO"
+            ]
+          },
+          "FI": {
+            "a": 0.581006324656248,
+            "b": -0.31812602963842534,
+            "C": [
+              "FI"
+            ]
+          },
+          "HU": {
+            "a": 1.2790369023358414,
+            "b": -0.30280354700106354,
+            "C": [
+              "HU"
+            ]
+          },
+          "EN": {
+            "a": 0.5722846260745398,
+            "b": 0.49583349866767357,
+            "C": [
+              "EN"
+            ]
+          }
+        },
+        "123": {
+          "TR": {
+            "a": 0.5718133253488472,
+            "b": 0.5748578776551126,
+            "C": [
+              "TR"
+            ]
+          },
+          "KO": {
+            "a": 0.9018179374183257,
+            "b": 0.16929160323816533,
+            "C": [
+              "KO"
+            ]
+          },
+          "FI": {
+            "a": 2.408253533662025,
+            "b": 0.334190359925992,
+            "C": [
+              "FI"
+            ]
+          },
+          "HU": {
+            "a": 0.5934186854012982,
+            "b": -0.0970671069793071,
+            "C": [
+              "HU"
+            ]
+          },
+          "EN": {
+            "a": 0.6779329327892656,
+            "b": 0.5522942109128618,
+            "C": [
+              "EN"
+            ]
+          }
+        },
+        "456": {
+          "TR": {
+            "a": 0.586766979530777,
+            "b": 0.421402472553776,
+            "C": [
+              "TR"
+            ]
+          },
+          "KO": {
+            "a": 1.089141303078154,
+            "b": -0.43174967914557066,
+            "C": [
+              "KO"
+            ]
+          },
+          "FI": {
+            "a": 0.474243794994577,
+            "b": 0.10644459841502701,
+            "C": [
+              "FI"
+            ]
+          },
+          "HU": {
+            "a": 1.4324053646240813,
+            "b": 0.4955625603885113,
+            "C": [
+              "HU"
+            ]
+          },
+          "EN": {
+            "a": 0.6175088201328564,
+            "b": 0.5182034984848222,
+            "C": [
+              "EN"
+            ]
+          }
+        }
+      },
+      "A7_em": {
+        "42": [
+          0.05,
+          true
+        ],
+        "123": [
+          0.05,
+          true
+        ],
+        "456": [
+          0.05,
+          true
+        ]
+      },
+      "A8_calib": {
+        "42": {
+          "TR": {
+            "a": 0.10255186674783025,
+            "b": 0.13327685693107405,
+            "C": [
+              "KO",
+              "FI",
+              "HU",
+              "EN"
+            ]
+          }
+        },
+        "123": {
+          "TR": {
+            "a": 0.09468932166312519,
+            "b": 0.17588374129374,
+            "C": [
+              "KO",
+              "FI",
+              "HU",
+              "EN"
+            ]
+          }
+        },
+        "456": {
+          "TR": {
+            "a": 0.08316436164430528,
+            "b": 0.069558568998575,
+            "C": [
+              "KO",
+              "FI",
+              "HU",
+              "EN"
+            ]
+          }
+        }
+      }
+    },
+    "FI": {
+      "best_label_free_single": "EN",
+      "seeds": {
+        "42": {
+          "main": {
+            "TR": {
+              "a": 0.08372041449591056,
+              "b": 0.18650449085214632,
+              "C": [
+                "KO",
+                "JA",
+                "HU",
+                "EN"
+              ]
+            },
+            "KO": {
+              "a": 0.9397140607068214,
+              "b": -0.5204187957894362,
+              "C": [
+                "TR",
+                "JA",
+                "HU",
+                "EN"
+              ]
+            },
+            "JA": {
+              "a": 0.15388747501329716,
+              "b": 0.21999013700629183,
+              "C": [
+                "TR",
+                "KO",
+                "HU",
+                "EN"
+              ]
+            },
+            "HU": {
+              "a": 1.114043988498308,
+              "b": 0.21464340082835542,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "EN"
+              ]
+            },
+            "EN": {
+              "a": 0.42314415072704736,
+              "b": 0.5938200876437468,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "HU"
+              ]
+            }
+          }
+        },
+        "123": {
+          "main": {
+            "TR": {
+              "a": 0.07375944544004578,
+              "b": 0.2001954420356717,
+              "C": [
+                "KO",
+                "JA",
+                "HU",
+                "EN"
+              ]
+            },
+            "KO": {
+              "a": 0.7454519234054815,
+              "b": -0.772035278726104,
+              "C": [
+                "TR",
+                "JA",
+                "HU",
+                "EN"
+              ]
+            },
+            "JA": {
+              "a": 0.10776984548241476,
+              "b": 0.2841190928054244,
+              "C": [
+                "TR",
+                "KO",
+                "HU",
+                "EN"
+              ]
+            },
+            "HU": {
+              "a": 0.3791584795707985,
+              "b": 0.22724459052574617,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "EN"
+              ]
+            },
+            "EN": {
+              "a": 0.5103238340673389,
+              "b": 0.662990171656842,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "HU"
+              ]
+            }
+          }
+        },
+        "456": {
+          "main": {
+            "TR": {
+              "a": 0.07493134134554352,
+              "b": 0.13761954758681136,
+              "C": [
+                "KO",
+                "JA",
+                "HU",
+                "EN"
+              ]
+            },
+            "KO": {
+              "a": 0.7121732249717206,
+              "b": -0.5273448559604896,
+              "C": [
+                "TR",
+                "JA",
+                "HU",
+                "EN"
+              ]
+            },
+            "JA": {
+              "a": 0.12072976192259423,
+              "b": 0.3264090934018036,
+              "C": [
+                "TR",
+                "KO",
+                "HU",
+                "EN"
+              ]
+            },
+            "HU": {
+              "a": 0.30160105194782083,
+              "b": 0.09149417565616984,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "EN"
+              ]
+            },
+            "EN": {
+              "a": 0.43650033628216506,
+              "b": 0.5584552482524426,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "HU"
+              ]
+            }
+          }
+        }
+      },
+      "pi_bar": 0.44133908840361735,
+      "true_rate": 0.3568181818181818,
+      "k_star": {
+        "42": 229,
+        "123": 245,
+        "456": 238
+      },
+      "A3_weights": {
+        "42": {
+          "TR": 0.10755333039377699,
+          "KO": 0.24085872233542213,
+          "JA": 0.12068677099020261,
+          "HU": 0.08154270805069365,
+          "EN": 0.44935846822990466
+        },
+        "123": {
+          "TR": 0.10289080445780298,
+          "KO": 0.2874366997838778,
+          "JA": 0.08515547126488823,
+          "HU": 0.05448711946503742,
+          "EN": 0.47002990502839354
+        },
+        "456": {
+          "TR": 0.13294061645778604,
+          "KO": 0.2782261359359532,
+          "JA": 0.09160929900539345,
+          "HU": 0.04060541890550711,
+          "EN": 0.4566185296953602
+        }
+      },
+      "A3_dev_auroc": {
+        "42": {
+          "TR": 0.6650020118614992,
+          "KO": 0.7456243844600241,
+          "JA": 0.6765231817071986,
+          "HU": 0.6373160205531719,
+          "EN": 0.8079854236813032
+        },
+        "123": {
+          "TR": 0.6629396636165171,
+          "KO": 0.7656731022518736,
+          "JA": 0.6440207020664613,
+          "HU": 0.5993692694833525,
+          "EN": 0.8148524681588036
+        },
+        "456": {
+          "TR": 0.6669232723486823,
+          "KO": 0.7407764409418545,
+          "JA": 0.6296862971824919,
+          "HU": 0.5483231716051535,
+          "EN": 0.7903178502943139
+        }
+      },
+      "A2_calib": {
+        "42": {
+          "TR": {
+            "a": 0.5796755639233957,
+            "b": 0.5146589478145619,
+            "C": [
+              "TR"
+            ]
+          },
+          "KO": {
+            "a": 1.2867548289457096,
+            "b": -0.5832750859920725,
+            "C": [
+              "KO"
+            ]
+          },
+          "JA": {
+            "a": 0.4739409755492094,
+            "b": -0.014599479832267179,
+            "C": [
+              "JA"
+            ]
+          },
+          "HU": {
+            "a": 1.2790369023358414,
+            "b": -0.30280354700106354,
+            "C": [
+              "HU"
+            ]
+          },
+          "EN": {
+            "a": 0.5722846260745398,
+            "b": 0.49583349866767357,
+            "C": [
+              "EN"
+            ]
+          }
+        },
+        "123": {
+          "TR": {
+            "a": 0.5718133253488472,
+            "b": 0.5748578776551126,
+            "C": [
+              "TR"
+            ]
+          },
+          "KO": {
+            "a": 0.9018179374183257,
+            "b": 0.16929160323816533,
+            "C": [
+              "KO"
+            ]
+          },
+          "JA": {
+            "a": 0.3956030983260073,
+            "b": 0.026826959629684646,
+            "C": [
+              "JA"
+            ]
+          },
+          "HU": {
+            "a": 0.5934186854012982,
+            "b": -0.0970671069793071,
+            "C": [
+              "HU"
+            ]
+          },
+          "EN": {
+            "a": 0.6779329327892656,
+            "b": 0.5522942109128618,
+            "C": [
+              "EN"
+            ]
+          }
+        },
+        "456": {
+          "TR": {
+            "a": 0.586766979530777,
+            "b": 0.421402472553776,
+            "C": [
+              "TR"
+            ]
+          },
+          "KO": {
+            "a": 1.089141303078154,
+            "b": -0.43174967914557066,
+            "C": [
+              "KO"
+            ]
+          },
+          "JA": {
+            "a": 0.3860942463097467,
+            "b": -0.013773807572730529,
+            "C": [
+              "JA"
+            ]
+          },
+          "HU": {
+            "a": 1.4324053646240813,
+            "b": 0.4955625603885113,
+            "C": [
+              "HU"
+            ]
+          },
+          "EN": {
+            "a": 0.6175088201328564,
+            "b": 0.5182034984848222,
+            "C": [
+              "EN"
+            ]
+          }
+        }
+      },
+      "A7_em": {
+        "42": [
+          0.95,
+          true
+        ],
+        "123": [
+          0.95,
+          true
+        ],
+        "456": [
+          0.95,
+          true
+        ]
+      },
+      "A8_calib": {
+        "42": {
+          "TR": {
+            "a": 0.08372041449591056,
+            "b": 0.18650449085214632,
+            "C": [
+              "KO",
+              "JA",
+              "HU",
+              "EN"
+            ]
+          }
+        },
+        "123": {
+          "TR": {
+            "a": 0.07375944544004578,
+            "b": 0.2001954420356717,
+            "C": [
+              "KO",
+              "JA",
+              "HU",
+              "EN"
+            ]
+          }
+        },
+        "456": {
+          "TR": {
+            "a": 0.07493134134554352,
+            "b": 0.13761954758681136,
+            "C": [
+              "KO",
+              "JA",
+              "HU",
+              "EN"
+            ]
+          }
+        }
+      }
+    },
+    "HU": {
+      "best_label_free_single": "EN",
+      "seeds": {
+        "42": {
+          "main": {
+            "TR": {
+              "a": 0.16272819217618356,
+              "b": 0.4685669603382677,
+              "C": [
+                "KO",
+                "JA",
+                "FI",
+                "EN"
+              ]
+            },
+            "KO": {
+              "a": 0.7668607228144976,
+              "b": -0.3527475275574918,
+              "C": [
+                "TR",
+                "JA",
+                "FI",
+                "EN"
+              ]
+            },
+            "JA": {
+              "a": 0.128314741511698,
+              "b": 0.2268113697287999,
+              "C": [
+                "TR",
+                "KO",
+                "FI",
+                "EN"
+              ]
+            },
+            "FI": {
+              "a": 0.19567174198287468,
+              "b": 0.11822588621705304,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "EN"
+              ]
+            },
+            "EN": {
+              "a": 0.3348926303437899,
+              "b": 0.40777545389818076,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "FI"
+              ]
+            }
+          }
+        },
+        "123": {
+          "main": {
+            "TR": {
+              "a": 0.13131283095677565,
+              "b": 0.4339534807169009,
+              "C": [
+                "KO",
+                "JA",
+                "FI",
+                "EN"
+              ]
+            },
+            "KO": {
+              "a": 0.6599817658124325,
+              "b": -0.6905276082439727,
+              "C": [
+                "TR",
+                "JA",
+                "FI",
+                "EN"
+              ]
+            },
+            "JA": {
+              "a": 0.09620877770413883,
+              "b": 0.2854626029469239,
+              "C": [
+                "TR",
+                "KO",
+                "FI",
+                "EN"
+              ]
+            },
+            "FI": {
+              "a": 0.4453260489846622,
+              "b": 0.15679476659085406,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "EN"
+              ]
+            },
+            "EN": {
+              "a": 0.440798458977793,
+              "b": 0.5218130348548267,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "FI"
+              ]
+            }
+          }
+        },
+        "456": {
+          "main": {
+            "TR": {
+              "a": 0.13566859503011738,
+              "b": 0.3231675477029043,
+              "C": [
+                "KO",
+                "JA",
+                "FI",
+                "EN"
+              ]
+            },
+            "KO": {
+              "a": 0.7262158379673892,
+              "b": -0.5156101854669664,
+              "C": [
+                "TR",
+                "JA",
+                "FI",
+                "EN"
+              ]
+            },
+            "JA": {
+              "a": 0.08936211585211903,
+              "b": 0.2422379340782587,
+              "C": [
+                "TR",
+                "KO",
+                "FI",
+                "EN"
+              ]
+            },
+            "FI": {
+              "a": 0.18070969767345976,
+              "b": 0.23662920639982074,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "EN"
+              ]
+            },
+            "EN": {
+              "a": 0.3606175941840649,
+              "b": 0.3982710097225744,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "FI"
+              ]
+            }
+          }
+        }
+      },
+      "pi_bar": 0.40276765983218876,
+      "true_rate": 0.552863436123348,
+      "k_star": {
+        "42": 235,
+        "123": 234,
+        "456": 234
+      },
+      "A3_weights": {
+        "42": {
+          "TR": 0.23176364031254448,
+          "KO": 0.15299013227545058,
+          "JA": 0.11771686621414691,
+          "FI": 0.04040793918896142,
+          "EN": 0.4571214220088965
+        },
+        "123": {
+          "TR": 0.1771183370825,
+          "KO": 0.2346547028142724,
+          "JA": 0.07910435220232745,
+          "FI": 0.057027610589355196,
+          "EN": 0.4520949973115449
+        },
+        "456": {
+          "TR": 0.21182561449079168,
+          "KO": 0.22584008396394584,
+          "JA": 0.0748631367972217,
+          "FI": 0.034008937544495695,
+          "EN": 0.45346222720354507
+        }
+      },
+      "A3_dev_auroc": {
+        "42": {
+          "TR": 0.7149890473954097,
+          "KO": 0.6734545837745984,
+          "JA": 0.6472454715701135,
+          "FI": 0.5403198693604029,
+          "EN": 0.7829121462642757
+        },
+        "123": {
+          "TR": 0.6978817180898216,
+          "KO": 0.7260114184495647,
+          "JA": 0.6172766995412088,
+          "FI": 0.5845534647487911,
+          "EN": 0.7915891429423534
+        },
+        "456": {
+          "TR": 0.7064085266776866,
+          "KO": 0.7128149059490695,
+          "JA": 0.6023983507539206,
+          "FI": 0.5234945262788362,
+          "EN": 0.7825233878123514
+        }
+      },
+      "A2_calib": {
+        "42": {
+          "TR": {
+            "a": 0.5796755639233957,
+            "b": 0.5146589478145619,
+            "C": [
+              "TR"
+            ]
+          },
+          "KO": {
+            "a": 1.2867548289457096,
+            "b": -0.5832750859920725,
+            "C": [
+              "KO"
+            ]
+          },
+          "JA": {
+            "a": 0.4739409755492094,
+            "b": -0.014599479832267179,
+            "C": [
+              "JA"
+            ]
+          },
+          "FI": {
+            "a": 0.581006324656248,
+            "b": -0.31812602963842534,
+            "C": [
+              "FI"
+            ]
+          },
+          "EN": {
+            "a": 0.5722846260745398,
+            "b": 0.49583349866767357,
+            "C": [
+              "EN"
+            ]
+          }
+        },
+        "123": {
+          "TR": {
+            "a": 0.5718133253488472,
+            "b": 0.5748578776551126,
+            "C": [
+              "TR"
+            ]
+          },
+          "KO": {
+            "a": 0.9018179374183257,
+            "b": 0.16929160323816533,
+            "C": [
+              "KO"
+            ]
+          },
+          "JA": {
+            "a": 0.3956030983260073,
+            "b": 0.026826959629684646,
+            "C": [
+              "JA"
+            ]
+          },
+          "FI": {
+            "a": 2.408253533662025,
+            "b": 0.334190359925992,
+            "C": [
+              "FI"
+            ]
+          },
+          "EN": {
+            "a": 0.6779329327892656,
+            "b": 0.5522942109128618,
+            "C": [
+              "EN"
+            ]
+          }
+        },
+        "456": {
+          "TR": {
+            "a": 0.586766979530777,
+            "b": 0.421402472553776,
+            "C": [
+              "TR"
+            ]
+          },
+          "KO": {
+            "a": 1.089141303078154,
+            "b": -0.43174967914557066,
+            "C": [
+              "KO"
+            ]
+          },
+          "JA": {
+            "a": 0.3860942463097467,
+            "b": -0.013773807572730529,
+            "C": [
+              "JA"
+            ]
+          },
+          "FI": {
+            "a": 0.474243794994577,
+            "b": 0.10644459841502701,
+            "C": [
+              "FI"
+            ]
+          },
+          "EN": {
+            "a": 0.6175088201328564,
+            "b": 0.5182034984848222,
+            "C": [
+              "EN"
+            ]
+          }
+        }
+      },
+      "A7_em": {
+        "42": [
+          0.95,
+          true
+        ],
+        "123": [
+          0.95,
+          true
+        ],
+        "456": [
+          0.95,
+          true
+        ]
+      },
+      "A8_calib": {
+        "42": {
+          "TR": {
+            "a": 0.16272819217618356,
+            "b": 0.4685669603382677,
+            "C": [
+              "KO",
+              "JA",
+              "FI",
+              "EN"
+            ]
+          }
+        },
+        "123": {
+          "TR": {
+            "a": 0.13131283095677565,
+            "b": 0.4339534807169009,
+            "C": [
+              "KO",
+              "JA",
+              "FI",
+              "EN"
+            ]
+          }
+        },
+        "456": {
+          "TR": {
+            "a": 0.13566859503011738,
+            "b": 0.3231675477029043,
+            "C": [
+              "KO",
+              "JA",
+              "FI",
+              "EN"
+            ]
+          }
+        }
+      }
+    },
+    "EN": {
+      "best_label_free_single": "JA",
+      "seeds": {
+        "42": {
+          "main": {
+            "TR": {
+              "a": 0.11015081221467692,
+              "b": 0.12149296860754802,
+              "C": [
+                "KO",
+                "JA",
+                "FI",
+                "HU"
+              ]
+            },
+            "KO": {
+              "a": 1.2003472022869062,
+              "b": -0.7651405620441338,
+              "C": [
+                "TR",
+                "JA",
+                "FI",
+                "HU"
+              ]
+            },
+            "JA": {
+              "a": 0.14376391676993294,
+              "b": 0.17975008784029017,
+              "C": [
+                "TR",
+                "KO",
+                "FI",
+                "HU"
+              ]
+            },
+            "FI": {
+              "a": 0.3213234482727363,
+              "b": 0.15148267509625768,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "HU"
+              ]
+            },
+            "HU": {
+              "a": 1.2122730687184362,
+              "b": 0.028419841103482283,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "FI"
+              ]
+            }
+          }
+        },
+        "123": {
+          "main": {
+            "TR": {
+              "a": 0.09762724725500439,
+              "b": 0.16127180727456591,
+              "C": [
+                "KO",
+                "JA",
+                "FI",
+                "HU"
+              ]
+            },
+            "KO": {
+              "a": 0.8438136639626042,
+              "b": -1.2225017747869342,
+              "C": [
+                "TR",
+                "JA",
+                "FI",
+                "HU"
+              ]
+            },
+            "JA": {
+              "a": 0.11653781099417745,
+              "b": 0.26050795875553606,
+              "C": [
+                "TR",
+                "KO",
+                "FI",
+                "HU"
+              ]
+            },
+            "FI": {
+              "a": 0.36338323176264464,
+              "b": 0.09940877049274892,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "HU"
+              ]
+            },
+            "HU": {
+              "a": 0.3825750448047316,
+              "b": 0.11090948394708117,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "FI"
+              ]
+            }
+          }
+        },
+        "456": {
+          "main": {
+            "TR": {
+              "a": 0.09552314029159854,
+              "b": 0.04426145319434329,
+              "C": [
+                "KO",
+                "JA",
+                "FI",
+                "HU"
+              ]
+            },
+            "KO": {
+              "a": 1.022022705022755,
+              "b": -1.0505778190080657,
+              "C": [
+                "TR",
+                "JA",
+                "FI",
+                "HU"
+              ]
+            },
+            "JA": {
+              "a": 0.1065323416044011,
+              "b": 0.235197493389592,
+              "C": [
+                "TR",
+                "KO",
+                "FI",
+                "HU"
+              ]
+            },
+            "FI": {
+              "a": 0.12823827739347496,
+              "b": 0.13413422087324878,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "HU"
+              ]
+            },
+            "HU": {
+              "a": 0.2570372066580204,
+              "b": 0.026685447320978405,
+              "C": [
+                "TR",
+                "KO",
+                "JA",
+                "FI"
+              ]
+            }
+          }
+        }
+      },
+      "pi_bar": 0.44656876377081733,
+      "true_rate": 0.2796208530805687,
+      "k_star": {
+        "42": 306,
+        "123": 304,
+        "456": 337
+      },
+      "A3_weights": {
+        "42": {
+          "TR": 0.2144216722082494,
+          "KO": 0.3748215597035476,
+          "JA": 0.19378863501185825,
+          "FI": 0.055504621552768085,
+          "HU": 0.16146351152357685
+        },
+        "123": {
+          "TR": 0.20045273050101264,
+          "KO": 0.47845607903780696,
+          "JA": 0.1606071705677543,
+          "FI": 0.06528435217299712,
+          "HU": 0.09519966772042897
+        },
+        "456": {
+          "TR": 0.23807905605648338,
+          "KO": 0.48562122588483303,
+          "JA": 0.14091557091108103,
+          "FI": 0.049223891106364374,
+          "HU": 0.08616025604123813
+        }
+      },
+      "A3_dev_auroc": {
+        "42": {
+          "TR": 0.6822579878977191,
+          "KO": 0.7381085443759943,
+          "JA": 0.6721403426695665,
+          "FI": 0.5471101660334807,
+          "HU": 0.6538914554125285
+        },
+        "123": {
+          "TR": 0.6811451253196328,
+          "KO": 0.7681437210180148,
+          "JA": 0.6589834241476796,
+          "FI": 0.5689625170094997,
+          "HU": 0.6066849243804301
+        },
+        "456": {
+          "TR": 0.6823760759153401,
+          "KO": 0.7536586921759041,
+          "JA": 0.6299318895501497,
+          "FI": 0.5247537069562642,
+          "HU": 0.5807366976871734
+        }
+      },
+      "A2_calib": {
+        "42": {
+          "TR": {
+            "a": 0.5796755639233957,
+            "b": 0.5146589478145619,
+            "C": [
+              "TR"
+            ]
+          },
+          "KO": {
+            "a": 1.2867548289457096,
+            "b": -0.5832750859920725,
+            "C": [
+              "KO"
+            ]
+          },
+          "JA": {
+            "a": 0.4739409755492094,
+            "b": -0.014599479832267179,
+            "C": [
+              "JA"
+            ]
+          },
+          "FI": {
+            "a": 0.581006324656248,
+            "b": -0.31812602963842534,
+            "C": [
+              "FI"
+            ]
+          },
+          "HU": {
+            "a": 1.2790369023358414,
+            "b": -0.30280354700106354,
+            "C": [
+              "HU"
+            ]
+          }
+        },
+        "123": {
+          "TR": {
+            "a": 0.5718133253488472,
+            "b": 0.5748578776551126,
+            "C": [
+              "TR"
+            ]
+          },
+          "KO": {
+            "a": 0.9018179374183257,
+            "b": 0.16929160323816533,
+            "C": [
+              "KO"
+            ]
+          },
+          "JA": {
+            "a": 0.3956030983260073,
+            "b": 0.026826959629684646,
+            "C": [
+              "JA"
+            ]
+          },
+          "FI": {
+            "a": 2.408253533662025,
+            "b": 0.334190359925992,
+            "C": [
+              "FI"
+            ]
+          },
+          "HU": {
+            "a": 0.5934186854012982,
+            "b": -0.0970671069793071,
+            "C": [
+              "HU"
+            ]
+          }
+        },
+        "456": {
+          "TR": {
+            "a": 0.586766979530777,
+            "b": 0.421402472553776,
+            "C": [
+              "TR"
+            ]
+          },
+          "KO": {
+            "a": 1.089141303078154,
+            "b": -0.43174967914557066,
+            "C": [
+              "KO"
+            ]
+          },
+          "JA": {
+            "a": 0.3860942463097467,
+            "b": -0.013773807572730529,
+            "C": [
+              "JA"
+            ]
+          },
+          "FI": {
+            "a": 0.474243794994577,
+            "b": 0.10644459841502701,
+            "C": [
+              "FI"
+            ]
+          },
+          "HU": {
+            "a": 1.4324053646240813,
+            "b": 0.4955625603885113,
+            "C": [
+              "HU"
+            ]
+          }
+        }
+      },
+      "A7_em": {
+        "42": [
+          0.05,
+          true
+        ],
+        "123": [
+          0.05,
+          true
+        ],
+        "456": [
+          0.05,
+          true
+        ]
+      },
+      "A8_calib": {
+        "42": {
+          "TR": {
+            "a": 0.11015081221467692,
+            "b": 0.12149296860754802,
+            "C": [
+              "KO",
+              "JA",
+              "FI",
+              "HU"
+            ]
+          }
+        },
+        "123": {
+          "TR": {
+            "a": 0.09762724725500439,
+            "b": 0.16127180727456591,
+            "C": [
+              "KO",
+              "JA",
+              "FI",
+              "HU"
+            ]
+          }
+        },
+        "456": {
+          "TR": {
+            "a": 0.09552314029159854,
+            "b": 0.04426145319434329,
+            "C": [
+              "KO",
+              "JA",
+              "FI",
+              "HU"
+            ]
+          }
+        }
+      }
+    },
+    "TR": {
+      "best_label_free_single": "JA",
+      "seeds": {
+        "42": {
+          "main": {
+            "KO": {
+              "a": 1.1239280106580136,
+              "b": -0.5557793638727778,
+              "C": [
+                "JA",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "JA": {
+              "a": 0.14710514482238346,
+              "b": 0.2382521416891047,
+              "C": [
+                "KO",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "FI": {
+              "a": 0.2848609580727794,
+              "b": 0.15309602539586084,
+              "C": [
+                "KO",
+                "JA",
+                "HU",
+                "EN"
+              ]
+            },
+            "HU": {
+              "a": 0.9661015464669648,
+              "b": 0.09772034181321078,
+              "C": [
+                "KO",
+                "JA",
+                "FI",
+                "EN"
+              ]
+            },
+            "EN": {
+              "a": 0.30276376335800115,
+              "b": 0.15583868612728957,
+              "C": [
+                "KO",
+                "JA",
+                "FI",
+                "HU"
+              ]
+            }
+          }
+        },
+        "123": {
+          "main": {
+            "KO": {
+              "a": 0.6710568372645592,
+              "b": -0.8721432215241803,
+              "C": [
+                "JA",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "JA": {
+              "a": 0.11576069462139874,
+              "b": 0.35458495878405977,
+              "C": [
+                "KO",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "FI": {
+              "a": 0.21138615104332947,
+              "b": 0.07506759890419905,
+              "C": [
+                "KO",
+                "JA",
+                "HU",
+                "EN"
+              ]
+            },
+            "HU": {
+              "a": 0.2969585148038969,
+              "b": 0.12823689086060872,
+              "C": [
+                "KO",
+                "JA",
+                "FI",
+                "EN"
+              ]
+            },
+            "EN": {
+              "a": 0.41068294637812136,
+              "b": 0.2106951717008779,
+              "C": [
+                "KO",
+                "JA",
+                "FI",
+                "HU"
+              ]
+            }
+          }
+        },
+        "456": {
+          "main": {
+            "KO": {
+              "a": 0.6609358510918553,
+              "b": -0.5426166590300305,
+              "C": [
+                "JA",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "JA": {
+              "a": 0.11648373462052054,
+              "b": 0.2722599129135012,
+              "C": [
+                "KO",
+                "FI",
+                "HU",
+                "EN"
+              ]
+            },
+            "FI": {
+              "a": 0.045775554195926375,
+              "b": 0.05272899859140402,
+              "C": [
+                "KO",
+                "JA",
+                "HU",
+                "EN"
+              ]
+            },
+            "HU": {
+              "a": 0.11719022658507983,
+              "b": 0.012532133040647573,
+              "C": [
+                "KO",
+                "JA",
+                "FI",
+                "EN"
+              ]
+            },
+            "EN": {
+              "a": 0.3158396905618345,
+              "b": 0.14154989217358663,
+              "C": [
+                "KO",
+                "JA",
+                "FI",
+                "HU"
+              ]
+            }
+          }
+        }
+      },
+      "pi_bar": 0.44435374973888936,
+      "true_rate": 0.33936022253129344,
+      "k_star": {
+        "42": 1236,
+        "123": 1160,
+        "456": 1191
+      },
+      "A3_weights": {
+        "42": {
+          "KO": 0.26034779367797745,
+          "JA": 0.15293128835541245,
+          "FI": 0.03628527698416205,
+          "HU": 0.10932728315817286,
+          "EN": 0.44110835782427515
+        },
+        "123": {
+          "KO": 0.3137146419609064,
+          "JA": 0.10996778576482207,
+          "FI": 0.03434740191369088,
+          "HU": 0.06728389638038437,
+          "EN": 0.4746862739801962
+        },
+        "456": {
+          "KO": 0.29785979721453365,
+          "JA": 0.14090640751426944,
+          "FI": 0.03052754787337968,
+          "HU": 0.06105259393773398,
+          "EN": 0.4696536534600833
+        }
+      },
+      "A3_dev_auroc": {
+        "42": {
+          "KO": 0.7223362274606218,
+          "JA": 0.6691332594281736,
+          "FI": 0.5252755935752264,
+          "HU": 0.6355689850696199,
+          "EN": 0.7750634424096587
+        },
+        "123": {
+          "KO": 0.748511114350141,
+          "JA": 0.6436814820569374,
+          "FI": 0.527315373445871,
+          "HU": 0.5945548281246112,
+          "EN": 0.7899281464344513
+        },
+        "456": {
+          "KO": 0.7187106505753735,
+          "JA": 0.6438579502590703,
+          "FI": 0.4909113094033091,
+          "HU": 0.5602219297500894,
+          "EN": 0.764247912462678
+        }
+      },
+      "A2_calib": {
+        "42": {
+          "KO": {
+            "a": 1.2867548289457096,
+            "b": -0.5832750859920725,
+            "C": [
+              "KO"
+            ]
+          },
+          "JA": {
+            "a": 0.4739409755492094,
+            "b": -0.014599479832267179,
+            "C": [
+              "JA"
+            ]
+          },
+          "FI": {
+            "a": 0.581006324656248,
+            "b": -0.31812602963842534,
+            "C": [
+              "FI"
+            ]
+          },
+          "HU": {
+            "a": 1.2790369023358414,
+            "b": -0.30280354700106354,
+            "C": [
+              "HU"
+            ]
+          },
+          "EN": {
+            "a": 0.5722846260745398,
+            "b": 0.49583349866767357,
+            "C": [
+              "EN"
+            ]
+          }
+        },
+        "123": {
+          "KO": {
+            "a": 0.9018179374183257,
+            "b": 0.16929160323816533,
+            "C": [
+              "KO"
+            ]
+          },
+          "JA": {
+            "a": 0.3956030983260073,
+            "b": 0.026826959629684646,
+            "C": [
+              "JA"
+            ]
+          },
+          "FI": {
+            "a": 2.408253533662025,
+            "b": 0.334190359925992,
+            "C": [
+              "FI"
+            ]
+          },
+          "HU": {
+            "a": 0.5934186854012982,
+            "b": -0.0970671069793071,
+            "C": [
+              "HU"
+            ]
+          },
+          "EN": {
+            "a": 0.6779329327892656,
+            "b": 0.5522942109128618,
+            "C": [
+              "EN"
+            ]
+          }
+        },
+        "456": {
+          "KO": {
+            "a": 1.089141303078154,
+            "b": -0.43174967914557066,
+            "C": [
+              "KO"
+            ]
+          },
+          "JA": {
+            "a": 0.3860942463097467,
+            "b": -0.013773807572730529,
+            "C": [
+              "JA"
+            ]
+          },
+          "FI": {
+            "a": 0.474243794994577,
+            "b": 0.10644459841502701,
+            "C": [
+              "FI"
+            ]
+          },
+          "HU": {
+            "a": 1.4324053646240813,
+            "b": 0.4955625603885113,
+            "C": [
+              "HU"
+            ]
+          },
+          "EN": {
+            "a": 0.6175088201328564,
+            "b": 0.5182034984848222,
+            "C": [
+              "EN"
+            ]
+          }
+        }
+      },
+      "A7_em": {
+        "42": [
+          0.12337845412879503,
+          false
+        ],
+        "123": [
+          0.05,
+          true
+        ],
+        "456": [
+          0.05,
+          true
+        ]
+      },
+      "A8_calib": {}
+    }
+  },
+  "boot": 2000
+}
