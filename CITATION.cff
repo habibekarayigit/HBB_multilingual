@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the article and the original corpora."
+title: "Prior-anchored multi-source ensembles for cross-lingual abusive language detection with zero or few target labels: replication material"
+type: software
+authors:
+  - family-names: Karayigit
+    given-names: Habibe
+    orcid: "https://orcid.org/0000-0002-7518-8699"
+    affiliation: "General Directorate of Secondary Education, Ministry of National Education, Adana, Türkiye"
+  - family-names: Akdagli
+    given-names: Ali
+    orcid: "https://orcid.org/0000-0003-3312-992X"
+    affiliation: "Department of Artificial Intelligence and Data Engineering, Mersin University, Mersin, Türkiye"
+repository-code: "https://github.com/habibekarayigit/HBB_multilingual"
+keywords:
+  - abusive language detection
+  - cross-lingual transfer
+  - threshold selection
+  - multi-source ensemble
