@@ -1,0 +1,49 @@
+model,condition,train_sources,n_shot,n_runs,seeds,n_targets
+bert-base-multilingual-cased,single_source,JA,0,3,42 123 456,6
+bert-base-multilingual-cased,single_source,TR,0,3,42 123 456,6
+frozen_LaBSE,feature_probe,TR,0,1,42,6
+frozen_paraphrase-multilingual-mpnet-base-v2,feature_probe,TR,0,1,42,6
+frozen_xlm-roberta-base,feature_probe,TR,0,1,42,6
+gemma-3-12b-it,llm_zeroshot_prompt,none,0,1,0,6
+glot500-base,single_source,JA,0,3,42 123 456,6
+glot500-base,single_source,TR,0,3,42 123 456,6
+nllb600m+xlm-roberta-base,translate_test,TR,0,3,42 123 456,5
+xlm-roberta-base,fewshot_N100,TR+EN100,100,9,42 123 456,6
+xlm-roberta-base,fewshot_N100,TR+FI100,100,9,42 123 456,6
+xlm-roberta-base,fewshot_N100,TR+HU100,100,9,42 123 456,6
+xlm-roberta-base,fewshot_N100,TR+JA100,100,9,42 123 456,6
+xlm-roberta-base,fewshot_N100,TR+KO100,100,9,42 123 456,6
+xlm-roberta-base,fewshot_N200,TR+EN200,200,9,42 123 456,6
+xlm-roberta-base,fewshot_N200,TR+FI200,200,9,42 123 456,6
+xlm-roberta-base,fewshot_N200,TR+JA200,200,9,42 123 456,6
+xlm-roberta-base,fewshot_N200,TR+KO200,200,9,42 123 456,6
+xlm-roberta-base,fewshot_N50,TR+EN50,50,9,42 123 456,6
+xlm-roberta-base,fewshot_N50,TR+FI50,50,9,42 123 456,6
+xlm-roberta-base,fewshot_N50,TR+HU50,50,9,42 123 456,6
+xlm-roberta-base,fewshot_N50,TR+JA50,50,9,42 123 456,6
+xlm-roberta-base,fewshot_N50,TR+KO50,50,9,42 123 456,6
+xlm-roberta-base,joint,KO+EN,0,3,42 123 456,6
+xlm-roberta-base,joint,TR+EN,0,3,42 123 456,6
+xlm-roberta-base,joint,TR+JA,0,3,42 123 456,6
+xlm-roberta-base,joint,TR+JA+FI+HU+EN,0,3,42 123 456,6
+xlm-roberta-base,joint,TR+KO,0,3,42 123 456,6
+xlm-roberta-base,joint,TR+KO+EN,0,3,42 123 456,6
+xlm-roberta-base,joint,TR+KO+FI+HU+EN,0,3,42 123 456,6
+xlm-roberta-base,joint,TR+KO+JA,0,3,42 123 456,6
+xlm-roberta-base,joint,TR+KO+JA+FI+EN,0,3,42 123 456,6
+xlm-roberta-base,joint,TR+KO+JA+FI+HU,0,3,42 123 456,6
+xlm-roberta-base,joint,TR+KO+JA+HU+EN,0,3,42 123 456,6
+xlm-roberta-base,joint_sizematched8000,KO+EN,0,3,42 123 456,6
+xlm-roberta-base,joint_sizematched8000,TR+EN,0,3,42 123 456,6
+xlm-roberta-base,joint_sizematched8000,TR+JA,0,3,42 123 456,6
+xlm-roberta-base,joint_sizematched8000,TR+KO,0,3,42 123 456,6
+xlm-roberta-base,joint_sizematched8000,TR+KO+EN,0,3,42 123 456,6
+xlm-roberta-base,joint_sizematched8000,TR+KO+JA,0,3,42 123 456,6
+xlm-roberta-base,single_source,EN,0,3,42 123 456,6
+xlm-roberta-base,single_source,FI,0,3,42 123 456,6
+xlm-roberta-base,single_source,HU,0,3,42 123 456,6
+xlm-roberta-base,single_source,JA,0,3,42 123 456,6
+xlm-roberta-base,single_source,KO,0,3,42 123 456,6
+xlm-roberta-base,single_source,TR,0,3,42 123 456,6
+xlm-roberta-large,single_source,JA,0,3,42 123 456,6
+xlm-roberta-large,single_source,TR,0,3,42 123 456,6
