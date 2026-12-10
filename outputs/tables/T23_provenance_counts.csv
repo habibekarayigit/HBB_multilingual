@@ -1,0 +1,23 @@
+lang,item,value,source,note
+AR,test: official items / release rows,2000 / 1827,"Zampieri et al. (2020), Table 1; data/external/offenseval2020",
+AR,test: official ids missing from the release,173,release original_id,ids 8001-10000; 2 release rows contain embedded line breaks
+AR,test: official ids found embedded inside other release rows,173,release text (counts only),rows swallowed by a quote-character parsing error in the release (one row absorbs the next lines)
+AR,test: official OFF / release OFF,402 / 369,"Zampieri et al. (2020), Table 1",implied OFF among the missing items: 33 of 173 (0.191) vs release rate 0.202
+AR,train: official items / release rows,8000 / 7839,"Zampieri et al. (2020), Table 1; data/external/offenseval2020",
+AR,train: official ids missing from the release,161,release original_id,ids 1-8000; 6 release rows contain embedded line breaks
+AR,train: official ids found embedded inside other release rows,161,release text (counts only),rows swallowed by a quote-character parsing error in the release (one row absorbs the next lines)
+AR,train: official OFF / release OFF,1589 / 1550,"Zampieri et al. (2020), Table 1",implied OFF among the missing items: 39 of 161 (0.242) vs release rate 0.198
+DE,test: official items / release rows,3532 / 3398,"Wiegand et al. (2018), Table 1; philschmid/germeval18",
+DE,test: release rows with embedded line breaks / embedded lines,7 / 134,release text (counts only),each embedded line is a further tweet with its own label columns
+DE,test: labels embedded in those rows (OFFENSE / OTHER),52 / 82,release text (counts only),release OFFENSE 1150 + embedded 52 = 1202 (official 1202); release OTHER 2248 + embedded 82 = 2330 (official 2330)
+DE,test: OFFENSE rate of the missing items vs the release,0.388 vs 0.338,arithmetic,
+DE,train: official items / release rows,5009 / 5009,"Wiegand et al. (2018), Table 1; philschmid/germeval18",
+DE,train: release rows with embedded line breaks / embedded lines,0 / 0,release text (counts only),each embedded line is a further tweet with its own label columns
+DE,train: labels embedded in those rows (OFFENSE / OTHER),0 / 0,release text (counts only),release OFFENSE 1688 + embedded 0 = 1688 (official 1688); release OTHER 3321 + embedded 0 = 3321 (official 3321)
+PL,test: release rows / positives (GENERAL TAG = 1),1000 / 189,ptaszynski/PolishCyberbullyingDataset,
+PL,"test: expert re-annotation, items / harmful",1000 / 189,"Ptaszynski et al. (2024), Data 9(1):1, doi 10.3390/data9010001, Table 13",equals the release
+PL,"test: official PolEval 2019 Task 6 labels, items / harmful",1000 / 134,"Ptaszynski et al. (2024), Table 4 (original annotation); Ptaszynski et al. (2019)",
+PL,train: release rows / positives (GENERAL TAG = 1),10038 / 1581,ptaszynski/PolishCyberbullyingDataset,
+PL,"train: expert re-annotation, items / harmful",10038 / 1581,"Ptaszynski et al. (2024), Data 9(1):1, doi 10.3390/data9010001, Table 13",equals the release
+PL,"train: official PolEval 2019 Task 6 labels, items / harmful",10041 / 851,"Ptaszynski et al. (2024), Table 4 (original annotation); Ptaszynski et al. (2019)",
+PL,test used after cleaning: items / positives,961 / 176,data/external/ext2_eval.csv,39 exact duplicate texts removed (1 with a label conflict); T22_B5

@@ -1,0 +1,15 @@
+item,value,source,note
+official test items,1544,"Zampieri et al. (2020), SemEval-2020 Task 12, Table 1 (Greek test OFF 425 / NOT 1,119; training 2,486 / 6,257) and Table 10 (Greek majority baseline 0.4202); Pitenis et al. (2020), LREC, Table 8 (OGTD v2.0: training 8,743, test 1,544, offensive 2,486 / 425)",
+official test OFF,425,"Zampieri et al. (2020), SemEval-2020 Task 12, Table 1 (Greek test OFF 425 / NOT 1,119; training 2,486 / 6,257) and Table 10 (Greek majority baseline 0.4202); Pitenis et al. (2020), LREC, Table 8 (OGTD v2.0: training 8,743, test 1,544, offensive 2,486 / 425)",rate 0.2753
+official training OFF / items,2486 / 8743,"Zampieri et al. (2020), SemEval-2020 Task 12, Table 1 (Greek test OFF 425 / NOT 1,119; training 2,486 / 6,257) and Table 10 (Greek majority baseline 0.4202); Pitenis et al. (2020), LREC, Table 8 (OGTD v2.0: training 8,743, test 1,544, offensive 2,486 / 425)",rate 0.2843
+release test items (parquet),1544,"strombergnlp/offenseval_2020, gr_test.parquet",
+release test OFF (parquet),242,"strombergnlp/offenseval_2020, gr_test.parquet",rate 0.1567
+release training OFF / items (parquet),2486 / 8743,"strombergnlp/offenseval_2020, gr_train.parquet",equals the official training counts
+ext_eval.csv GR test items / OFF,1544 / 242,data/external/ext_eval.csv,labels used by every external analysis
+release raw label file: lines / OFF,1544 / 242,https://huggingface.co/datasets/strombergnlp/offenseval_2020/resolve/0594adab4ce7680af4dd0f8df7471d4acd6594c6/offenseval-gr-labela-v1.csv,sha256 78ccbe32fae6938200c61a62df1abd8aa3b438e5e53b3f7ea63dbc83b89e238b
+"release raw label file aligned to the 1,544 test items by official id",100.0%,https://huggingface.co/datasets/strombergnlp/offenseval_2020/resolve/0594adab4ce7680af4dd0f8df7471d4acd6594c6/offenseval-gr-labela-v1.csv,
+release raw label file = parquet labels (aligned items),100.0%,https://huggingface.co/datasets/strombergnlp/offenseval_2020/resolve/0594adab4ce7680af4dd0f8df7471d4acd6594c6/offenseval-gr-labela-v1.csv,the conversion reproduces the release file; the 242 OFF are in the release's own label file
+"majority-baseline Macro-F1 implied by the official counts (1,119 NOT / 425 OFF)",0.4202,arithmetic,"equals the official leaderboard value 0.4202 (Zampieri et al., 2020, Table 10)"
+"majority-baseline Macro-F1 implied by the release labels (1,302 NOT / 242 OFF)",0.4575,arithmetic,does not equal 0.4202: the release labels are not the scoring gold
+minimum number of items whose release label differs from the gold,183,arithmetic,425 - 242 (more if OFF items were also relabelled NOT and vice versa)
+official Greek test gold,not obtained,"official site sites.google.com/site/offensevalsharedtask (now sign-in only; the archived results page of 13 Jun 2020 lists 'OffensEvalGoldLabels.zip' (M. Zampieri, 6 Apr 2020), not captured by the Internet Archive); CodaLab competition 23258 'OffensEval 2020 - Greek' (data behind sign-in); OGTD author page zpitenis.com/resources/ogtd (download /downloads/offenseval2020-greek.zip no longer served, not archived); github.com/TharinduDR/Aggression-Detection-Greek (code only, no data); Zenodo record 3950379 (English only)",

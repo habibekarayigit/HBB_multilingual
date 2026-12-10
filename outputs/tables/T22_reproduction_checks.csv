@@ -1,0 +1,297 @@
+target,check,recomputed,stored,ok
+study (108 rows),E4 em_prior max abs diff vs T18_E4_labelshift_seed,4.9e-07,0.0,True
+study (108 rows),E4 bbse max abs diff vs T18_E4_labelshift_seed,5e-07,0.0,True
+study (108 rows),E4 ks max abs diff vs T18_E4_labelshift_seed,5e-07,0.0,True
+study (108 rows),E4 ks_p max abs diff vs T18_E4_labelshift_seed,4.5e-07,0.0,True
+study (108 rows),E4 pred_rate_05 max abs diff vs T18_E4_labelshift_seed,4.9e-07,0.0,True
+study (108 rows),E4 a_own max abs diff vs T18_E4_labelshift_seed,4.7e-07,0.0,True
+study (108 rows),E4 b_own max abs diff vs T18_E4_labelshift_seed,5e-07,0.0,True
+KO,S2 TR-trained mf1_05,0.44089407,0.440894,True
+KO,S2 TR-trained mf1_oracle,0.64845465,0.648455,True
+KO,S2 TR-trained mf1_prior_matched,0.63125,0.63125,True
+KO,S2 TR-trained pred_rate_05,0.1680791,0.168079,True
+KO,S2 threshold_share_of_loss (4 decimals),0.6329882,0.633,True
+JA,S2 TR-trained mf1_05,0.55109764,0.551098,True
+JA,S2 TR-trained mf1_oracle,0.63474059,0.634741,True
+JA,S2 TR-trained mf1_prior_matched,0.61836409,0.618364,True
+JA,S2 TR-trained pred_rate_05,0.16293532,0.162935,True
+JA,S2 threshold_share_of_loss (4 decimals),0.22280881,0.2228,True
+FI,S2 TR-trained mf1_05,0.55734448,0.557344,True
+FI,S2 TR-trained mf1_oracle,0.58191304,0.581913,True
+FI,S2 TR-trained mf1_prior_matched,0.55601569,0.556016,True
+FI,S2 TR-trained pred_rate_05,0.51666667,0.516667,True
+FI,S2 threshold_share_of_loss (4 decimals),0.21597686,0.216,True
+HU,S2 TR-trained mf1_05,0.56872638,0.568726,True
+HU,S2 TR-trained mf1_oracle,0.60994621,0.609946,True
+HU,S2 TR-trained mf1_prior_matched,0.58864705,0.588647,True
+HU,S2 TR-trained pred_rate_05,0.70631424,0.706314,True
+HU,S2 threshold_share_of_loss (4 decimals),0.52728563,0.527,True
+EN,S2 TR-trained mf1_05,0.54930435,0.549304,True
+EN,S2 TR-trained mf1_oracle,0.63898494,0.638985,True
+EN,S2 TR-trained mf1_prior_matched,0.62453074,0.624531,True
+EN,S2 TR-trained pred_rate_05,0.09676145,0.096761,True
+EN,S2 threshold_share_of_loss (4 decimals),0.37166269,0.3716,True
+AR,TR-ZS Macro-F1,0.64267155,0.642672,True
+AR,TR-ZS CI low,0.62018,0.62018,True
+AR,TR-ZS CI high,0.66497108,0.664971,True
+AR,best-LF-single Macro-F1,0.57203887,0.572039,True
+AR,best-LF-single CI low,0.54770621,0.547706,True
+AR,best-LF-single CI high,0.59684406,0.596844,True
+AR,PAME Macro-F1,0.65271837,0.652718,True
+AR,PAME CI low,0.63102772,0.631028,True
+AR,PAME CI high,0.67489979,0.6749,True
+AR,best-LF+S13 Macro-F1,0.67065828,0.670658,True
+AR,best-LF+S13 CI low,0.64967469,0.649675,True
+AR,best-LF+S13 CI high,0.69279005,0.69279,True
+AR,A6 Macro-F1,0.64004792,0.640048,True
+AR,A6 CI low,0.61730902,0.617309,True
+AR,A6 CI high,0.66143475,0.661435,True
+AR,ORACLE Macro-F1,0.71399584,0.713996,True
+AR,TR-ZS predicted positive rate,0.23700055,0.237001,True
+AR,TR-ZS AUROC,0.7440183,0.744018,True
+AR,PAME AUROC (U),0.81194927,0.811949,True
+DA,TR-ZS Macro-F1,0.56515887,0.565159,True
+DA,TR-ZS CI low,0.50940906,0.509409,True
+DA,TR-ZS CI high,0.62160913,0.621609,True
+DA,best-LF-single Macro-F1,0.67580829,0.675808,True
+DA,best-LF-single CI low,0.61087578,0.610876,True
+DA,best-LF-single CI high,0.73684987,0.73685,True
+DA,PAME Macro-F1,0.59276743,0.592767,True
+DA,PAME CI low,0.53816313,0.538163,True
+DA,PAME CI high,0.65183619,0.651836,True
+DA,best-LF+S13 Macro-F1,0.63054184,0.630542,True
+DA,best-LF+S13 CI low,0.56831352,0.568314,True
+DA,best-LF+S13 CI high,0.68721971,0.68722,True
+DA,A6 Macro-F1,0.55233836,0.552338,True
+DA,A6 CI low,0.50027415,0.500274,True
+DA,A6 CI high,0.60628019,0.60628,True
+DA,ORACLE Macro-F1,0.69879238,0.698792,True
+DA,TR-ZS predicted positive rate,0.17791411,0.177914,True
+DA,TR-ZS AUROC,0.67257167,0.672572,True
+DA,PAME AUROC (U),0.78867494,0.788675,True
+GR,TR-ZS Macro-F1,0.5510135,0.551013,True
+GR,TR-ZS CI low,0.52747195,0.527472,True
+GR,TR-ZS CI high,0.5741711,0.574171,True
+GR,best-LF-single Macro-F1,0.64757668,0.647577,True
+GR,best-LF-single CI low,0.62171754,0.621718,True
+GR,best-LF-single CI high,0.67252779,0.672528,True
+GR,PAME Macro-F1,0.58783511,0.587835,True
+GR,PAME CI low,0.56468796,0.564688,True
+GR,PAME CI high,0.61237643,0.612376,True
+GR,best-LF+S13 Macro-F1,0.6037282,0.603728,True
+GR,best-LF+S13 CI low,0.57933091,0.579331,True
+GR,best-LF+S13 CI high,0.62706933,0.627069,True
+GR,A6 Macro-F1,0.58237227,0.582372,True
+GR,A6 CI low,0.55819329,0.558193,True
+GR,A6 CI high,0.60600356,0.606004,True
+GR,ORACLE Macro-F1,0.6445796,0.64458,True
+GR,TR-ZS predicted positive rate,0.34736615,0.347366,True
+GR,TR-ZS AUROC,0.66127816,0.661278,True
+GR,PAME AUROC (U),0.76121288,0.761213,True
+DE,TR-ZS Macro-F1,0.53055884,0.530559,True
+DE,TR-ZS CI low,0.51491445,0.514914,True
+DE,TR-ZS CI high,0.54577337,0.545773,True
+DE,best-LF-single Macro-F1,0.6605311,0.660531,True
+DE,best-LF-single CI low,0.64480785,0.644808,True
+DE,best-LF-single CI high,0.67573108,0.675731,True
+DE,PAME Macro-F1,0.70067345,0.700673,True
+DE,PAME CI low,0.68489858,0.684899,True
+DE,PAME CI high,0.71305995,0.71306,True
+DE,best-LF+S13 Macro-F1,0.68929354,0.689294,True
+DE,best-LF+S13 CI low,0.67423135,0.674231,True
+DE,best-LF+S13 CI high,0.7027643,0.702764,True
+DE,A6 Macro-F1,0.68758427,0.687584,True
+DE,A6 CI low,0.67380667,0.673807,True
+DE,A6 CI high,0.70198205,0.701982,True
+DE,ORACLE Macro-F1,0.70663879,0.706639,True
+DE,TR-ZS predicted positive rate,0.06915833,0.069158,True
+DE,TR-ZS AUROC,0.69883033,0.69883,True
+DE,PAME AUROC (U),0.77701725,0.777017,True
+PL,TR-ZS Macro-F1,0.6327042,0.632704,True
+PL,TR-ZS CI low,0.59975849,0.599758,True
+PL,TR-ZS CI high,0.66428242,0.664282,True
+PL,best-LF-single Macro-F1,0.6568477,0.656848,True
+PL,best-LF-single CI low,0.62086054,0.620861,True
+PL,best-LF-single CI high,0.69121559,0.691216,True
+PL,PAME Macro-F1,0.65911355,0.659114,True
+PL,PAME CI low,0.62874809,0.628748,True
+PL,PAME CI high,0.68934911,0.689349,True
+PL,best-LF+S13 Macro-F1,0.66246646,0.662466,True
+PL,best-LF+S13 CI low,0.63082505,0.630825,True
+PL,best-LF+S13 CI high,0.69441897,0.694419,True
+PL,A6 Macro-F1,0.62433713,0.624337,True
+PL,A6 CI low,0.59507644,0.595076,True
+PL,A6 CI high,0.6539839,0.653984,True
+PL,ORACLE Macro-F1,0.70232823,0.702328,True
+PL,TR-ZS predicted positive rate,0.19354839,0.193548,True
+PL,TR-ZS AUROC,0.7475427,0.747543,True
+PL,PAME AUROC (U),0.80265634,0.802656,True
+KO,A2 PAME Macro-F1,0.61553731,0.615537,True
+KO,A2 PAME CI low,0.56052961,0.56053,True
+KO,A2 PAME CI high,0.66929715,0.669297,True
+KO,A2 SS:EN@pibar Macro-F1,0.56973484,0.569735,True
+KO,A2 SS:EN@pibar CI low,0.51994143,0.519941,True
+KO,A2 SS:EN@pibar CI high,0.62578288,0.625783,True
+KO,A2 AUROC of U,0.74986645,0.749866,True
+KO,A2 AUROC of English,0.7632078,0.763208,True
+KO,A2 English at 0.5 Macro-F1,0.49424925,0.494249,True
+KO,E11 A6 Macro-F1,0.62702433,0.627024,True
+KO,E3 ORACLE-thr Macro-F1,0.67867432,0.678674,True
+JA,A2 PAME Macro-F1,0.81103429,0.811034,True
+JA,A2 PAME CI low,0.76690312,0.766903,True
+JA,A2 PAME CI high,0.85460839,0.854608,True
+JA,A2 SS:EN@pibar Macro-F1,0.82589881,0.825899,True
+JA,A2 SS:EN@pibar CI low,0.77748103,0.777481,True
+JA,A2 SS:EN@pibar CI high,0.86502003,0.86502,True
+JA,A2 AUROC of U,0.87256968,0.87257,True
+JA,A2 AUROC of English,0.91644832,0.916448,True
+JA,A2 English at 0.5 Macro-F1,0.70174336,0.701743,True
+JA,E11 A6 Macro-F1,0.82337406,0.823374,True
+JA,E3 ORACLE-thr Macro-F1,0.83383474,0.833835,True
+FI,A2 PAME Macro-F1,0.61167955,0.61168,True
+FI,A2 PAME CI low,0.57137405,0.571374,True
+FI,A2 PAME CI high,0.65311792,0.653118,True
+FI,A2 SS:EN@pibar Macro-F1,0.53846975,0.53847,True
+FI,A2 SS:EN@pibar CI low,0.49392213,0.493922,True
+FI,A2 SS:EN@pibar CI high,0.57691119,0.576911,True
+FI,A2 AUROC of U,0.66417591,0.664176,True
+FI,A2 AUROC of English,0.64967028,0.64967,True
+FI,A2 English at 0.5 Macro-F1,0.48301425,0.483014,True
+FI,E11 A6 Macro-F1,0.62638029,0.62638,True
+FI,E3 ORACLE-thr Macro-F1,0.63485277,0.634853,True
+HU,A2 PAME Macro-F1,0.62670874,0.626709,True
+HU,A2 PAME CI low,0.58448679,0.584487,True
+HU,A2 PAME CI high,0.66668514,0.666685,True
+HU,A2 SS:EN@pibar Macro-F1,0.58009602,0.580096,True
+HU,A2 SS:EN@pibar CI low,0.53745242,0.537452,True
+HU,A2 SS:EN@pibar CI high,0.61922761,0.619228,True
+HU,A2 AUROC of U,0.6698199,0.66982,True
+HU,A2 AUROC of English,0.60893699,0.608937,True
+HU,A2 English at 0.5 Macro-F1,0.55692427,0.556924,True
+HU,E11 A6 Macro-F1,0.60275331,0.602753,True
+HU,E3 ORACLE-thr Macro-F1,0.63527698,0.635277,True
+KO,E14 N=50 PAME-L Macro-F1,0.65089105,0.650891,True
+KO,E14 N=50 anchor mean,0.66,0.66,True
+KO,E14 N=50 few-shot Macro-F1,0.62749387,0.627494,True
+KO,E8 N=50 few-shot Macro-F1,0.62749387,0.627494,True
+KO,E8 N=50 PAME - few-shot diff (re-run),-0.01195656,-0.011957,True
+KO,E8 N=50 PAME - few-shot CI low,-0.06011949,-0.060119,True
+KO,E8 N=50 PAME - few-shot CI high,0.03808581,0.038086,True
+KO,E14 N=100 PAME-L Macro-F1,0.65435245,0.654352,True
+KO,E14 N=100 anchor mean,0.65783333,0.657833,True
+KO,E14 N=100 few-shot Macro-F1,0.66881507,0.668815,True
+KO,E8 N=100 few-shot Macro-F1,0.66881507,0.668815,True
+KO,E8 N=100 PAME - few-shot diff (re-run),-0.05327776,-0.053278,True
+KO,E8 N=100 PAME - few-shot CI low,-0.10183649,-0.101836,True
+KO,E8 N=100 PAME - few-shot CI high,-0.00258302,-0.002583,True
+KO,E14 N=200 PAME-L Macro-F1,0.65892045,0.65892,True
+KO,E14 N=200 anchor mean,0.66325,0.66325,True
+KO,E14 N=200 few-shot Macro-F1,0.68911111,0.689111,True
+KO,E8 N=200 few-shot Macro-F1,0.68911111,0.689111,True
+KO,E8 N=200 PAME - few-shot diff (re-run),-0.07357381,-0.073574,True
+KO,E8 N=200 PAME - few-shot CI low,-0.11775947,-0.117759,True
+KO,E8 N=200 PAME - few-shot CI high,-0.02749669,-0.027497,True
+JA,E14 N=50 PAME-L Macro-F1,0.80581247,0.805812,True
+JA,E14 N=50 anchor mean,0.426,0.426,True
+JA,E14 N=50 few-shot Macro-F1,0.67946645,0.679466,True
+JA,E8 N=50 few-shot Macro-F1,0.67946645,0.679466,True
+JA,E8 N=50 PAME - few-shot diff (re-run),0.13156784,0.131568,True
+JA,E8 N=50 PAME - few-shot CI low,0.09142398,0.091424,True
+JA,E8 N=50 PAME - few-shot CI high,0.17576227,0.175762,True
+JA,E14 N=100 PAME-L Macro-F1,0.81135967,0.81136,True
+JA,E14 N=100 anchor mean,0.425,0.425,True
+JA,E14 N=100 few-shot Macro-F1,0.79239024,0.79239,True
+JA,E8 N=100 few-shot Macro-F1,0.79239024,0.79239,True
+JA,E8 N=100 PAME - few-shot diff (re-run),0.01864406,0.018644,True
+JA,E8 N=100 PAME - few-shot CI low,-0.01398344,-0.013983,True
+JA,E8 N=100 PAME - few-shot CI high,0.05441932,0.054419,True
+JA,E14 N=200 PAME-L Macro-F1,0.81404388,0.814044,True
+JA,E14 N=200 anchor mean,0.42941667,0.429417,True
+JA,E14 N=200 few-shot Macro-F1,0.87942142,0.879421,True
+JA,E8 N=200 few-shot Macro-F1,0.87942142,0.879421,True
+JA,E8 N=200 PAME - few-shot diff (re-run),-0.06838712,-0.068387,True
+JA,E8 N=200 PAME - few-shot CI low,-0.1028694,-0.102869,True
+JA,E8 N=200 PAME - few-shot CI high,-0.03192813,-0.031928,True
+FI,E14 N=50 PAME-L Macro-F1,0.6221337,0.622134,True
+FI,E14 N=50 anchor mean,0.36433333,0.364333,True
+FI,E14 N=50 few-shot Macro-F1,0.58443733,0.584437,True
+FI,E8 N=50 few-shot Macro-F1,0.58443733,0.584437,True
+FI,E8 N=50 PAME - few-shot diff (re-run),0.02724222,0.027242,True
+FI,E8 N=50 PAME - few-shot CI low,-0.01466047,-0.01466,True
+FI,E8 N=50 PAME - few-shot CI high,0.07321798,0.073218,True
+FI,E8 N=100 few-shot Macro-F1,0.59672023,0.59672,True
+FI,E8 N=100 PAME - few-shot diff (re-run),0.01495933,0.014959,True
+FI,E8 N=100 PAME - few-shot CI low,-0.02693065,-0.026931,True
+FI,E8 N=100 PAME - few-shot CI high,0.06021908,0.060219,True
+FI,E8 N=200 few-shot Macro-F1,0.63569128,0.635691,True
+FI,E8 N=200 PAME - few-shot diff (re-run),-0.02401173,-0.024012,True
+FI,E8 N=200 PAME - few-shot CI low,-0.06463842,-0.064638,True
+FI,E8 N=200 PAME - few-shot CI high,0.02042063,0.020421,True
+EN,E14 N=50 PAME-L Macro-F1,0.66008686,0.660087,True
+EN,E14 N=50 anchor mean,0.341,0.341,True
+EN,E14 N=50 few-shot Macro-F1,0.62319656,0.623197,True
+EN,E8 N=50 few-shot Macro-F1,0.62319656,0.623197,True
+EN,E8 N=50 PAME - few-shot diff (re-run),0.03883636,0.038836,True
+EN,E8 N=50 PAME - few-shot CI low,0.00530403,0.005304,True
+EN,E8 N=50 PAME - few-shot CI high,0.07402312,0.074023,True
+EN,E14 N=100 PAME-L Macro-F1,0.66479495,0.664795,True
+EN,E14 N=100 anchor mean,0.32333333,0.323333,True
+EN,E14 N=100 few-shot Macro-F1,0.67314525,0.673145,True
+EN,E8 N=100 few-shot Macro-F1,0.67314525,0.673145,True
+EN,E8 N=100 PAME - few-shot diff (re-run),-0.01111233,-0.011112,True
+EN,E8 N=100 PAME - few-shot CI low,-0.04135286,-0.041353,True
+EN,E8 N=100 PAME - few-shot CI high,0.01992523,0.019925,True
+EN,E14 N=200 PAME-L Macro-F1,0.66380861,0.663809,True
+EN,E14 N=200 anchor mean,0.32908333,0.329083,True
+EN,E14 N=200 few-shot Macro-F1,0.68668636,0.686686,True
+EN,E8 N=200 few-shot Macro-F1,0.68668636,0.686686,True
+EN,E8 N=200 PAME - few-shot diff (re-run),-0.02465344,-0.024653,True
+EN,E8 N=200 PAME - few-shot CI low,-0.05677518,-0.056775,True
+EN,E8 N=200 PAME - few-shot CI high,0.00826914,0.008269,True
+HU,E8 N=50 few-shot Macro-F1,0.60150853,0.601509,True
+HU,E8 N=50 PAME - few-shot diff (re-run),0.0252002,0.0252,True
+HU,E8 N=50 PAME - few-shot CI low,-0.01126139,-0.011261,True
+HU,E8 N=50 PAME - few-shot CI high,0.05975524,0.059755,True
+HU,E8 N=100 few-shot Macro-F1,0.60337096,0.603371,True
+HU,E8 N=100 PAME - few-shot diff (re-run),0.02333777,0.023338,True
+HU,E8 N=100 PAME - few-shot CI low,-0.01474933,-0.014749,True
+HU,E8 N=100 PAME - few-shot CI high,0.06034947,0.060349,True
+MEAN4,"A2 PAME - English + Steps 1,3 diff",0.03769012,0.03769,True
+MEAN4,"A2 PAME - English + Steps 1,3 CI low",0.02321971,0.02322,True
+MEAN4,"A2 PAME - English + Steps 1,3 CI high",0.05487285,0.054873,True
+stress test (6 targets + agg4),B4 scored_all vs T21_A6_stress_long (1960 values) max abs diff,5e-07,0.0,True
+AR,B6 anchor 0.1000 Macro-F1 recomputed vs anchor grid,0.66894413,0.668944,True
+AR,B6 anchor 0.1500 Macro-F1 recomputed vs anchor grid,0.69862334,0.698623,True
+AR,B6 anchor 0.2000 Macro-F1 recomputed vs anchor grid,0.70957159,0.709572,True
+AR,B6 anchor 0.3000 Macro-F1 recomputed vs anchor grid,0.7010414,0.701041,True
+AR,B6 anchor 0.4000 Macro-F1 recomputed vs anchor grid,0.66644,0.66644,True
+AR,B6 anchor 0.5000 Macro-F1 recomputed vs anchor grid,0.62480123,0.624801,True
+AR,B6 anchor 0.4273 Macro-F1 recomputed vs anchor grid,0.65271837,0.652718,True
+DA,B6 anchor 0.1000 Macro-F1 recomputed vs anchor grid,0.68535371,0.685354,True
+DA,B6 anchor 0.1500 Macro-F1 recomputed vs anchor grid,0.67764744,0.677647,True
+DA,B6 anchor 0.2000 Macro-F1 recomputed vs anchor grid,0.66380392,0.663804,True
+DA,B6 anchor 0.3000 Macro-F1 recomputed vs anchor grid,0.65546671,0.655467,True
+DA,B6 anchor 0.4000 Macro-F1 recomputed vs anchor grid,0.61000999,0.61001,True
+DA,B6 anchor 0.5000 Macro-F1 recomputed vs anchor grid,0.56082612,0.560826,True
+DA,B6 anchor 0.4273 Macro-F1 recomputed vs anchor grid,0.59276743,0.592767,True
+GR,B6 anchor 0.1000 Macro-F1 recomputed vs anchor grid,0.62963257,0.629633,True
+GR,B6 anchor 0.1500 Macro-F1 recomputed vs anchor grid,0.63488471,0.634885,True
+GR,B6 anchor 0.2000 Macro-F1 recomputed vs anchor grid,0.64030248,0.640302,True
+GR,B6 anchor 0.3000 Macro-F1 recomputed vs anchor grid,0.62127115,0.621271,True
+GR,B6 anchor 0.4000 Macro-F1 recomputed vs anchor grid,0.59828547,0.598285,True
+GR,B6 anchor 0.5000 Macro-F1 recomputed vs anchor grid,0.56174361,0.561744,True
+GR,B6 anchor 0.4273 Macro-F1 recomputed vs anchor grid,0.58783511,0.587835,True
+DE,B6 anchor 0.1000 Macro-F1 recomputed vs anchor grid,0.57983379,0.579834,True
+DE,B6 anchor 0.1500 Macro-F1 recomputed vs anchor grid,0.62145396,0.621454,True
+DE,B6 anchor 0.2000 Macro-F1 recomputed vs anchor grid,0.65427934,0.654279,True
+DE,B6 anchor 0.3000 Macro-F1 recomputed vs anchor grid,0.69565687,0.695657,True
+DE,B6 anchor 0.4000 Macro-F1 recomputed vs anchor grid,0.70215363,0.702154,True
+DE,B6 anchor 0.5000 Macro-F1 recomputed vs anchor grid,0.68572473,0.685725,True
+DE,B6 anchor 0.4273 Macro-F1 recomputed vs anchor grid,0.70067345,0.700673,True
+PL,B6 anchor 0.1000 Macro-F1 recomputed vs anchor grid,0.66662098,0.666621,True
+PL,B6 anchor 0.1500 Macro-F1 recomputed vs anchor grid,0.68688328,0.686883,True
+PL,B6 anchor 0.2000 Macro-F1 recomputed vs anchor grid,0.68832664,0.688327,True
+PL,B6 anchor 0.3000 Macro-F1 recomputed vs anchor grid,0.68430719,0.684307,True
+PL,B6 anchor 0.4000 Macro-F1 recomputed vs anchor grid,0.66684471,0.666845,True
+PL,B6 anchor 0.5000 Macro-F1 recomputed vs anchor grid,0.63547315,0.635473,True
+PL,B6 anchor 0.4273 Macro-F1 recomputed vs anchor grid,0.65911355,0.659114,True

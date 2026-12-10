@@ -1,0 +1,12 @@
+scope,comparator,sources,comparator_macro_f1,pame,diff,ci_lo,ci_hi,p_item,note
+MEAN4,"best single-source quota per target (oracle choice, held fixed)",KO:EN;JA:EN;FI:EN;HU:KO,0.67387,0.66624,-0.00763,-0.022922,0.010148,0.450155,
+MEAN4,"best single-source quota per target, re-chosen in every replicate",replicate-wise,,0.66624,-0.00763,-0.024812,0.00671,0.274573,point value = fixed choice; interval from the replicate-wise maximum
+MEAN4,development-selected single-source quota,KO:EN;JA:EN;FI:EN;HU:EN,0.659525,0.66624,0.006715,-0.009369,0.023604,0.40096,
+MEAN4,one source for all targets: highest quota mean (oracle),EN,0.659525,0.66624,0.006715,-0.009369,0.023604,0.40096,
+"MEAN5 (KO, JA, FI, HU, EN)","best single-source quota per target (oracle choice, held fixed)",KO:EN;JA:EN;FI:EN;HU:KO;EN:KO,0.663701,0.665399,0.001698,-0.011098,0.016178,0.705729,
+"MEAN5 (KO, JA, FI, HU, EN)","best single-source quota per target, re-chosen in every replicate",replicate-wise,,0.665399,0.001698,-0.013264,0.013077,0.989301,point value = fixed choice; interval from the replicate-wise maximum
+"MEAN5 (KO, JA, FI, HU, EN)",development-selected single-source quota,KO:EN;JA:EN;FI:EN;HU:EN;EN:JA,0.647614,0.665399,0.017784,0.00324,0.032315,0.015398,
+"MEAN5 (KO, JA, FI, HU, EN)",one source for all targets: highest quota mean (oracle),TR,0.596686,0.665399,0.068713,0.050037,0.089017,0.0002,
+MEAN6 (incl. TR),"best single-source quota per target (oracle choice, held fixed)",KO:EN;JA:EN;FI:EN;HU:KO;EN:KO;TR:EN,0.6684,0.669117,0.000717,-0.009964,0.013044,0.791521,
+MEAN6 (incl. TR),"best single-source quota per target, re-chosen in every replicate",replicate-wise,,0.669117,0.000717,-0.011913,0.010507,0.925507,point value = fixed choice; interval from the replicate-wise maximum
+MEAN6 (incl. TR),development-selected single-source quota,KO:EN;JA:EN;FI:EN;HU:EN;EN:JA;TR:JA,0.640363,0.669117,0.028754,0.016674,0.041236,0.0002,

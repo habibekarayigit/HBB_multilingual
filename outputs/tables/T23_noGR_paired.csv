@@ -1,0 +1,53 @@
+scope,targets,method_a,method_b,diff,ci_lo,ci_hi,p_item,note,greek_labels
+MEAN5,"AR,DA,GR,DE,PL",PAME,SS:EN@pibar,-0.012716,-0.020493,-0.003486,0.005799,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",PAME,SS:EN@quota,0.032042,0.024357,0.039704,0.0002,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",PAME,A1,-0.005701,-0.018388,0.008014,0.405959,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",PAME,A6,0.021286,0.016903,0.026094,0.0002,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",PAME,NAIVE@0.5,-0.004294,-0.019978,0.013093,0.681132,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",PAME,SS:EN@0.5,-0.003939,-0.01561,0.009123,0.621538,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",PAME,SS:TR@0.5,0.0542,0.039292,0.070926,0.0002,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",PAME-L,PAME,0.034291,0.019986,0.046521,0.0002,conditional on the drawn label sets,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",PAME-L,SS:EN@pibar,0.021575,0.008114,0.034123,0.002,conditional on the drawn label sets,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",PAME-L,SS:EN@quota,0.066333,0.050615,0.080337,0.0002,conditional on the drawn label sets,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",PAME-L,A1,0.02859,0.019497,0.036265,0.0002,conditional on the drawn label sets,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",PAME-L,A6,0.055577,0.040535,0.069562,0.0002,conditional on the drawn label sets,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",PAME-L,NAIVE@0.5,0.029997,0.022383,0.037705,0.0002,conditional on the drawn label sets,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",PAME-L,SS:EN@0.5,0.030352,0.017743,0.042788,0.0002,conditional on the drawn label sets,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",PAME-L,SS:TR@0.5,0.088491,0.072104,0.103795,0.0002,conditional on the drawn label sets,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",PAME-L,A03,0.001364,-0.009884,0.01116,0.875912,conditional on the drawn label sets,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",A03,PAME,0.032927,0.025315,0.039333,0.0002,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,"AR,DA,GR,DE,PL",A03,SS:EN@pibar,0.020211,0.011562,0.029367,0.0002,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN4X,"AR,DA,DE,PL",PAME,SS:EN@pibar,-0.011922,-0.021362,-0.001086,0.031797,,
+MEAN4X,"AR,DA,DE,PL",PAME,SS:EN@quota,0.037381,0.028128,0.046499,0.0002,,
+MEAN4X,"AR,DA,DE,PL",PAME,A1,-0.001081,-0.01658,0.015076,0.89991,,
+MEAN4X,"AR,DA,DE,PL",PAME,A6,0.025241,0.019604,0.030836,0.0002,,
+MEAN4X,"AR,DA,DE,PL",PAME,NAIVE@0.5,0.005919,-0.013225,0.026926,0.492351,,
+MEAN4X,"AR,DA,DE,PL",PAME,SS:EN@0.5,0.010012,-0.003826,0.025617,0.151185,,
+MEAN4X,"AR,DA,DE,PL",PAME,SS:TR@0.5,0.058545,0.040178,0.078264,0.0002,,
+MEAN4X,"AR,DA,DE,PL",PAME-L,PAME,0.033744,0.016476,0.049097,0.0002,conditional on the drawn label sets,
+MEAN4X,"AR,DA,DE,PL",PAME-L,SS:EN@pibar,0.021822,0.005474,0.037326,0.008799,conditional on the drawn label sets,
+MEAN4X,"AR,DA,DE,PL",PAME-L,SS:EN@quota,0.071125,0.052309,0.088594,0.0002,conditional on the drawn label sets,
+MEAN4X,"AR,DA,DE,PL",PAME-L,A1,0.032663,0.021771,0.041819,0.0002,conditional on the drawn label sets,
+MEAN4X,"AR,DA,DE,PL",PAME-L,A6,0.058985,0.040355,0.076222,0.0002,conditional on the drawn label sets,
+MEAN4X,"AR,DA,DE,PL",PAME-L,NAIVE@0.5,0.039663,0.030588,0.049086,0.0002,conditional on the drawn label sets,
+MEAN4X,"AR,DA,DE,PL",PAME-L,SS:EN@0.5,0.043756,0.028203,0.058901,0.0002,conditional on the drawn label sets,
+MEAN4X,"AR,DA,DE,PL",PAME-L,SS:TR@0.5,0.092289,0.072773,0.110692,0.0002,conditional on the drawn label sets,
+MEAN4X,"AR,DA,DE,PL",PAME-L,A03,0.000944,-0.012711,0.013404,0.920908,conditional on the drawn label sets,
+MEAN4X,"AR,DA,DE,PL",A03,PAME,0.0328,0.023821,0.040058,0.0002,,
+MEAN4X,"AR,DA,DE,PL",A03,SS:EN@pibar,0.020878,0.01027,0.031227,0.0002,,
+MEAN9,"KO,JA,FI,HU,AR,DA,GR,DE,PL",PAME,SS:EN@pibar,0.009687,0.002411,0.019064,0.012199,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN9,"KO,JA,FI,HU,AR,DA,GR,DE,PL",PAME,SS:EN@quota,0.020785,0.012609,0.02945,0.0002,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN9,"KO,JA,FI,HU,AR,DA,GR,DE,PL",PAME,A1,0.024569,0.014971,0.0346,0.0002,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN9,"KO,JA,FI,HU,AR,DA,GR,DE,PL",PAME,A6,0.010206,0.00591,0.016353,0.0002,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN9,"KO,JA,FI,HU,AR,DA,GR,DE,PL",PAME,NAIVE@0.5,0.043293,0.031779,0.056559,0.0002,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN9,"KO,JA,FI,HU,AR,DA,GR,DE,PL",PAME,SS:EN@0.5,0.045482,0.034704,0.057871,0.0002,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN9,"KO,JA,FI,HU,AR,DA,GR,DE,PL",PAME,SS:TR@0.5,0.090878,0.078436,0.105115,0.0002,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN8X,"KO,JA,FI,HU,AR,DA,DE,PL",PAME,SS:EN@pibar,0.012884,0.004678,0.023197,0.0028,,
+MEAN8X,"KO,JA,FI,HU,AR,DA,DE,PL",PAME,SS:EN@quota,0.022048,0.012917,0.031648,0.0002,,
+MEAN8X,"KO,JA,FI,HU,AR,DA,DE,PL",PAME,A1,0.030662,0.019777,0.041545,0.0002,,
+MEAN8X,"KO,JA,FI,HU,AR,DA,DE,PL",PAME,A6,0.010799,0.005871,0.017568,0.0002,,
+MEAN8X,"KO,JA,FI,HU,AR,DA,DE,PL",PAME,NAIVE@0.5,0.054348,0.041319,0.068951,0.0002,,
+MEAN8X,"KO,JA,FI,HU,AR,DA,DE,PL",PAME,SS:EN@0.5,0.058634,0.046618,0.072368,0.0002,,
+MEAN8X,"KO,JA,FI,HU,AR,DA,DE,PL",PAME,SS:TR@0.5,0.097635,0.083644,0.113128,0.0002,,
+MEAN8_PAMEL,"KO,JA,FI,AR,DA,GR,DE,PL",PAME-L,PAME,0.026505,0.015525,0.035284,0.0002,conditional on the drawn label sets,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN7X_PAMEL,"KO,JA,FI,AR,DA,DE,PL",PAME-L,PAME,0.02508,0.012871,0.03513,0.0004,conditional on the drawn label sets,

@@ -1,0 +1,21 @@
+scope,contrast,diff,ci_lo,ci_hi,p_item,inference,single_draw_wins,wilson95_lo,wilson95_hi,greek_labels
+MEAN5,PAME-L - EN+S1-L,0.007147,-0.003733,0.018084,0.193381,conditional on the drawn label sets,,,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,PAME-L - A6-L,-0.001341,-0.003269,0.000689,0.186381,conditional on the drawn label sets,,,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,PAME-L - NAIVEQ-L,0.010249,0.005629,0.016019,0.0002,conditional on the drawn label sets,,,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,PAME-L - PAME,0.034291,0.019986,0.046521,0.0002,conditional on the drawn label sets,,,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,PAME-L - SS:EN@pibar,0.021575,0.008114,0.034123,0.002,conditional on the drawn label sets,,,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,PAME-L - SS:EN@quota,0.066333,0.050615,0.080337,0.0002,conditional on the drawn label sets,,,,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,PAME-L - PAME (joint over items and label draws),0.034291,0.017303,0.048687,0.0002,unconditional (joint),1.0,0.939828,1.0,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,PAME-L - SS:EN@pibar (joint over items and label draws),0.021575,0.005604,0.036529,0.008199,unconditional (joint),0.966667,0.886362,0.990811,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,PAME-L - SS:EN@quota (joint over items and label draws),0.066333,0.04849,0.082214,0.0002,unconditional (joint),1.0,0.939828,1.0,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN5,PAME-L - EN+S1-L (joint over items and label draws),0.007147,-0.006621,0.020776,0.294771,unconditional (joint),0.85,0.738854,0.919026,"Greek labels from the strombergnlp/offenseval_2020 release, which differ from the official test distribution (242 vs 425 positives)"
+MEAN4X,PAME-L - EN+S1-L,0.013824,0.000683,0.026826,0.039596,conditional on the drawn label sets,,,,
+MEAN4X,PAME-L - A6-L,-0.001727,-0.004105,0.000766,0.160184,conditional on the drawn label sets,,,,
+MEAN4X,PAME-L - NAIVEQ-L,0.010856,0.005414,0.017851,0.0002,conditional on the drawn label sets,,,,
+MEAN4X,PAME-L - PAME,0.033744,0.016476,0.049097,0.0002,conditional on the drawn label sets,,,,
+MEAN4X,PAME-L - SS:EN@pibar,0.021822,0.005474,0.037326,0.008799,conditional on the drawn label sets,,,,
+MEAN4X,PAME-L - SS:EN@quota,0.071125,0.052309,0.088594,0.0002,conditional on the drawn label sets,,,,
+MEAN4X,PAME-L - PAME (joint over items and label draws),0.033744,0.01329,0.051327,0.0008,unconditional (joint),1.0,0.939828,1.0,
+MEAN4X,PAME-L - SS:EN@pibar (joint over items and label draws),0.021822,0.002783,0.039924,0.026597,unconditional (joint),0.966667,0.886362,0.990811,
+MEAN4X,PAME-L - SS:EN@quota (joint over items and label draws),0.071125,0.049856,0.090583,0.0002,unconditional (joint),1.0,0.939828,1.0,
+MEAN4X,PAME-L - EN+S1-L (joint over items and label draws),0.013824,-0.002491,0.030169,0.093991,unconditional (joint),0.95,0.862995,0.98285,

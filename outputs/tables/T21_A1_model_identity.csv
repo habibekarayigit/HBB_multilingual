@@ -1,0 +1,19 @@
+replica_file,study_file,source,seed,external_set,n_dev_items,max_abs_dprob,mean_abs_dprob,share_dprob_le_1e6,pred_agreement,n_pred_disagree,own_dev_mf1_study,own_dev_mf1_replica,files_byte_identical_probs
+predictions_dev_external2/xlm-roberta-base__EN__single_source__s123__ext2.csv,predictions_dev/xlm-roberta-base__EN__single_source__s123.csv,EN,123.0,DE/PL (ext2),4836,0.84678,0.07898307,0.00082713,0.91728701,400,0.76061046,0.76082977,False
+predictions_dev_external2/xlm-roberta-base__EN__single_source__s42__ext2.csv,predictions_dev/xlm-roberta-base__EN__single_source__s42.csv,EN,42.0,DE/PL (ext2),4836,0.0,0.0,1.0,1.0,0,0.76243622,0.76243622,True
+predictions_dev_external2/xlm-roberta-base__EN__single_source__s456__ext2.csv,predictions_dev/xlm-roberta-base__EN__single_source__s456.csv,EN,456.0,DE/PL (ext2),4836,0.0,0.0,1.0,1.0,0,0.76435053,0.76435053,True
+predictions_dev_external2/xlm-roberta-base__FI__single_source__s123__ext2.csv,predictions_dev/xlm-roberta-base__FI__single_source__s123.csv,FI,123.0,DE/PL (ext2),4836,0.0,0.0,1.0,1.0,0,0.68300493,0.68300493,True
+predictions_dev_external2/xlm-roberta-base__FI__single_source__s42__ext2.csv,predictions_dev/xlm-roberta-base__FI__single_source__s42.csv,FI,42.0,DE/PL (ext2),4836,0.0,0.0,1.0,1.0,0,0.67354537,0.67354537,True
+predictions_dev_external2/xlm-roberta-base__FI__single_source__s456__ext2.csv,predictions_dev/xlm-roberta-base__FI__single_source__s456.csv,FI,456.0,DE/PL (ext2),4836,0.0,0.0,1.0,1.0,0,0.68536986,0.68536986,True
+predictions_dev_external2/xlm-roberta-base__HU__single_source__s123__ext2.csv,predictions_dev/xlm-roberta-base__HU__single_source__s123.csv,HU,123.0,DE/PL (ext2),4836,0.0,0.0,1.0,1.0,0,0.69924812,0.69924812,True
+predictions_dev_external2/xlm-roberta-base__HU__single_source__s42__ext2.csv,predictions_dev/xlm-roberta-base__HU__single_source__s42.csv,HU,42.0,DE/PL (ext2),4836,0.0,0.0,1.0,1.0,0,0.74747475,0.74747475,True
+predictions_dev_external2/xlm-roberta-base__HU__single_source__s456__ext2.csv,predictions_dev/xlm-roberta-base__HU__single_source__s456.csv,HU,456.0,DE/PL (ext2),4836,0.0,0.0,1.0,1.0,0,0.7,0.7,True
+predictions_dev_external2/xlm-roberta-base__JA__single_source__s123__ext2.csv,predictions_dev/xlm-roberta-base__JA__single_source__s123.csv,JA,123.0,DE/PL (ext2),4836,0.0,0.0,1.0,1.0,0,0.89670794,0.89670794,True
+predictions_dev_external2/xlm-roberta-base__JA__single_source__s42__ext2.csv,predictions_dev/xlm-roberta-base__JA__single_source__s42.csv,JA,42.0,DE/PL (ext2),4836,0.0,0.0,1.0,1.0,0,0.88242004,0.88242004,True
+predictions_dev_external2/xlm-roberta-base__JA__single_source__s456__ext2.csv,predictions_dev/xlm-roberta-base__JA__single_source__s456.csv,JA,456.0,DE/PL (ext2),4836,0.0,0.0,1.0,1.0,0,0.9004319,0.9004319,True
+predictions_dev_external2/xlm-roberta-base__KO__single_source__s123__ext2.csv,predictions_dev/xlm-roberta-base__KO__single_source__s123.csv,KO,123.0,DE/PL (ext2),4836,0.0,0.0,1.0,1.0,0,0.79317022,0.79317022,True
+predictions_dev_external2/xlm-roberta-base__KO__single_source__s42__ext2.csv,predictions_dev/xlm-roberta-base__KO__single_source__s42.csv,KO,42.0,DE/PL (ext2),4836,0.0,0.0,1.0,1.0,0,0.75789658,0.75789658,True
+predictions_dev_external2/xlm-roberta-base__KO__single_source__s456__ext2.csv,predictions_dev/xlm-roberta-base__KO__single_source__s456.csv,KO,456.0,DE/PL (ext2),4836,0.0,0.0,1.0,1.0,0,0.76663357,0.76663357,True
+predictions_dev_external/xlm-roberta-base__EN__single_source__s123__ext.csv,predictions_dev/xlm-roberta-base__EN__single_source__s123.csv,EN,123.0,AR/DA/GR (ext1),4836,0.540292,0.03911937,0.01054591,0.95471464,219,0.76061046,0.76285902,False
+SUMMARY: all 15 ext2 replicas,,,,,72540,0.84678,0.00526554,,0.9944858,400,,,
+SUMMARY: 14 ext2 replicas without EN s123,,,,,67704,0.0,0.0,,1.0,0,,,

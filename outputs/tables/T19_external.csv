@@ -1,0 +1,131 @@
+level,target,row,method,seed,sources,n_sources,macro_f1,auroc,pred_pos_rate,true_rate,fpr,fnr,k,k_pool,tau,n_test,dev_substituted_source,n_seeds,macro_f1_sd,ci_low,ci_high
+seed,AR,PAME,PAME (frozen; transductive Step 3 on the test inputs),42,TR+KO+JA+FI+HU+EN,6.0,0.639503,0.810681,0.411056,0.20197,0.323045,0.241192,751.0,,,1827.0,,,,,
+seed,AR,PAME,PAME (frozen; transductive Step 3 on the test inputs),123,TR+KO+JA+FI+HU+EN,6.0,0.658249,0.814815,0.389163,0.20197,0.29561,0.241192,711.0,,,1827.0,EN s123,,,,
+seed,AR,PAME,PAME (frozen; transductive Step 3 on the test inputs),456,TR+KO+JA+FI+HU+EN,6.0,0.660403,0.810352,0.38971,0.20197,0.294925,0.235772,712.0,,,1827.0,,,,,
+mean_over_seeds,AR,PAME,PAME (frozen; transductive Step 3 on the test inputs),"42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.652718,0.811949,0.396643,0.20197,0.304527,0.239386,724.666667,,,1827.0,EN s123,3,0.011496,0.631028,0.6749
+seed,AR,PAME-ind,"PAME inductive (k* on the unlabelled 'pool' inputs, tau = midpoint, q >= tau on test)",42,TR+KO+JA+FI+HU+EN,6.0,0.627846,0.810681,0.438424,0.20197,0.351166,0.216802,,198.0,0.415906,1827.0,,,,,
+seed,AR,PAME-ind,"PAME inductive (k* on the unlabelled 'pool' inputs, tau = midpoint, q >= tau on test)",123,TR+KO+JA+FI+HU+EN,6.0,0.653801,0.814815,0.403394,0.20197,0.309328,0.224932,,193.0,0.397323,1827.0,EN s123,,,,
+seed,AR,PAME-ind,"PAME inductive (k* on the unlabelled 'pool' inputs, tau = midpoint, q >= tau on test)",456,TR+KO+JA+FI+HU+EN,6.0,0.651655,0.810352,0.414888,0.20197,0.319616,0.208672,,193.0,0.39454,1827.0,,,,,
+mean_over_seeds,AR,PAME-ind,"PAME inductive (k* on the unlabelled 'pool' inputs, tau = midpoint, q >= tau on test)","42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.644434,0.811949,0.418902,0.20197,0.326703,0.216802,,,0.40259,1827.0,EN s123,3,0.014406,0.622852,0.665831
+seed,AR,TR-ZS,"TR zero-shot XLM-R-base (file prediction, tau = 0.5)",42,TR,1.0,0.650562,0.754353,0.288998,0.20197,0.216735,0.425474,,,,1827.0,,,,,
+seed,AR,TR-ZS,"TR zero-shot XLM-R-base (file prediction, tau = 0.5)",123,TR,1.0,0.635678,0.733107,0.203065,0.20197,0.148148,0.579946,,,,1827.0,,,,,
+seed,AR,TR-ZS,"TR zero-shot XLM-R-base (file prediction, tau = 0.5)",456,TR,1.0,0.641775,0.744595,0.218938,0.20197,0.159808,0.547425,,,,1827.0,,,,,
+mean_over_seeds,AR,TR-ZS,"TR zero-shot XLM-R-base (file prediction, tau = 0.5)","42,123,456",TR,1.0,0.642672,0.744018,0.237001,0.20197,0.174897,0.517615,,,,1827.0,,3,0.007482,0.62018,0.664971
+seed,AR,best-LF-single,best label-free single source (EN; dev-selected) at 0.5,42,EN,1.0,0.564342,0.778782,0.050356,0.20197,0.025377,0.850949,,,,1827.0,,,,,
+seed,AR,best-LF-single,best label-free single source (EN; dev-selected) at 0.5,123,EN,1.0,0.57494,0.762892,0.052545,0.20197,0.024691,0.837398,,,,1827.0,EN s123,,,,
+seed,AR,best-LF-single,best label-free single source (EN; dev-selected) at 0.5,456,EN,1.0,0.576835,0.787291,0.059113,0.20197,0.030864,0.829268,,,,1827.0,,,,,
+mean_over_seeds,AR,best-LF-single,best label-free single source (EN; dev-selected) at 0.5,"42,123,456",EN,1.0,0.572039,0.776322,0.054005,0.20197,0.026978,0.839205,,,,1827.0,EN s123,3,0.006733,0.547706,0.596844
+seed,AR,best-LF+S13,"best label-free single source (EN) + Steps 1+3, PAME anchor pibar",42,EN,1.0,0.676677,0.778782,0.286262,0.20197,0.202332,0.382114,523.0,,,1827.0,,,,,
+seed,AR,best-LF+S13,"best label-free single source (EN) + Steps 1+3, PAME anchor pibar",123,EN,1.0,0.658118,0.762892,0.263273,0.20197,0.191358,0.452575,481.0,,,1827.0,EN s123,,,,
+seed,AR,best-LF+S13,"best label-free single source (EN) + Steps 1+3, PAME anchor pibar",456,EN,1.0,0.67718,0.787291,0.280788,0.20197,0.197531,0.390244,513.0,,,1827.0,,,,,
+mean_over_seeds,AR,best-LF+S13,"best label-free single source (EN) + Steps 1+3, PAME anchor pibar","42,123,456",EN,1.0,0.670658,0.776322,0.276774,0.20197,0.197074,0.408311,505.666667,,,1827.0,EN s123,3,0.010863,0.649675,0.69279
+seed,AR,NAIVE@0.5,naive ensemble: mean of raw posteriors >= 0.5,42,TR+KO+JA+FI+HU+EN,6.0,0.704604,0.805869,0.203612,0.20197,0.120713,0.468835,,,,1827.0,,,,,
+seed,AR,NAIVE@0.5,naive ensemble: mean of raw posteriors >= 0.5,123,TR+KO+JA+FI+HU+EN,6.0,0.666622,0.788926,0.159825,0.20197,0.097394,0.593496,,,,1827.0,EN s123,,,,
+seed,AR,NAIVE@0.5,naive ensemble: mean of raw posteriors >= 0.5,456,TR+KO+JA+FI+HU+EN,6.0,0.655785,0.775062,0.129721,0.20197,0.074074,0.650407,,,,1827.0,,,,,
+mean_over_seeds,AR,NAIVE@0.5,naive ensemble: mean of raw posteriors >= 0.5,"42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.67567,0.789952,0.164386,0.20197,0.097394,0.570912,,,,1827.0,EN s123,3,0.025636,0.652183,0.69894
+seed,AR,MAJ@0.5,majority vote at 0.5 (more than half of the sources; >= 4 of 6),42,TR+KO+JA+FI+HU+EN,6.0,0.664876,0.758149,0.186097,0.20197,0.121399,0.558266,,,,1827.0,,,,,
+seed,AR,MAJ@0.5,majority vote at 0.5 (more than half of the sources; >= 4 of 6),123,TR+KO+JA+FI+HU+EN,6.0,0.579024,0.729973,0.065134,0.20197,0.036351,0.821138,,,,1827.0,EN s123,,,,
+seed,AR,MAJ@0.5,majority vote at 0.5 (more than half of the sources; >= 4 of 6),456,TR+KO+JA+FI+HU+EN,6.0,0.616801,0.722221,0.106185,0.20197,0.065158,0.731707,,,,1827.0,,,,,
+mean_over_seeds,AR,MAJ@0.5,majority vote at 0.5 (more than half of the sources; >= 4 of 6),"42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.620234,0.736781,0.119139,0.20197,0.074303,0.703704,,,,1827.0,EN s123,3,0.043029,0.597732,0.642153
+seed,AR,A1,prior-free naive ensemble + Step 3 (= ablation A1: u_s = z_s - logit pi_eff(s)),42,TR+KO+JA+FI+HU+EN,6.0,0.711599,0.821387,0.252326,0.20197,0.158436,0.376694,461.0,,,1827.0,,,,,
+seed,AR,A1,prior-free naive ensemble + Step 3 (= ablation A1: u_s = z_s - logit pi_eff(s)),123,TR+KO+JA+FI+HU+EN,6.0,0.676151,0.79391,0.215654,0.20197,0.142661,0.495935,394.0,,,1827.0,EN s123,,,,
+seed,AR,A1,prior-free naive ensemble + Step 3 (= ablation A1: u_s = z_s - logit pi_eff(s)),456,TR+KO+JA+FI+HU+EN,6.0,0.665319,0.78011,0.194855,0.20197,0.128944,0.544715,356.0,,,1827.0,,,,,
+mean_over_seeds,AR,A1,prior-free naive ensemble + Step 3 (= ablation A1: u_s = z_s - logit pi_eff(s)),"42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.684356,0.798469,0.220945,0.20197,0.143347,0.472448,403.666667,,,1827.0,EN s123,3,0.024206,0.66094,0.707435
+seed,AR,A6,"A6 quota: PAME q, top round(pibar n) (k in the per-seed table)",42,TR+KO+JA+FI+HU+EN,6.0,0.632011,0.810681,0.427477,0.20197,0.340192,0.227642,781.0,,,1827.0,,,,,
+seed,AR,A6,"A6 quota: PAME q, top round(pibar n) (k in the per-seed table)",123,TR+KO+JA+FI+HU+EN,6.0,0.644701,0.814815,0.427477,0.20197,0.333333,0.200542,781.0,,,1827.0,EN s123,,,,
+seed,AR,A6,"A6 quota: PAME q, top round(pibar n) (k in the per-seed table)",456,TR+KO+JA+FI+HU+EN,6.0,0.643432,0.810352,0.427477,0.20197,0.334019,0.203252,781.0,,,1827.0,,,,,
+mean_over_seeds,AR,A6,"A6 quota: PAME q, top round(pibar n) (k in the per-seed table)","42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.640048,0.811949,0.427477,0.20197,0.335848,0.210479,781.0,,,1827.0,EN s123,3,0.006989,0.617309,0.661435
+seed,AR,ORACLE,ORACLE best top-k cut of U on the target TEST labels (analysis only),42,TR+KO+JA+FI+HU+EN,6.0,0.714148,0.810681,0.230432,0.20197,0.139232,0.409214,,,,1827.0,,,,,
+seed,AR,ORACLE,ORACLE best top-k cut of U on the target TEST labels (analysis only),123,TR+KO+JA+FI+HU+EN,6.0,0.721525,0.814815,0.205255,0.20197,0.115226,0.439024,,,,1827.0,EN s123,,,,
+seed,AR,ORACLE,ORACLE best top-k cut of U on the target TEST labels (analysis only),456,TR+KO+JA+FI+HU+EN,6.0,0.706315,0.810352,0.186645,0.20197,0.105624,0.493225,,,,1827.0,,,,,
+mean_over_seeds,AR,ORACLE,ORACLE best top-k cut of U on the target TEST labels (analysis only),"42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.713996,0.811949,0.207444,0.20197,0.120027,0.447154,,,,1827.0,EN s123,3,0.007606,0.690847,0.736488
+seed,DA,PAME,PAME (frozen; transductive Step 3 on the test inputs),42,TR+KO+JA+FI+HU+EN,6.0,0.591926,0.777065,0.346626,0.125767,0.294737,0.292683,113.0,,,326.0,,,,,
+seed,DA,PAME,PAME (frozen; transductive Step 3 on the test inputs),123,TR+KO+JA+FI+HU+EN,6.0,0.602892,0.808216,0.343558,0.125767,0.287719,0.268293,112.0,,,326.0,EN s123,,,,
+seed,DA,PAME,PAME (frozen; transductive Step 3 on the test inputs),456,TR+KO+JA+FI+HU+EN,6.0,0.583484,0.780745,0.368098,0.125767,0.315789,0.268293,120.0,,,326.0,,,,,
+mean_over_seeds,DA,PAME,PAME (frozen; transductive Step 3 on the test inputs),"42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.592767,0.788675,0.352761,0.125767,0.299415,0.276423,115.0,,,326.0,EN s123,3,0.009731,0.538163,0.651836
+seed,DA,PAME-ind,"PAME inductive (k* on the unlabelled 'pool' inputs, tau = midpoint, q >= tau on test)",42,TR+KO+JA+FI+HU+EN,6.0,0.620542,0.777065,0.300613,0.125767,0.245614,0.317073,,178.0,0.372808,326.0,,,,,
+seed,DA,PAME-ind,"PAME inductive (k* on the unlabelled 'pool' inputs, tau = midpoint, q >= tau on test)",123,TR+KO+JA+FI+HU+EN,6.0,0.607857,0.808216,0.337423,0.125767,0.280702,0.268293,,176.0,0.370205,326.0,EN s123,,,,
+seed,DA,PAME-ind,"PAME inductive (k* on the unlabelled 'pool' inputs, tau = midpoint, q >= tau on test)",456,TR+KO+JA+FI+HU+EN,6.0,0.595533,0.780745,0.352761,0.125767,0.298246,0.268293,,187.0,0.387528,326.0,,,,,
+mean_over_seeds,DA,PAME-ind,"PAME inductive (k* on the unlabelled 'pool' inputs, tau = midpoint, q >= tau on test)","42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.607978,0.788675,0.330266,0.125767,0.274854,0.284553,,,0.376847,326.0,EN s123,3,0.012505,0.549806,0.663644
+seed,DA,TR-ZS,"TR zero-shot XLM-R-base (file prediction, tau = 0.5)",42,TR,1.0,0.548037,0.647411,0.168712,0.125767,0.154386,0.731707,,,,326.0,,,,,
+seed,DA,TR-ZS,"TR zero-shot XLM-R-base (file prediction, tau = 0.5)",123,TR,1.0,0.582168,0.678519,0.171779,0.125767,0.147368,0.658537,,,,326.0,,,,,
+seed,DA,TR-ZS,"TR zero-shot XLM-R-base (file prediction, tau = 0.5)",456,TR,1.0,0.565272,0.691784,0.193252,0.125767,0.17193,0.658537,,,,326.0,,,,,
+mean_over_seeds,DA,TR-ZS,"TR zero-shot XLM-R-base (file prediction, tau = 0.5)","42,123,456",TR,1.0,0.565159,0.672572,0.177914,0.125767,0.157895,0.682927,,,,326.0,,3,0.017066,0.509409,0.621609
+seed,DA,best-LF-single,best label-free single source (EN; dev-selected) at 0.5,42,EN,1.0,0.697062,0.824134,0.208589,0.125767,0.14386,0.341463,,,,326.0,,,,,
+seed,DA,best-LF-single,best label-free single source (EN; dev-selected) at 0.5,123,EN,1.0,0.661475,0.808601,0.233129,0.125767,0.175439,0.365854,,,,326.0,EN s123,,,,
+seed,DA,best-LF-single,best label-free single source (EN; dev-selected) at 0.5,456,EN,1.0,0.668888,0.824604,0.236196,0.125767,0.175439,0.341463,,,,326.0,,,,,
+mean_over_seeds,DA,best-LF-single,best label-free single source (EN; dev-selected) at 0.5,"42,123,456",EN,1.0,0.675808,0.819113,0.225971,0.125767,0.164912,0.349593,,,,326.0,EN s123,3,0.018776,0.610876,0.73685
+seed,DA,best-LF+S13,"best label-free single source (EN) + Steps 1+3, PAME anchor pibar",42,EN,1.0,0.633666,0.824134,0.285276,0.125767,0.22807,0.317073,93.0,,,326.0,,,,,
+seed,DA,best-LF+S13,"best label-free single source (EN) + Steps 1+3, PAME anchor pibar",123,EN,1.0,0.615401,0.808601,0.328221,0.125767,0.270175,0.268293,107.0,,,326.0,EN s123,,,,
+seed,DA,best-LF+S13,"best label-free single source (EN) + Steps 1+3, PAME anchor pibar",456,EN,1.0,0.642559,0.824604,0.306748,0.125767,0.242105,0.243902,100.0,,,326.0,,,,,
+mean_over_seeds,DA,best-LF+S13,"best label-free single source (EN) + Steps 1+3, PAME anchor pibar","42,123,456",EN,1.0,0.630542,0.819113,0.306748,0.125767,0.246784,0.276423,100.0,,,326.0,EN s123,3,0.013846,0.568314,0.68722
+seed,DA,NAIVE@0.5,naive ensemble: mean of raw posteriors >= 0.5,42,TR+KO+JA+FI+HU+EN,6.0,0.683772,0.779119,0.09816,0.125767,0.05614,0.609756,,,,326.0,,,,,
+seed,DA,NAIVE@0.5,naive ensemble: mean of raw posteriors >= 0.5,123,TR+KO+JA+FI+HU+EN,6.0,0.668346,0.799144,0.09816,0.125767,0.059649,0.634146,,,,326.0,EN s123,,,,
+seed,DA,NAIVE@0.5,naive ensemble: mean of raw posteriors >= 0.5,456,TR+KO+JA+FI+HU+EN,6.0,0.660178,0.751048,0.092025,0.125767,0.05614,0.658537,,,,326.0,,,,,
+mean_over_seeds,DA,NAIVE@0.5,naive ensemble: mean of raw posteriors >= 0.5,"42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.670766,0.776437,0.096115,0.125767,0.05731,0.634146,,,,326.0,EN s123,3,0.011982,0.599087,0.737761
+seed,DA,MAJ@0.5,majority vote at 0.5 (more than half of the sources; >= 4 of 6),42,TR+KO+JA+FI+HU+EN,6.0,0.553221,0.777835,0.042945,0.125767,0.031579,0.878049,,,,326.0,,,,,
+seed,DA,MAJ@0.5,majority vote at 0.5 (more than half of the sources; >= 4 of 6),123,TR+KO+JA+FI+HU+EN,6.0,0.602577,0.737013,0.052147,0.125767,0.031579,0.804878,,,,326.0,EN s123,,,,
+seed,DA,MAJ@0.5,majority vote at 0.5 (more than half of the sources; >= 4 of 6),456,TR+KO+JA+FI+HU+EN,6.0,0.609083,0.723577,0.079755,0.125767,0.05614,0.756098,,,,326.0,,,,,
+mean_over_seeds,DA,MAJ@0.5,majority vote at 0.5 (more than half of the sources; >= 4 of 6),"42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.588294,0.746142,0.058282,0.125767,0.039766,0.813008,,,,326.0,EN s123,3,0.030548,0.526429,0.64978
+seed,DA,A1,prior-free naive ensemble + Step 3 (= ablation A1: u_s = z_s - logit pi_eff(s)),42,TR+KO+JA+FI+HU+EN,6.0,0.642564,0.752674,0.159509,0.125767,0.119298,0.560976,52.0,,,326.0,,,,,
+seed,DA,A1,prior-free naive ensemble + Step 3 (= ablation A1: u_s = z_s - logit pi_eff(s)),123,TR+KO+JA+FI+HU+EN,6.0,0.648783,0.777664,0.153374,0.125767,0.112281,0.560976,50.0,,,326.0,EN s123,,,,
+seed,DA,A1,prior-free naive ensemble + Step 3 (= ablation A1: u_s = z_s - logit pi_eff(s)),456,TR+KO+JA+FI+HU+EN,6.0,0.645652,0.745058,0.180982,0.125767,0.136842,0.512195,59.0,,,326.0,,,,,
+mean_over_seeds,DA,A1,prior-free naive ensemble + Step 3 (= ablation A1: u_s = z_s - logit pi_eff(s)),"42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.645666,0.758465,0.164622,0.125767,0.122807,0.544715,53.666667,,,326.0,EN s123,3,0.003109,0.585659,0.709382
+seed,DA,A6,"A6 quota: PAME q, top round(pibar n) (k in the per-seed table)",42,TR+KO+JA+FI+HU+EN,6.0,0.547222,0.777065,0.42638,0.125767,0.378947,0.243902,139.0,,,326.0,,,,,
+seed,DA,A6,"A6 quota: PAME q, top round(pibar n) (k in the per-seed table)",123,TR+KO+JA+FI+HU+EN,6.0,0.554896,0.808216,0.42638,0.125767,0.375439,0.219512,139.0,,,326.0,EN s123,,,,
+seed,DA,A6,"A6 quota: PAME q, top round(pibar n) (k in the per-seed table)",456,TR+KO+JA+FI+HU+EN,6.0,0.554896,0.780745,0.42638,0.125767,0.375439,0.219512,139.0,,,326.0,,,,,
+mean_over_seeds,DA,A6,"A6 quota: PAME q, top round(pibar n) (k in the per-seed table)","42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.552338,0.788675,0.42638,0.125767,0.376608,0.227642,139.0,,,326.0,EN s123,3,0.004431,0.500274,0.60628
+seed,DA,ORACLE,ORACLE best top-k cut of U on the target TEST labels (analysis only),42,TR+KO+JA+FI+HU+EN,6.0,0.707595,0.777065,0.092025,0.125767,0.045614,0.585366,,,,326.0,,,,,
+seed,DA,ORACLE,ORACLE best top-k cut of U on the target TEST labels (analysis only),123,TR+KO+JA+FI+HU+EN,6.0,0.701556,0.808216,0.141104,0.125767,0.087719,0.487805,,,,326.0,EN s123,,,,
+seed,DA,ORACLE,ORACLE best top-k cut of U on the target TEST labels (analysis only),456,TR+KO+JA+FI+HU+EN,6.0,0.687226,0.780745,0.107362,0.125767,0.063158,0.585366,,,,326.0,,,,,
+mean_over_seeds,DA,ORACLE,ORACLE best top-k cut of U on the target TEST labels (analysis only),"42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.698792,0.788675,0.113497,0.125767,0.065497,0.552846,,,,326.0,EN s123,3,0.010462,0.62747,0.763053
+seed,GR,PAME,PAME (frozen; transductive Step 3 on the test inputs),42,TR+KO+JA+FI+HU+EN,6.0,0.574658,0.743599,0.414508,0.156736,0.358679,0.285124,640.0,,,1544.0,,,,,
+seed,GR,PAME,PAME (frozen; transductive Step 3 on the test inputs),123,TR+KO+JA+FI+HU+EN,6.0,0.598925,0.776355,0.409974,0.156736,0.343318,0.231405,633.0,,,1544.0,EN s123,,,,
+seed,GR,PAME,PAME (frozen; transductive Step 3 on the test inputs),456,TR+KO+JA+FI+HU+EN,6.0,0.589922,0.763685,0.411269,0.156736,0.348694,0.252066,635.0,,,1544.0,,,,,
+mean_over_seeds,GR,PAME,PAME (frozen; transductive Step 3 on the test inputs),"42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.587835,0.761213,0.411917,0.156736,0.35023,0.256198,636.0,,,1544.0,EN s123,3,0.012267,0.564688,0.612376
+seed,GR,PAME-ind,"PAME inductive (k* on the unlabelled 'pool' inputs, tau = midpoint, q >= tau on test)",42,TR+KO+JA+FI+HU+EN,6.0,0.579672,0.743599,0.395725,0.156736,0.341014,0.309917,,209.0,0.433356,1544.0,,,,,
+seed,GR,PAME-ind,"PAME inductive (k* on the unlabelled 'pool' inputs, tau = midpoint, q >= tau on test)",123,TR+KO+JA+FI+HU+EN,6.0,0.611078,0.776355,0.378886,0.156736,0.312596,0.264463,,211.0,0.428059,1544.0,EN s123,,,,
+seed,GR,PAME-ind,"PAME inductive (k* on the unlabelled 'pool' inputs, tau = midpoint, q >= tau on test)",456,TR+KO+JA+FI+HU+EN,6.0,0.599109,0.763685,0.395725,0.156736,0.331797,0.260331,,207.0,0.421488,1544.0,,,,,
+mean_over_seeds,GR,PAME-ind,"PAME inductive (k* on the unlabelled 'pool' inputs, tau = midpoint, q >= tau on test)","42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.59662,0.761213,0.390112,0.156736,0.328469,0.278237,,,0.427635,1544.0,EN s123,3,0.01585,0.572099,0.620376
+seed,GR,TR-ZS,"TR zero-shot XLM-R-base (file prediction, tau = 0.5)",42,TR,1.0,0.534714,0.662938,0.399611,0.156736,0.365591,0.417355,,,,1544.0,,,,,
+seed,GR,TR-ZS,"TR zero-shot XLM-R-base (file prediction, tau = 0.5)",123,TR,1.0,0.568887,0.66249,0.290155,0.156736,0.256528,0.528926,,,,1544.0,,,,,
+seed,GR,TR-ZS,"TR zero-shot XLM-R-base (file prediction, tau = 0.5)",456,TR,1.0,0.549439,0.658407,0.352332,0.156736,0.31874,0.466942,,,,1544.0,,,,,
+mean_over_seeds,GR,TR-ZS,"TR zero-shot XLM-R-base (file prediction, tau = 0.5)","42,123,456",TR,1.0,0.551013,0.661278,0.347366,0.156736,0.31362,0.471074,,,,1544.0,,3,0.017141,0.527472,0.574171
+seed,GR,best-LF-single,best label-free single source (EN; dev-selected) at 0.5,42,EN,1.0,0.638487,0.75792,0.247409,0.156736,0.192012,0.454545,,,,1544.0,,,,,
+seed,GR,best-LF-single,best label-free single source (EN; dev-selected) at 0.5,123,EN,1.0,0.636013,0.789848,0.328368,0.156736,0.260369,0.305785,,,,1544.0,EN s123,,,,
+seed,GR,best-LF-single,best label-free single source (EN; dev-selected) at 0.5,456,EN,1.0,0.66823,0.777875,0.237047,0.156736,0.172043,0.413223,,,,1544.0,,,,,
+mean_over_seeds,GR,best-LF-single,best label-free single source (EN; dev-selected) at 0.5,"42,123,456",EN,1.0,0.647577,0.775214,0.270941,0.156736,0.208141,0.391185,,,,1544.0,EN s123,3,0.017929,0.621718,0.672528
+seed,GR,best-LF+S13,"best label-free single source (EN) + Steps 1+3, PAME anchor pibar",42,EN,1.0,0.602215,0.75792,0.367228,0.156736,0.30722,0.309917,567.0,,,1544.0,,,,,
+seed,GR,best-LF+S13,"best label-free single source (EN) + Steps 1+3, PAME anchor pibar",123,EN,1.0,0.590091,0.789848,0.419041,0.156736,0.354839,0.235537,647.0,,,1544.0,EN s123,,,,
+seed,GR,best-LF+S13,"best label-free single source (EN) + Steps 1+3, PAME anchor pibar",456,EN,1.0,0.618878,0.777875,0.352979,0.156736,0.288018,0.297521,545.0,,,1544.0,,,,,
+mean_over_seeds,GR,best-LF+S13,"best label-free single source (EN) + Steps 1+3, PAME anchor pibar","42,123,456",EN,1.0,0.603728,0.775214,0.37975,0.156736,0.316692,0.280992,586.333333,,,1544.0,EN s123,3,0.014453,0.579331,0.627069
+seed,GR,NAIVE@0.5,naive ensemble: mean of raw posteriors >= 0.5,42,TR+KO+JA+FI+HU+EN,6.0,0.621071,0.744097,0.294689,0.156736,0.238863,0.404959,,,,1544.0,,,,,
+seed,GR,NAIVE@0.5,naive ensemble: mean of raw posteriors >= 0.5,123,TR+KO+JA+FI+HU+EN,6.0,0.625748,0.756687,0.243523,0.156736,0.193548,0.487603,,,,1544.0,EN s123,,,,
+seed,GR,NAIVE@0.5,naive ensemble: mean of raw posteriors >= 0.5,456,TR+KO+JA+FI+HU+EN,6.0,0.652127,0.749806,0.185881,0.156736,0.134409,0.53719,,,,1544.0,,,,,
+mean_over_seeds,GR,NAIVE@0.5,naive ensemble: mean of raw posteriors >= 0.5,"42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.632982,0.750197,0.241364,0.156736,0.18894,0.476584,,,,1544.0,EN s123,3,0.016744,0.607003,0.658054
+seed,GR,MAJ@0.5,majority vote at 0.5 (more than half of the sources; >= 4 of 6),42,TR+KO+JA+FI+HU+EN,6.0,0.616136,0.723483,0.203368,0.156736,0.162058,0.57438,,,,1544.0,,,,,
+seed,GR,MAJ@0.5,majority vote at 0.5 (more than half of the sources; >= 4 of 6),123,TR+KO+JA+FI+HU+EN,6.0,0.624591,0.756003,0.115933,0.156736,0.080645,0.694215,,,,1544.0,EN s123,,,,
+seed,GR,MAJ@0.5,majority vote at 0.5 (more than half of the sources; >= 4 of 6),456,TR+KO+JA+FI+HU+EN,6.0,0.643418,0.731345,0.160622,0.156736,0.115207,0.595041,,,,1544.0,,,,,
+mean_over_seeds,GR,MAJ@0.5,majority vote at 0.5 (more than half of the sources; >= 4 of 6),"42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.628048,0.736944,0.159974,0.156736,0.119304,0.621212,,,,1544.0,EN s123,3,0.013966,0.601652,0.653889
+seed,GR,A1,prior-free naive ensemble + Step 3 (= ablation A1: u_s = z_s - logit pi_eff(s)),42,TR+KO+JA+FI+HU+EN,6.0,0.602075,0.743487,0.341969,0.156736,0.286482,0.359504,528.0,,,1544.0,,,,,
+seed,GR,A1,prior-free naive ensemble + Step 3 (= ablation A1: u_s = z_s - logit pi_eff(s)),123,TR+KO+JA+FI+HU+EN,6.0,0.603197,0.74019,0.275259,0.156736,0.229647,0.479339,425.0,,,1544.0,EN s123,,,,
+seed,GR,A1,prior-free naive ensemble + Step 3 (= ablation A1: u_s = z_s - logit pi_eff(s)),456,TR+KO+JA+FI+HU+EN,6.0,0.630772,0.746715,0.249352,0.156736,0.196621,0.466942,385.0,,,1544.0,,,,,
+mean_over_seeds,GR,A1,prior-free naive ensemble + Step 3 (= ablation A1: u_s = z_s - logit pi_eff(s)),"42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.612015,0.743464,0.28886,0.156736,0.237583,0.435262,446.0,,,1544.0,EN s123,3,0.016254,0.587547,0.636641
+seed,GR,A6,"A6 quota: PAME q, top round(pibar n) (k in the per-seed table)",42,TR+KO+JA+FI+HU+EN,6.0,0.57402,0.743599,0.427461,0.156736,0.369432,0.260331,660.0,,,1544.0,,,,,
+seed,GR,A6,"A6 quota: PAME q, top round(pibar n) (k in the per-seed table)",123,TR+KO+JA+FI+HU+EN,6.0,0.589681,0.776355,0.427461,0.156736,0.361751,0.219008,660.0,,,1544.0,EN s123,,,,
+seed,GR,A6,"A6 quota: PAME q, top round(pibar n) (k in the per-seed table)",456,TR+KO+JA+FI+HU+EN,6.0,0.583416,0.763685,0.427461,0.156736,0.364823,0.235537,660.0,,,1544.0,,,,,
+mean_over_seeds,GR,A6,"A6 quota: PAME q, top round(pibar n) (k in the per-seed table)","42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.582372,0.761213,0.427461,0.156736,0.365335,0.238292,660.0,,,1544.0,EN s123,3,0.007883,0.558193,0.606004
+seed,GR,ORACLE,ORACLE best top-k cut of U on the target TEST labels (analysis only),42,TR+KO+JA+FI+HU+EN,6.0,0.630364,0.743599,0.214378,0.156736,0.166667,0.528926,,,,1544.0,,,,,
+seed,GR,ORACLE,ORACLE best top-k cut of U on the target TEST labels (analysis only),123,TR+KO+JA+FI+HU+EN,6.0,0.647948,0.776355,0.168394,0.156736,0.120584,0.57438,,,,1544.0,EN s123,,,,
+seed,GR,ORACLE,ORACLE best top-k cut of U on the target TEST labels (analysis only),456,TR+KO+JA+FI+HU+EN,6.0,0.655426,0.763685,0.210492,0.156736,0.154378,0.487603,,,,1544.0,,,,,
+mean_over_seeds,GR,ORACLE,ORACLE best top-k cut of U on the target TEST labels (analysis only),"42,123,456",TR+KO+JA+FI+HU+EN,6.0,0.64458,0.761213,0.197755,0.156736,0.147209,0.530303,,,,1544.0,EN s123,3,0.012866,0.617239,0.671468
+mean_over_targets,MEAN3,PAME,PAME (frozen; transductive Step 3 on the test inputs),,,,0.611107,0.787279,0.387107,0.161491,0.318057,0.257336,,,,,,AR:3;DA:3;GR:3,,0.590715,0.634108
+mean_over_targets,MEAN3,PAME-ind,"PAME inductive (k* on the unlabelled 'pool' inputs, tau = midpoint, q >= tau on test)",,,,0.616344,0.787279,0.37976,0.161491,0.310009,0.259864,,,,,,AR:3;DA:3;GR:3,,0.593912,0.637626
+mean_over_targets,MEAN3,TR-ZS,"TR zero-shot XLM-R-base (file prediction, tau = 0.5)",,,,0.586281,0.692623,0.254094,0.161491,0.215471,0.557205,,,,,,AR:3;DA:3;GR:3,,0.564836,0.607835
+mean_over_targets,MEAN3,best-LF-single,best label-free single source (EN; dev-selected) at 0.5,,,,0.631808,0.790216,0.183639,0.161491,0.133344,0.526661,,,,,,AR:3;DA:3;GR:3,,0.607683,0.655015
+mean_over_targets,MEAN3,best-LF+S13,"best label-free single source (EN) + Steps 1+3, PAME anchor pibar",,,,0.634976,0.790216,0.321091,0.161491,0.253517,0.321908,,,,,,AR:3;DA:3;GR:3,,0.612196,0.657268
+mean_over_targets,MEAN3,NAIVE@0.5,naive ensemble: mean of raw posteriors >= 0.5,,,,0.659806,0.772195,0.167288,0.161491,0.114548,0.560548,,,,,,AR:3;DA:3;GR:3,,0.633213,0.684845
+mean_over_targets,MEAN3,MAJ@0.5,majority vote at 0.5 (more than half of the sources; >= 4 of 6),,,,0.612192,0.739955,0.112465,0.161491,0.077791,0.712641,,,,,,AR:3;DA:3;GR:3,,0.588695,0.63529
+mean_over_targets,MEAN3,A1,prior-free naive ensemble + Step 3 (= ablation A1: u_s = z_s - logit pi_eff(s)),,,,0.647346,0.7668,0.224809,0.161491,0.167912,0.484142,,,,,,AR:3;DA:3;GR:3,,0.624408,0.671172
+mean_over_targets,MEAN3,A6,"A6 quota: PAME q, top round(pibar n) (k in the per-seed table)",,,,0.591586,0.787279,0.427106,0.161491,0.359264,0.225471,,,,,,AR:3;DA:3;GR:3,,0.57076,0.612022
+mean_over_targets,MEAN3,ORACLE,ORACLE best top-k cut of U on the target TEST labels (analysis only),,,,0.685789,0.787279,0.172899,0.161491,0.110911,0.510101,,,,,,AR:3;DA:3;GR:3,,0.659088,0.710643

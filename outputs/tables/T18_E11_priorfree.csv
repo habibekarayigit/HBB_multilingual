@@ -1,0 +1,74 @@
+target,row,label,step3_rerun,macro_f1,pred_rate,seeds,diff_rerun,d_lo_rerun,d_hi_rerun,p_rerun,diff_fixed,d_lo_fixed,d_hi_fixed,p_fixed
+KO,NAIVE@0.5,naive ensemble: mean of 5 raw posteriors >= 0.5,no (fixed),0.466927,0.159605,"42,123,456",0.14861,0.107249,0.192847,0.0002,0.14861,0.105972,0.191727,0.0002
+KO,MAJ@0.5,majority vote of the 5 sources at 0.5 (>= 3 of 5),no (fixed),0.416459,0.117232,"42,123,456",0.199079,0.154507,0.245482,0.0002,0.199079,0.152798,0.24539,0.0002
+KO,NAIVE+S3,"naive ensemble + Step 3 (U = mean raw logit, prior anchor, plug-in)",yes,0.518388,0.213277,"42,123,456",0.097149,0.06211,0.131254,0.0002,0.097149,0.060976,0.135284,0.0002
+KO,NAIVE-PF+S3,"prior-free naive ensemble + Step 3: U = mean_s [logit p_s − logit pi_train(s)], q = sigma(U + logit pibar_t), plug-in (= A1)",yes,0.537909,0.251412,"42,123,456",0.077628,0.044199,0.108835,0.0002,0.077628,0.047403,0.109007,0.0002
+KO,NAIVE-PF-quota,"prior-free naive ensemble, quota top round(pibar_t n) = 95 by U",yes,0.610006,0.402542,"42,123,456",0.005531,-0.021831,0.034762,0.69573,0.005531,-0.017645,0.029098,0.652935
+KO,A6,"PAME scores U, quota top round(pibar_t n) = 95 (ablation A6)",yes,0.627024,0.402542,"42,123,456",-0.011487,-0.027265,0.010277,0.364964,-0.011487,-0.025732,0.002716,0.111989
+KO,LOTO@0.5,"LOTO joint (TR+JA+FI+HU+EN) at 0.5; seeds [42, 123, 456]",no (fixed),0.463647,0.163842,"42,123,456",0.151891,0.105512,0.199572,0.0002,0.151891,0.105925,0.198981,0.0002
+KO,LOTO+S3,"LOTO joint + Step 3 (U = logit p, prior anchor pibar_t, no calibration); seeds [42, 123, 456]",yes,0.460199,0.161017,"42,123,456",0.155338,0.109086,0.203884,0.0002,0.155338,0.10866,0.203379,0.0002
+KO,LOTO-PF+S3,"prior-free LOTO joint + Step 3: U = logit p − logit pi_train (mixture rate 0.343), q = sigma(U + logit pibar_t), plug-in",yes,0.483476,0.185028,"42,123,456",0.132061,0.085686,0.176199,0.0002,0.132061,0.087103,0.177887,0.0002
+KO,LOTO-PF-quota,"LOTO joint, quota top round(pibar_t n) = 95 by p",yes,0.618515,0.402542,"42,123,456",-0.002978,-0.043204,0.041049,0.957104,-0.002978,-0.045448,0.039104,0.878312
+KO,GEMMA-quota,"Gemma, quota top round(pibar_t n) = 95 by p",yes,0.71495,0.402542,single run,-0.099413,-0.150309,-0.051235,0.0002,-0.099413,-0.160135,-0.03981,0.0014
+JA,NAIVE@0.5,naive ensemble: mean of 5 raw posteriors >= 0.5,no (fixed),0.633986,0.175373,"42,123,456",0.177048,0.129196,0.230056,0.0002,0.177048,0.12868,0.22687,0.0002
+JA,MAJ@0.5,majority vote of the 5 sources at 0.5 (>= 3 of 5),no (fixed),0.687662,0.242537,"42,123,456",0.123372,0.085599,0.164882,0.0002,0.123372,0.08628,0.161702,0.0002
+JA,NAIVE+S3,"naive ensemble + Step 3 (U = mean raw logit, prior anchor, plug-in)",yes,0.651615,0.226368,"42,123,456",0.15942,0.122406,0.204691,0.0002,0.15942,0.114123,0.206295,0.0002
+JA,NAIVE-PF+S3,"prior-free naive ensemble + Step 3: U = mean_s [logit p_s − logit pi_train(s)], q = sigma(U + logit pibar_t), plug-in (= A1)",yes,0.662389,0.246269,"42,123,456",0.148645,0.106846,0.186257,0.0002,0.148645,0.105715,0.193718,0.0002
+JA,NAIVE-PF-quota,"prior-free naive ensemble, quota top round(pibar_t n) = 115 by U",yes,0.785253,0.429104,"42,123,456",0.025781,0.00482,0.054989,0.018998,0.025781,0.005826,0.04753,0.012199
+JA,A6,"PAME scores U, quota top round(pibar_t n) = 115 (ablation A6)",yes,0.823374,0.429104,"42,123,456",-0.01234,-0.02285,0.016164,0.40056,-0.01234,-0.02707,0.00147,0.081992
+JA,LOTO@0.5,"LOTO joint (TR+KO+FI+HU+EN) at 0.5; seeds [42, 123, 456]",no (fixed),0.843806,0.368159,"42,123,456",-0.032772,-0.062258,-0.001766,0.038396,-0.032772,-0.06081,-0.007107,0.012199
+JA,LOTO+S3,"LOTO joint + Step 3 (U = logit p, prior anchor pibar_t, no calibration); seeds [42, 123, 456]",yes,0.832536,0.355721,"42,123,456",-0.021502,-0.0518,0.008861,0.169383,-0.021502,-0.049856,0.005561,0.120988
+JA,LOTO-PF+S3,"prior-free LOTO joint + Step 3: U = logit p − logit pi_train (mixture rate 0.380), q = sigma(U + logit pibar_t), plug-in",yes,0.859703,0.396766,"42,123,456",-0.048668,-0.076988,-0.019118,0.001,-0.048668,-0.074866,-0.024626,0.0002
+JA,LOTO-PF-quota,"LOTO joint, quota top round(pibar_t n) = 115 by p",yes,0.87166,0.429104,"42,123,456",-0.060626,-0.083592,-0.014494,0.010799,-0.060626,-0.087441,-0.036453,0.0002
+JA,GEMMA-quota,"Gemma, quota top round(pibar_t n) = 115 by p",yes,0.492995,0.429104,single run,0.31804,0.244981,0.395473,0.0002,0.31804,0.243232,0.391356,0.0002
+FI,NAIVE@0.5,naive ensemble: mean of 5 raw posteriors >= 0.5,no (fixed),0.559282,0.612121,"42,123,456",0.052397,0.028223,0.079909,0.0004,0.052397,0.027814,0.077736,0.0002
+FI,MAJ@0.5,majority vote of the 5 sources at 0.5 (>= 3 of 5),no (fixed),0.490533,0.774242,"42,123,456",0.121147,0.087896,0.156152,0.0002,0.121147,0.086573,0.15444,0.0002
+FI,NAIVE+S3,"naive ensemble + Step 3 (U = mean raw logit, prior anchor, plug-in)",yes,0.596213,0.475758,"42,123,456",0.015467,-0.007873,0.041795,0.172183,0.015467,-0.009069,0.040258,0.216378
+FI,NAIVE-PF+S3,"prior-free naive ensemble + Step 3: U = mean_s [logit p_s − logit pi_train(s)], q = sigma(U + logit pibar_t), plug-in (= A1)",yes,0.59463,0.512121,"42,123,456",0.017049,-0.006525,0.042793,0.148585,0.017049,-0.007119,0.041433,0.166583
+FI,NAIVE-PF-quota,"prior-free naive ensemble, quota top round(pibar_t n) = 194 by U",yes,0.596364,0.440909,"42,123,456",0.015315,-0.011449,0.042831,0.255774,0.015315,-0.011165,0.041725,0.259974
+FI,A6,"PAME scores U, quota top round(pibar_t n) = 194 (ablation A6)",yes,0.62638,0.440909,"42,123,456",-0.014701,-0.033716,0.007203,0.19838,-0.014701,-0.034491,0.005151,0.151585
+FI,LOTO@0.5,"LOTO joint (TR+KO+JA+HU+EN) at 0.5; seeds [42, 123, 456]",no (fixed),0.501265,0.762121,"42,123,456",0.110414,0.076328,0.147988,0.0002,0.110414,0.075289,0.146329,0.0002
+FI,LOTO+S3,"LOTO joint + Step 3 (U = logit p, prior anchor pibar_t, no calibration); seeds [42, 123, 456]",yes,0.529606,0.731061,"42,123,456",0.082074,0.049876,0.116913,0.0002,0.082074,0.048421,0.116615,0.0002
+FI,LOTO-PF+S3,"prior-free LOTO joint + Step 3: U = logit p − logit pi_train (mixture rate 0.382), q = sigma(U + logit pibar_t), plug-in",yes,0.502123,0.761364,"42,123,456",0.109557,0.075947,0.146434,0.0002,0.109557,0.074472,0.145349,0.0002
+FI,LOTO-PF-quota,"LOTO joint, quota top round(pibar_t n) = 194 by p",yes,0.615322,0.440909,"42,123,456",-0.003642,-0.03762,0.026016,0.711729,-0.003642,-0.035433,0.0293,0.821118
+FI,GEMMA-quota,"Gemma, quota top round(pibar_t n) = 194 by p",yes,0.4763,0.440909,single run,0.135379,0.07979,0.203434,0.0002,0.135379,0.074258,0.197941,0.0002
+HU,NAIVE@0.5,naive ensemble: mean of 5 raw posteriors >= 0.5,no (fixed),0.59366,0.652717,"42,123,456",0.033049,0.006089,0.05904,0.017598,0.033049,0.007435,0.059548,0.012799
+HU,MAJ@0.5,majority vote of the 5 sources at 0.5 (>= 3 of 5),no (fixed),0.592205,0.667401,"42,123,456",0.034504,0.005104,0.061679,0.017998,0.034504,0.006257,0.06211,0.015598
+HU,NAIVE+S3,"naive ensemble + Step 3 (U = mean raw logit, prior anchor, plug-in)",yes,0.624324,0.529369,"42,123,456",0.002385,-0.014567,0.021141,0.750525,0.002385,-0.014314,0.019135,0.787921
+HU,NAIVE-PF+S3,"prior-free naive ensemble + Step 3: U = mean_s [logit p_s − logit pi_train(s)], q = sigma(U + logit pibar_t), plug-in (= A1)",yes,0.620408,0.571219,"42,123,456",0.006301,-0.012466,0.025653,0.494751,0.006301,-0.011489,0.024335,0.49835
+HU,NAIVE-PF-quota,"prior-free naive ensemble, quota top round(pibar_t n) = 183 by U",yes,0.61011,0.403084,"42,123,456",0.016599,-0.00748,0.041963,0.167383,0.016599,-0.008212,0.041057,0.191381
+HU,A6,"PAME scores U, quota top round(pibar_t n) = 183 (ablation A6)",yes,0.602753,0.403084,"42,123,456",0.023955,-0.002254,0.042729,0.076792,0.023955,0.001955,0.046428,0.032797
+HU,LOTO@0.5,"LOTO joint (TR+KO+JA+FI+EN) at 0.5; seeds [42, 123, 456]",no (fixed),0.533818,0.776065,"42,123,456",0.09289,0.051899,0.131914,0.0002,0.09289,0.052374,0.132157,0.0002
+HU,LOTO+S3,"LOTO joint + Step 3 (U = logit p, prior anchor pibar_t, no calibration); seeds [42, 123, 456]",yes,0.560513,0.722467,"42,123,456",0.066196,0.030522,0.102503,0.0004,0.066196,0.030279,0.102248,0.0004
+HU,LOTO-PF+S3,"prior-free LOTO joint + Step 3: U = logit p − logit pi_train (mixture rate 0.381), q = sigma(U + logit pibar_t), plug-in",yes,0.540301,0.756975,"42,123,456",0.086408,0.046095,0.122567,0.0004,0.086408,0.047981,0.124514,0.0002
+HU,LOTO-PF-quota,"LOTO joint, quota top round(pibar_t n) = 183 by p",yes,0.58804,0.403084,"42,123,456",0.038668,0.004392,0.068627,0.026797,0.038668,0.005459,0.071615,0.024398
+HU,GEMMA-quota,"Gemma, quota top round(pibar_t n) = 183 by p",yes,0.668961,0.403084,single run,-0.042252,-0.094625,0.002744,0.066193,-0.042252,-0.089097,0.006247,0.086391
+EN,NAIVE@0.5,naive ensemble: mean of 5 raw posteriors >= 0.5,no (fixed),0.578017,0.086888,"42,123,456",0.084016,0.04926,0.119525,0.0002,0.084016,0.048473,0.119023,0.0002
+EN,MAJ@0.5,majority vote of the 5 sources at 0.5 (>= 3 of 5),no (fixed),0.5528,0.088073,"42,123,456",0.109233,0.075121,0.143947,0.0002,0.109233,0.074544,0.143199,0.0002
+EN,NAIVE+S3,"naive ensemble + Step 3 (U = mean raw logit, prior anchor, plug-in)",yes,0.648361,0.156793,"42,123,456",0.013672,-0.015245,0.04495,0.327567,0.013672,-0.016463,0.043449,0.365963
+EN,NAIVE-PF+S3,"prior-free naive ensemble + Step 3: U = mean_s [logit p_s − logit pi_train(s)], q = sigma(U + logit pibar_t), plug-in (= A1)",yes,0.646105,0.164692,"42,123,456",0.015928,-0.014718,0.04574,0.310969,0.015928,-0.013534,0.045367,0.281372
+EN,NAIVE-PF-quota,"prior-free naive ensemble, quota top round(pibar_t n) = 377 by U",yes,0.652909,0.446682,"42,123,456",0.009123,-0.007669,0.027103,0.256974,0.009123,-0.007069,0.025717,0.271573
+EN,A6,"PAME scores U, quota top round(pibar_t n) = 377 (ablation A6)",yes,0.647786,0.446682,"42,123,456",0.014247,-0.002458,0.029535,0.093791,0.014247,0.002307,0.026069,0.020998
+EN,LOTO@0.5,"LOTO joint (TR+KO+JA+FI+HU) at 0.5; seeds [42, 123, 456]",no (fixed),0.613411,0.128752,"42,123,456",0.048622,0.013854,0.083733,0.005,0.048622,0.013297,0.08369,0.005599
+EN,LOTO+S3,"LOTO joint + Step 3 (U = logit p, prior anchor pibar_t, no calibration); seeds [42, 123, 456]",yes,0.626458,0.14534,"42,123,456",0.035575,0.002646,0.070125,0.034797,0.035575,0.000749,0.06953,0.044596
+EN,LOTO-PF+S3,"prior-free LOTO joint + Step 3: U = logit p − logit pi_train (mixture rate 0.398), q = sigma(U + logit pibar_t), plug-in",yes,0.632157,0.167852,"42,123,456",0.029876,-0.004403,0.062657,0.088991,0.029876,-0.004419,0.062663,0.084592
+EN,LOTO-PF-quota,"LOTO joint, quota top round(pibar_t n) = 377 by p",yes,0.649494,0.446682,"42,123,456",0.012539,-0.012412,0.041232,0.281772,0.012539,-0.013283,0.038743,0.339966
+EN,GEMMA-quota,"Gemma, quota top round(pibar_t n) = 377 by p",yes,0.734879,0.446682,single run,-0.072846,-0.108581,-0.036439,0.0002,-0.072846,-0.107455,-0.039015,0.0002
+TR,NAIVE@0.5,naive ensemble: mean of 5 raw posteriors >= 0.5,no (fixed),0.669707,0.27376,"42,123,456",0.018001,0.007109,0.029872,0.0028,0.018001,0.006369,0.029472,0.003
+TR,MAJ@0.5,majority vote of the 5 sources at 0.5 (>= 3 of 5),no (fixed),0.681703,0.242003,"42,123,456",0.006005,-0.006855,0.019849,0.340766,0.006005,-0.007638,0.019473,0.391361
+TR,NAIVE+S3,"naive ensemble + Step 3 (U = mean raw logit, prior anchor, plug-in)",yes,0.655898,0.301344,"42,123,456",0.03181,0.02034,0.044135,0.0002,0.03181,0.019853,0.043714,0.0002
+TR,NAIVE-PF+S3,"prior-free naive ensemble + Step 3: U = mean_s [logit p_s − logit pi_train(s)], q = sigma(U + logit pibar_t), plug-in (= A1)",yes,0.656138,0.309573,"42,123,456",0.031571,0.020351,0.043909,0.0002,0.031571,0.019761,0.043352,0.0002
+TR,NAIVE-PF-quota,"prior-free naive ensemble, quota top round(pibar_t n) = 1278 by U",yes,0.666603,0.444367,"42,123,456",0.021105,0.012205,0.03072,0.0002,0.021105,0.012017,0.029967,0.0002
+TR,A6,"PAME scores U, quota top round(pibar_t n) = 1278 (ablation A6)",yes,0.682167,0.444367,"42,123,456",0.005542,0.002193,0.010546,0.0032,0.005542,0.001601,0.009455,0.006799
+TR,GEMMA-quota,"Gemma, quota top round(pibar_t n) = 1278 by p",yes,0.824912,0.444367,single run,-0.137204,-0.153541,-0.118712,0.0002,-0.137204,-0.153798,-0.121338,0.0002
+agg4,NAIVE@0.5,,no (fixed),0.563464,0.399954,KO:3;JA:3;FI:3;HU:3,0.102776,0.084679,0.122981,0.0002,0.102776,0.084072,0.121548,0.0002
+agg4,MAJ@0.5,,no (fixed),0.546714,0.450353,KO:3;JA:3;FI:3;HU:3,0.119526,0.101691,0.138992,0.0002,0.119526,0.10094,0.137984,0.0002
+agg4,NAIVE+S3,,yes,0.597635,0.361193,KO:3;JA:3;FI:3;HU:3,0.068605,0.054312,0.085955,0.0002,0.068605,0.05209,0.085318,0.0002
+agg4,NAIVE-PF+S3,,yes,0.603834,0.395255,KO:3;JA:3;FI:3;HU:3,0.062406,0.047116,0.0771,0.0002,0.062406,0.047291,0.078251,0.0002
+agg4,NAIVE-PF-quota,,yes,0.650433,0.41891,KO:3;JA:3;FI:3;HU:3,0.015807,0.00397,0.030412,0.008999,0.015807,0.003885,0.0279,0.010399
+agg4,A6,,yes,0.669883,0.41891,KO:3;JA:3;FI:3;HU:3,-0.003643,-0.012347,0.008218,0.645535,-0.003643,-0.012665,0.005542,0.430757
+agg4,LOTO@0.5,,no (fixed),0.585634,0.517547,KO:3;JA:3;FI:3;HU:3,0.080606,0.06171,0.100488,0.0002,0.080606,0.061643,0.09935,0.0002
+agg4,LOTO+S3,,yes,0.595714,0.492566,KO:3;JA:3;FI:3;HU:3,0.070526,0.052585,0.089698,0.0002,0.070526,0.051896,0.088863,0.0002
+agg4,LOTO-PF+S3,,yes,0.596401,0.525033,KO:3;JA:3;FI:3;HU:3,0.069839,0.050801,0.088474,0.0002,0.069839,0.051149,0.088082,0.0002
+agg4,LOTO-PF-quota,,yes,0.673384,0.41891,KO:3;JA:3;FI:3;HU:3,-0.007145,-0.023181,0.012371,0.515548,-0.007145,-0.024175,0.009358,0.40476
+agg4,GEMMA-quota,,yes,0.588302,0.41891,KO:1;JA:1;FI:1;HU:1,0.077938,0.049912,0.109481,0.0002,0.077938,0.04734,0.109234,0.0002

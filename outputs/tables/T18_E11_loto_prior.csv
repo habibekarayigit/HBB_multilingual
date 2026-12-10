@@ -1,0 +1,7 @@
+target,loto_sources,train_n,pi_train_mixture,seeds_available,training_logs
+KO,TR+JA+FI+HU+EN,36231,0.3428,"42,123,456","s42: n_train 36231, class_weights none; s123: n_train 36231, class_weights none; s456: n_train 36231, class_weights none"
+JA,TR+KO+FI+HU+EN,42885,0.380133,"42,123,456","s42: n_train 42885, class_weights none; s123: n_train 42885, class_weights none; s456: n_train 42885, class_weights none"
+FI,TR+KO+JA+HU+EN,43567,0.381711,"42,123,456","s42: n_train 43567, class_weights none; s123: n_train 43567, class_weights none; s456: n_train 43567, class_weights none"
+HU,TR+KO+JA+FI+EN,43967,0.380786,"42,123,456","s42: n_train 43967, class_weights none; s123: n_train 43967, class_weights none; s456: n_train 43967, class_weights none"
+EN,TR+KO+JA+FI+HU,33438,0.397512,"42,123,456","s42: n_train 33438, class_weights none; s123: n_train 33438, class_weights none; s456: n_train 33438, class_weights none"
+TR,KO+JA+FI+HU+EN,20547,0.426534,none,no log

@@ -1,0 +1,11 @@
+set,lang,split,official_n,official_source,release_rows,release_minus_official,removed_nan,nan_label,nan_text,nan_text_kept_as_string,removed_empty,removed_duplicate,duplicates_label_conflict,removed_test_overlap,after_cleaning,used_n,used_split,used_pos,used_pos_rate,check_counts_equal_eval_file,check_ids_equal_eval_file,check_pool_labels_equal
+AR/DA/GR (prepare_offenseval2020.py),AR,test,2000,"OffensEval 2020 (Zampieri et al., 2020), Arabic test",1827,-173,0,0,,0.0,0,0,0,0,1827,1827,test,369,0.2019704433497537,True,True,True
+AR/DA/GR (prepare_offenseval2020.py),AR,train,8000,"OffensEval 2020 (Zampieri et al., 2020), Arabic training incl. development",7839,-161,0,0,,0.0,0,24,0,7,7808,500,"pool (500 sampled, seed 20261209)",98,0.196,True,True,True
+AR/DA/GR (prepare_offenseval2020.py),DA,test,329,"OffensEval 2020 (Zampieri et al., 2020), Danish test",329,0,0,0,,0.0,0,3,0,0,326,326,test,41,0.12576687116564417,True,True,True
+AR/DA/GR (prepare_offenseval2020.py),DA,train,2961,"OffensEval 2020 (Zampieri et al., 2020), Danish training",2961,0,1,1,,0.0,0,17,1,45,2898,500,"pool (500 sampled, seed 20261209)",73,0.146,True,True,True
+AR/DA/GR (prepare_offenseval2020.py),GR,test,1544,"OffensEval 2020 (Zampieri et al., 2020), Greek test",1544,0,0,0,,0.0,0,0,0,0,1544,1544,test,242,0.1567357512953368,True,True,True
+AR/DA/GR (prepare_offenseval2020.py),GR,train,8743,"OffensEval 2020 (Zampieri et al., 2020), Greek training",8743,0,0,0,,0.0,0,0,0,0,8743,500,"pool (500 sampled, seed 20261209)",146,0.292,True,True,True
+DE/PL (prepare_germeval_poleval.py),DE,test,3532,"GermEval 2018 (Wiegand et al., 2018), test",3398,-134,0,0,0.0,,0,0,0,0,3398,3398,test,1150,0.33843437316068276,True,True,True
+DE/PL (prepare_germeval_poleval.py),DE,train,5009,"GermEval 2018 (Wiegand et al., 2018), training",5009,0,0,0,0.0,,0,0,0,0,5009,500,"pool (500 sampled, seed 20261209)",145,0.29,True,True,True
+DE/PL (prepare_germeval_poleval.py),PL,test,1000,"PolEval 2019 Task 6 (Ptaszynski et al., 2019), test",1000,0,0,0,0.0,,0,39,1,0,961,961,test,176,0.18314255983350677,True,True,True
+DE/PL (prepare_germeval_poleval.py),PL,train,10041,"PolEval 2019 Task 6 (Ptaszynski et al., 2019), training",10038,-3,0,0,0.0,,0,505,4,4,9529,500,"pool (500 sampled, seed 20261209)",78,0.156,True,True,True

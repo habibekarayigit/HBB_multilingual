@@ -1,0 +1,37 @@
+target,method_key,method,macro_f1,ci_lo,ci_hi,pred_pos_rate,true_rate,anchor_mean
+AR,PAME-L,PAME-L (anchor from N = 50 labelled target items),0.700886,0.678983,0.72175,0.191936,0.20197,0.192
+AR,EN+S1-L,"English source + Step 1, anchor from the same N = 50 labels",0.659019,0.637118,0.679726,0.136289,0.20197,0.192
+AR,A6-L,"PAME score, quota top round(pi_hat n) (same labels)",0.698518,0.677851,0.719824,0.191981,0.20197,0.192
+AR,NAIVEQ-L,"naive ensemble (mean raw posterior), quota top round(pi_hat n) (same labels)",0.678704,0.657762,0.699799,0.191981,0.20197,0.192
+AR,A1Q-L,"prior-free naive score (A1), quota top round(pi_hat n) (same labels)",0.678922,0.657916,0.70007,0.191981,0.20197,0.192
+AR,PAME,PAME (label-free),0.652718,0.631028,0.6749,0.396643,0.20197,
+DA,PAME-L,PAME-L (anchor from N = 50 labelled target items),0.673986,0.60751,0.73498,0.130368,0.125767,0.144667
+DA,EN+S1-L,"English source + Step 1, anchor from the same N = 50 labels",0.704392,0.638007,0.765993,0.153732,0.125767,0.144667
+DA,A6-L,"PAME score, quota top round(pi_hat n) (same labels)",0.67244,0.606463,0.730357,0.144939,0.125767,0.144667
+DA,NAIVEQ-L,"naive ensemble (mean raw posterior), quota top round(pi_hat n) (same labels)",0.651072,0.585611,0.709137,0.144939,0.125767,0.144667
+DA,A1Q-L,"prior-free naive score (A1), quota top round(pi_hat n) (same labels)",0.645107,0.583737,0.702301,0.144939,0.125767,0.144667
+DA,PAME,PAME (label-free),0.592767,0.538163,0.651836,0.352761,0.125767,
+GR,PAME-L,PAME-L (anchor from N = 50 labelled target items),0.624314,0.598935,0.64828,0.290846,0.156736,0.289667
+GR,EN+S1-L,"English source + Step 1, anchor from the same N = 50 labels",0.643877,0.618153,0.66835,0.285136,0.156736,0.289667
+GR,A6-L,"PAME score, quota top round(pi_hat n) (same labels)",0.624111,0.598964,0.647863,0.289627,0.156736,0.289667
+GR,NAIVEQ-L,"naive ensemble (mean raw posterior), quota top round(pi_hat n) (same labels)",0.616495,0.591957,0.640027,0.289627,0.156736,0.289667
+GR,A1Q-L,"prior-free naive score (A1), quota top round(pi_hat n) (same labels)",0.606871,0.582008,0.630213,0.289627,0.156736,0.289667
+GR,PAME,PAME (label-free),0.587835,0.564688,0.612376,0.411917,0.156736,
+DE,PAME-L,PAME-L (anchor from N = 50 labelled target items),0.68237,0.668677,0.69593,0.242412,0.338434,0.275667
+DE,EN+S1-L,"English source + Step 1, anchor from the same N = 50 labels",0.672087,0.657876,0.68596,0.232524,0.338434,0.275667
+DE,A6-L,"PAME score, quota top round(pi_hat n) (same labels)",0.691572,0.677832,0.70478,0.275643,0.338434,0.275667
+DE,NAIVEQ-L,"naive ensemble (mean raw posterior), quota top round(pi_hat n) (same labels)",0.685104,0.671201,0.6979,0.275643,0.338434,0.275667
+DE,A1Q-L,"prior-free naive score (A1), quota top round(pi_hat n) (same labels)",0.680139,0.666535,0.693535,0.275643,0.338434,0.275667
+DE,PAME,PAME (label-free),0.700673,0.684899,0.71306,0.369531,0.338434,
+PL,PAME-L,PAME-L (anchor from N = 50 labelled target items),0.683006,0.649214,0.715689,0.129813,0.183143,0.153667
+PL,EN+S1-L,"English source + Step 1, anchor from the same N = 50 labels",0.649454,0.616028,0.68112,0.119546,0.183143,0.153667
+PL,A6-L,"PAME score, quota top round(pi_hat n) (same labels)",0.684626,0.652704,0.717361,0.153694,0.183143,0.153667
+PL,NAIVEQ-L,"naive ensemble (mean raw posterior), quota top round(pi_hat n) (same labels)",0.681943,0.649398,0.713163,0.153694,0.183143,0.153667
+PL,A1Q-L,"prior-free naive score (A1), quota top round(pi_hat n) (same labels)",0.670698,0.638275,0.702006,0.153694,0.183143,0.153667
+PL,PAME,PAME (label-free),0.659114,0.628748,0.689349,0.343739,0.183143,
+MEAN5,PAME-L,PAME-L (anchor from N = 50 labelled target items),0.672912,0.656197,0.688433,0.197075,0.20121,0.211133
+MEAN5,EN+S1-L,"English source + Step 1, anchor from the same N = 50 labels",0.665766,0.648851,0.680998,0.185445,0.20121,0.211133
+MEAN5,A6-L,"PAME score, quota top round(pi_hat n) (same labels)",0.674253,0.657717,0.689332,0.211177,0.20121,0.211133
+MEAN5,NAIVEQ-L,"naive ensemble (mean raw posterior), quota top round(pi_hat n) (same labels)",0.662664,0.64596,0.677323,0.211177,0.20121,0.211133
+MEAN5,A1Q-L,"prior-free naive score (A1), quota top round(pi_hat n) (same labels)",0.656347,0.640561,0.670757,0.211177,0.20121,0.211133
+MEAN5,PAME,PAME (label-free),0.638622,0.624308,0.653724,0.374918,0.20121,

@@ -1,0 +1,25 @@
+target,N,method,macro_f1,ci_lo,ci_hi,anchor_mean,label_source,n_runs
+KO,50,PAME-L,0.650891,0.596548,0.704702,0.66,"target DEV items (20 draws x 3 seeds, E14 draws)",60
+KO,50,few-shot (TR + N target items),0.627494,0.574346,0.677454,,"target POOL items (3 draws x 3 seeds, own draws)",9
+JA,50,PAME-L,0.805812,0.762344,0.844286,0.426,"target DEV items (20 draws x 3 seeds, E14 draws)",60
+JA,50,few-shot (TR + N target items),0.679466,0.631441,0.725207,,"target POOL items (3 draws x 3 seeds, own draws)",9
+FI,50,PAME-L,0.622134,0.581034,0.661338,0.364333,"target DEV items (20 draws x 3 seeds, E14 draws)",60
+FI,50,few-shot (TR + N target items),0.584437,0.545014,0.62291,,"target POOL items (3 draws x 3 seeds, own draws)",9
+EN,50,PAME-L,0.660087,0.631701,0.689648,0.341,"target DEV items (20 draws x 3 seeds, E14 draws)",60
+EN,50,few-shot (TR + N target items),0.623197,0.592565,0.652708,,"target POOL items (3 draws x 3 seeds, own draws)",9
+"MEAN3 (KO, JA, FI)",50,PAME-L,0.692946,0.666022,0.718229,0.483444,"target DEV items (20 draws x 3 seeds, E14 draws)",60
+"MEAN3 (KO, JA, FI)",50,few-shot (TR + N target items),0.630466,0.60272,0.656321,,"target POOL items (3 draws x 3 seeds, own draws)",27
+"MEAN4 (KO, JA, FI, EN)",50,PAME-L,0.684731,0.663538,0.705121,0.447833,"target DEV items (20 draws x 3 seeds, E14 draws)",60
+"MEAN4 (KO, JA, FI, EN)",50,few-shot (TR + N target items),0.628649,0.6065,0.64891,,"target POOL items (3 draws x 3 seeds, own draws)",36
+KO,100,PAME-L,0.654352,0.598123,0.708758,0.657833,"target DEV items (20 draws x 3 seeds, E14 draws)",60
+KO,100,few-shot (TR + N target items),0.668815,0.619993,0.71559,,"target POOL items (3 draws x 3 seeds, own draws)",9
+JA,100,PAME-L,0.81136,0.764716,0.850171,0.425,"target DEV items (20 draws x 3 seeds, E14 draws)",60
+JA,100,few-shot (TR + N target items),0.79239,0.751631,0.830359,,"target POOL items (3 draws x 3 seeds, own draws)",9
+EN,100,PAME-L,0.664795,0.635159,0.694421,0.323333,"target DEV items (20 draws x 3 seeds, E14 draws)",60
+EN,100,few-shot (TR + N target items),0.673145,0.643654,0.700324,,"target POOL items (3 draws x 3 seeds, own draws)",9
+KO,200,PAME-L,0.65892,0.5987,0.711865,0.66325,"target DEV items (20 draws x 3 seeds, E14 draws)",60
+KO,200,few-shot (TR + N target items),0.689111,0.637925,0.738238,,"target POOL items (3 draws x 3 seeds, own draws)",9
+JA,200,PAME-L,0.814044,0.766874,0.853966,0.429417,"target DEV items (20 draws x 3 seeds, E14 draws)",60
+JA,200,few-shot (TR + N target items),0.879421,0.845782,0.909713,,"target POOL items (3 draws x 3 seeds, own draws)",9
+EN,200,PAME-L,0.663809,0.634138,0.693885,0.329083,"target DEV items (20 draws x 3 seeds, E14 draws)",60
+EN,200,few-shot (TR + N target items),0.686686,0.658426,0.713448,,"target POOL items (3 draws x 3 seeds, own draws)",9
