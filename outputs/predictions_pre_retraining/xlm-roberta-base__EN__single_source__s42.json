@@ -1,0 +1,55 @@
+{
+  "run_id": "xlm-roberta-base__EN__single_source__s42",
+  "args": {
+    "model": "FacebookAI/xlm-roberta-base",
+    "train": [
+      "EN"
+    ],
+    "train_split": "train",
+    "dev_split": "dev",
+    "init": null,
+    "fewshot": null,
+    "n_shot": 0,
+    "draw": 0,
+    "size_match": 0,
+    "eval": [
+      "TR",
+      "KO",
+      "JA",
+      "FI",
+      "HU",
+      "EN"
+    ],
+    "seed": 42,
+    "epochs": 3,
+    "lr": 2e-05,
+    "bs": 16,
+    "grad_accum": 1,
+    "max_len": 128,
+    "save_model": false,
+    "eval_only": false,
+    "run_id": "xlm-roberta-base__EN__single_source__s42",
+    "small_rule": 2000
+  },
+  "n_train": 10689,
+  "n_train_per_source": {
+    "EN": 10689
+  },
+  "class_weights": null,
+  "dev_history": [
+    {
+      "epoch": 1,
+      "dev_macro_f1": 0.7468
+    },
+    {
+      "epoch": 2,
+      "dev_macro_f1": 0.7174
+    },
+    {
+      "epoch": 3,
+      "dev_macro_f1": 0.755
+    }
+  ],
+  "best_dev_macro_f1": 0.7549826241007123,
+  "minutes": 3.14
+}

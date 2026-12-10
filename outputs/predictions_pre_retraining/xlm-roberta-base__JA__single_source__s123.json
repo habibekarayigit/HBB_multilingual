@@ -1,0 +1,86 @@
+{
+  "run_id": "xlm-roberta-base__JA__single_source__s123",
+  "args": {
+    "model": "FacebookAI/xlm-roberta-base",
+    "train": [
+      "JA"
+    ],
+    "train_split": "train",
+    "dev_split": "dev",
+    "init": null,
+    "fewshot": null,
+    "n_shot": 0,
+    "draw": 0,
+    "size_match": 0,
+    "eval": [
+      "TR",
+      "KO",
+      "JA",
+      "FI",
+      "HU",
+      "EN"
+    ],
+    "seed": 123,
+    "epochs": 10,
+    "lr": 2e-05,
+    "bs": 16,
+    "grad_accum": 1,
+    "max_len": 128,
+    "save_model": false,
+    "eval_only": false,
+    "run_id": "xlm-roberta-base__JA__single_source__s123",
+    "small_rule": 2000
+  },
+  "n_train": 1242,
+  "n_train_per_source": {
+    "JA": 1242
+  },
+  "class_weights": [
+    0.8697,
+    1.1761
+  ],
+  "dev_history": [
+    {
+      "epoch": 1,
+      "dev_macro_f1": 0.8157
+    },
+    {
+      "epoch": 2,
+      "dev_macro_f1": 0.8532
+    },
+    {
+      "epoch": 3,
+      "dev_macro_f1": 0.8812
+    },
+    {
+      "epoch": 4,
+      "dev_macro_f1": 0.7893
+    },
+    {
+      "epoch": 5,
+      "dev_macro_f1": 0.9047
+    },
+    {
+      "epoch": 6,
+      "dev_macro_f1": 0.8821
+    },
+    {
+      "epoch": 7,
+      "dev_macro_f1": 0.8883
+    },
+    {
+      "epoch": 8,
+      "dev_macro_f1": 0.8969
+    },
+    {
+      "epoch": 9,
+      "dev_macro_f1": 0.8934
+    },
+    {
+      "epoch": 10,
+      "dev_macro_f1": 0.8971
+    }
+  ],
+  "best_dev_macro_f1": 0.9047209685507558,
+  "minutes": 1.34
+}
