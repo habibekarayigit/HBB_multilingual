@@ -1,0 +1,14 @@
+{
+  "release": "MLMA French",
+  "sha256": "56db7efb1b64a2570f63d0cdb48d119c5e32eccff13f3c22bf17a4331956dc43",
+  "url": "https://raw.githubusercontent.com/HKUST-KnowComp/MLMA_hate_speech/master/hate_speech_mlma.zip",
+  "release_rows": 4014,
+  "after_duplicate_empty_removal": 4006,
+  "excluded_source_matches": 0,
+  "support": 500,
+  "test": 3506,
+  "positives": 2794,
+  "support_positives": 393,
+  "device": "cuda",
+  "torch": "2.14.1+cu130"
+}

@@ -1,0 +1,130 @@
+{
+  "candidate_id": "C0",
+  "spec": {
+    "scores": "pame_v2",
+    "anchor": "pibar",
+    "decision": "plugin"
+  },
+  "description": "PAME Steps 1-2 unchanged (BCTS transfer calibration on DEV of A \\ {s}; uniform log-linear pool over sources A); Step 3 = the candidate below",
+  "parameters": {
+    "clip": [
+      0.02,
+      0.98
+    ],
+    "acc_pacc_min_gap": 0.05,
+    "hdy_bins": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110
+    ],
+    "hdy_grid_step": 0.001,
+    "ms_thetas": [
+      -4.0,
+      4.0,
+      0.1
+    ],
+    "ms_min_gap": 0.25,
+    "shrink_weight": 0.5,
+    "threshold_rule_acc": "U >= 0",
+    "reference": "language-balanced transfer references: for m in A, pool of A \\ {m} calibrated on A \\ {m, s}, evaluated on m's DEV set",
+    "plugin_rule": "pame_v2.plugin_decision",
+    "quota_rule": "pame_v2.quantile_decision"
+  },
+  "criterion": {
+    "name": "mean Macro-F1 over 7 prevalences x 6 pseudo-targets x 3 seeds (global, nested, DEV only)",
+    "value": 0.5945769842052588,
+    "best_candidate": "C1_0.3",
+    "best_value": 0.5957407809731878,
+    "tie_tolerance": 0.005,
+    "tied_candidates": [
+      "C0",
+      "C1_0.3"
+    ],
+    "simplicity_order": [
+      "C0",
+      "C1_0.2",
+      "C1_0.3",
+      "C1_0.5",
+      "C8",
+      "C2",
+      "C3",
+      "C5",
+      "C4",
+      "C6_ACC",
+      "C6_PACC",
+      "C6_MS",
+      "C6_HDy",
+      "C7_PIBAR",
+      "C7_ACC",
+      "C7_PACC",
+      "C7_MS",
+      "C7_HDy",
+      "C9_EM"
+    ]
+  },
+  "protocol": {
+    "prevalences": [
+      0.05,
+      0.1,
+      0.2,
+      0.35,
+      0.5,
+      0.65,
+      0.8
+    ],
+    "n_pool": 200,
+    "R": 50,
+    "seeds": [
+      42,
+      123,
+      456
+    ],
+    "pseudo_targets": [
+      "TR",
+      "KO",
+      "JA",
+      "FI",
+      "HU",
+      "EN"
+    ],
+    "rng_base": 20261209
+  },
+  "per_target_nested": {
+    "TR": {
+      "selected": "C0",
+      "criterion": 0.5871759119431711
+    },
+    "KO": {
+      "selected": "C0",
+      "criterion": 0.59442381877204
+    },
+    "JA": {
+      "selected": "C0",
+      "criterion": 0.582263515558919
+    },
+    "FI": {
+      "selected": "C1_0.3",
+      "criterion": 0.6042455868100469
+    },
+    "HU": {
+      "selected": "C0",
+      "criterion": 0.5912953588395804
+    },
+    "EN": {
+      "selected": "C0",
+      "criterion": 0.5811205846291932
+    }
+  },
+  "timestamp": "2026-12-09T22:12:01+03:00",
+  "script": "src/pame_v3_select.py",
+  "script_sha256": "e22a944ea6a11ebd2a3bf56f4d61145eb06182b3ff6be02f7131d50ec2bb1eaf",
+  "prereg": "outputs/pame_v3/PREREG.md"
+}

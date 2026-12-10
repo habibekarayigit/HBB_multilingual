@@ -1,0 +1,22 @@
+[check] C0/C8 reproduce pame main/A1 on 18 (pseudo-target, seed) dev pools: max |dU| = 0.0e+00
+[global] TR done (5 s)
+[global] KO done (10 s)
+[global] JA done (14 s)
+[global] FI done (19 s)
+[global] HU done (23 s)
+[global] EN done (28 s)
+[per-target] TR done (48 s)
+[per-target] KO done (71 s)
+[per-target] JA done (94 s)
+[per-target] FI done (116 s)
+[per-target] HU done (138 s)
+[per-target] EN done (160 s)
+<repo>\src\pame_dev_selection.py:573: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  t1["mean"] = t1.mean(1)
+<repo>\src\pame_dev_selection.py:582: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  t2["mean"] = t2.mean(1)
+<repo>\src\pame_dev_selection.py:593: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  t3["mean"] = t3.mean(1)
+<repo>\src\pame_dev_selection.py:599: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  t4["min"] = t4.min(1)
+[done] selected C0 (criterion 0.5946); 160 s

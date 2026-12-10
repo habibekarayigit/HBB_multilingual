@@ -1,0 +1,19 @@
+quantity,value
+test prevalence,0.79691957
+Macro-F1 all-positive prediction,0.44349206
+predicted positive rate PAME seed 42,0.42270394
+Macro-F1 PAME seed 42,0.47376148
+predicted positive rate Calibrated English seed 42,0.41414718
+Macro-F1 Calibrated English seed 42,0.48534404
+predicted positive rate PAME seed 123,0.42070736
+Macro-F1 PAME seed 123,0.48651936
+predicted positive rate Calibrated English seed 123,0.41100970
+Macro-F1 Calibrated English seed 123,0.47382849
+predicted positive rate PAME seed 456,0.42184826
+Macro-F1 PAME seed 456,0.47846224
+predicted positive rate Calibrated English seed 456,0.39503708
+Macro-F1 Calibrated English seed 456,0.48027921
+predicted positive rate PAME mean,0.42175319
+Macro-F1 PAME mean,0.47958103
+predicted positive rate Calibrated English mean,0.40673132
+Macro-F1 Calibrated English mean,0.47981725
